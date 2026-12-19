@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2a2305aa5d3b483249bc7e5fca957aab16825ef0`
+> generated from `catalog.csv@10b7f76c305b3bd569d5b3e645a7f368a937e619`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3854개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3857개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 10쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md)
 
-현재 쪽: 400행 (전체 3854개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3857개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -52,11 +52,14 @@
 | [Arming Sword](https://polyfork.dev/asset/arming-sword-401972) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arming-sword/arming-sword.zip) | 2026-12-19 |
 | [Arming Sword (ab8738)](https://polyfork.dev/asset/arming-sword-ab8738) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arming-sword-ab8738/arming-sword-ab8738.zip) | 2026-12-19 |
 | [Armour Stand](https://polyfork.dev/asset/armour-stand-3d77c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/armour-stand/armour-stand.zip) | 2026-12-19 |
+| [Bichon frise](https://polyfork.dev/asset/bichon-frise-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bichon-frise/bichon-frise.zip) | 2026-12-19 |
 | [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fear-light-cluster/fear-light-cluster.zip) | 2026-12-19 |
 | [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fragmented-face-sculpture/fragmented-face-sculpture.zip) | 2026-12-19 |
 | [Ocotillo](https://polyfork.dev/asset/ocotillo-d7fd28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ocotillo/ocotillo.zip) | 2026-12-19 |
 | [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ragdoll-cat/ragdoll-cat.zip) | 2026-12-19 |
 | [Rope Knot](https://polyfork.dev/asset/rope-knot-f7b0d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rope-knot/rope-knot.zip) | 2026-12-19 |
+| [Siamese Cat](https://polyfork.dev/asset/siamese-cat-4e8612) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/siamese-cat/siamese-cat.zip) | 2026-12-19 |
+| [Vinyl Tunnel Greenhouse](https://polyfork.dev/asset/vinyl-tunnel-greenhouse-457ea4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/vinyl-tunnel-greenhouse/vinyl-tunnel-greenhouse.zip) | 2026-12-19 |
 | [Water Droplet](https://polyfork.dev/asset/water-droplet-ed9c9e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/water-droplet/water-droplet.zip) | 2026-12-19 |
 | [1970s Daylight Discharge Lamp](https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-daylight-discharge-lamp/1970s-daylight-discharge-lamp.zip) | 2026-12-18 |
 | [2 Doors white placard](https://opengameart.org/content/2-doors-white-placard) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-2-doors-white-placard/oga-2-doors-white-placard.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Shopping Cart](https://polyfork.dev/asset/shopping-cart-369d44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shopping-cart/shopping-cart.zip) | 2026-12-18 |
 | [Single Bladed Sword](https://opengameart.org/content/single-bladed-sword) | `model-3d` | Umplix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-single-bladed-sword/oga-single-bladed-sword.zip) | 2026-12-18 |
 | [small voxel tower defense asset pack](https://opengameart.org/content/small-voxel-tower-defense-asset-pack) | `model-3d` | Tim Rockk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-small-voxel-tower-defense-asset-pack/oga-small-voxel-tower-defense-asset-pack.zip) | 2026-12-18 |
-| [Smart tv remote control](https://opengameart.org/content/smart-tv-remote-control) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-smart-tv-remote-control/oga-smart-tv-remote-control.zip) | 2026-12-18 |
-| [SMG](https://opengameart.org/content/smg) | `model-3d` | taradavies | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-smg/oga-smg.zip) | 2026-12-18 |
-| [Sniper Rifle KSR-29](https://opengameart.org/content/sniper-rifle-ksr-29) | `model-3d` | taradavies | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-sniper-rifle-ksr-29/oga-sniper-rifle-ksr-29.zip) | 2026-12-18 |

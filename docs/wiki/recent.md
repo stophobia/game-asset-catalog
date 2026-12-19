@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2a2305aa5d3b483249bc7e5fca957aab16825ef0`
+> generated from `catalog.csv@10b7f76c305b3bd569d5b3e645a7f368a937e619`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -48,11 +48,14 @@
 | [Arming Sword](https://polyfork.dev/asset/arming-sword-401972) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arming-sword/arming-sword.zip) | 2026-12-19 |
 | [Arming Sword (ab8738)](https://polyfork.dev/asset/arming-sword-ab8738) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arming-sword-ab8738/arming-sword-ab8738.zip) | 2026-12-19 |
 | [Armour Stand](https://polyfork.dev/asset/armour-stand-3d77c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/armour-stand/armour-stand.zip) | 2026-12-19 |
+| [Bichon frise](https://polyfork.dev/asset/bichon-frise-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bichon-frise/bichon-frise.zip) | 2026-12-19 |
 | [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fear-light-cluster/fear-light-cluster.zip) | 2026-12-19 |
 | [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fragmented-face-sculpture/fragmented-face-sculpture.zip) | 2026-12-19 |
 | [Ocotillo](https://polyfork.dev/asset/ocotillo-d7fd28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ocotillo/ocotillo.zip) | 2026-12-19 |
 | [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ragdoll-cat/ragdoll-cat.zip) | 2026-12-19 |
 | [Rope Knot](https://polyfork.dev/asset/rope-knot-f7b0d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rope-knot/rope-knot.zip) | 2026-12-19 |
+| [Siamese Cat](https://polyfork.dev/asset/siamese-cat-4e8612) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/siamese-cat/siamese-cat.zip) | 2026-12-19 |
+| [Vinyl Tunnel Greenhouse](https://polyfork.dev/asset/vinyl-tunnel-greenhouse-457ea4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/vinyl-tunnel-greenhouse/vinyl-tunnel-greenhouse.zip) | 2026-12-19 |
 | [Water Droplet](https://polyfork.dev/asset/water-droplet-ed9c9e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/water-droplet/water-droplet.zip) | 2026-12-19 |
 | [1970s Daylight Discharge Lamp](https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-daylight-discharge-lamp/1970s-daylight-discharge-lamp.zip) | 2026-12-18 |
 | [2 Doors white placard](https://opengameart.org/content/2-doors-white-placard) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-2-doors-white-placard/oga-2-doors-white-placard.zip) | 2026-12-18 |
@@ -110,6 +113,3 @@
 | [Alebrije](https://polyfork.dev/asset/alebrije-ea2ca0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alebrije/alebrije.zip) | 2026-12-18 |
 | [Alien hive bug](https://polyfork.dev/asset/alien-hive-bug-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alien-hive-bug/alien-hive-bug.zip) | 2026-12-18 |
 | [Alien Raider](https://polyfork.dev/asset/alien-raider-98249f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alien-raider/alien-raider.zip) | 2026-12-18 |
-| [Alley Bar Hut](https://polyfork.dev/asset/alley-bar-hut-3e41f8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alley-bar-hut/alley-bar-hut.zip) | 2026-12-18 |
-| [Alley Concrete Tile](https://polyfork.dev/asset/alley-concrete-tile-56117b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alley-concrete-tile/alley-concrete-tile.zip) | 2026-12-18 |
-| [Allotment Hut](https://polyfork.dev/asset/allotment-hut-831a0c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-hut/allotment-hut.zip) | 2026-12-18 |

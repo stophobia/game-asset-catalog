@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261219-15 자동 수집 등록 (3팩, 2026-12-19 15:08 KST)
+
+- 팩: Bichon frise (slug bichon-frise), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bichon-frise-base
+- 저장: assets-3d-polyfork bichon-frise/bichon-frise.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5615, 기존 행 불변 확인
+- 팩: Siamese Cat (slug siamese-cat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/siamese-cat-4e8612
+- 저장: assets-3d-polyfork siamese-cat/siamese-cat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5615, 기존 행 불변 확인
+- 팩: Vinyl Tunnel Greenhouse (slug vinyl-tunnel-greenhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/vinyl-tunnel-greenhouse-457ea4
+- 저장: assets-3d-polyfork vinyl-tunnel-greenhouse/vinyl-tunnel-greenhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5615, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261219-09 자동 수집 등록 (38팩, 2026-12-19 09:46 KST)
 
 - 팩: Ao Dance Paddle (slug ao-dance-paddle), 라이선스: CC-BY 4.0, 제작자: Polyfork
