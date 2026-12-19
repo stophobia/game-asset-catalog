@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e8cdd2aab4ec78f0ca9dcb0b47392442946adbe7`
+> generated from `catalog.csv@28e09066dd579d8fbfe182f22f0836e2fbdc79a7`
 
 # 얼음 이펙트 모음
 

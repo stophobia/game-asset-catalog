@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e8cdd2aab4ec78f0ca9dcb0b47392442946adbe7`
+> generated from `catalog.csv@28e09066dd579d8fbfe182f22f0836e2fbdc79a7`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5691개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5729개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 767 | 767 | 예 |
+| cc-by | CC-BY | 805 | 805 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 620 |
+| CC-BY 4.0 | cc-by | O | 658 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,10 +59,48 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 910개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 948개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Bamboo Stalk](https://polyfork.dev/asset/bamboo-stalk-e4d362) | Polyfork | CC-BY 4.0 | Bamboo Stalk by Polyfork (https://polyfork.dev/asset/bamboo-stalk-e4d362), CC BY 4.0 | 2026-12-20 |
+| [Banana](https://polyfork.dev/asset/banana-09c206) | Polyfork | CC-BY 4.0 | Banana by Polyfork (https://polyfork.dev/asset/banana-09c206), CC BY 4.0 | 2026-12-20 |
+| [Banana Plant](https://polyfork.dev/asset/banana-plant-978d7f) | Polyfork | CC-BY 4.0 | Banana Plant by Polyfork (https://polyfork.dev/asset/banana-plant-978d7f), CC BY 4.0 | 2026-12-20 |
+| [Band Stage](https://polyfork.dev/asset/band-stage-bf9117) | Polyfork | CC-BY 4.0 | Band Stage by Polyfork (https://polyfork.dev/asset/band-stage-bf9117), CC BY 4.0 | 2026-12-20 |
+| [Banded Cash Bundle](https://polyfork.dev/asset/banded-cash-bundle-7da278) | Polyfork | CC-BY 4.0 | Banded Cash Bundle by Polyfork (https://polyfork.dev/asset/banded-cash-bundle-7da278), CC BY 4.0 | 2026-12-20 |
+| [Bandra-Worli Sea Link, Mumbai](https://polyfork.dev/asset/twin-pylon-cable-stayed-63f844) | Polyfork | CC-BY 4.0 | Bandra-Worli Sea Link, Mumbai by Polyfork (https://polyfork.dev/asset/twin-pylon-cable-stayed-63f844), CC BY 4.0 | 2026-12-20 |
+| [Bangasa Paper Umbrella](https://polyfork.dev/asset/bangasa-paper-umbrella-402f7b) | Polyfork | CC-BY 4.0 | Bangasa Paper Umbrella by Polyfork (https://polyfork.dev/asset/bangasa-paper-umbrella-402f7b), CC BY 4.0 | 2026-12-20 |
+| [Banggai Cardinalfish](https://polyfork.dev/asset/banggai-cardinalfish-21f6fc) | Polyfork | CC-BY 4.0 | Banggai Cardinalfish by Polyfork (https://polyfork.dev/asset/banggai-cardinalfish-21f6fc), CC BY 4.0 | 2026-12-20 |
+| [Bank](https://polyfork.dev/asset/bank-414f6b) | Polyfork | CC-BY 4.0 | Bank by Polyfork (https://polyfork.dev/asset/bank-414f6b), CC BY 4.0 | 2026-12-20 |
+| [Banquet Couch of the Gods](https://polyfork.dev/asset/banquet-couch-of-the-45b808) | Polyfork | CC-BY 4.0 | Banquet Couch of the Gods by Polyfork (https://polyfork.dev/asset/banquet-couch-of-the-45b808), CC BY 4.0 | 2026-12-20 |
+| [Banquette Bench Run](https://polyfork.dev/asset/banquette-bench-run-8e972f) | Polyfork | CC-BY 4.0 | Banquette Bench Run by Polyfork (https://polyfork.dev/asset/banquette-bench-run-8e972f), CC BY 4.0 | 2026-12-20 |
+| [Bar Counter Run](https://polyfork.dev/asset/bar-counter-run-ab3b08) | Polyfork | CC-BY 4.0 | Bar Counter Run by Polyfork (https://polyfork.dev/asset/bar-counter-run-ab3b08), CC BY 4.0 | 2026-12-20 |
+| [Bar Stool](https://polyfork.dev/asset/bar-stool-0de3c8) | Polyfork | CC-BY 4.0 | Bar Stool by Polyfork (https://polyfork.dev/asset/bar-stool-0de3c8), CC BY 4.0 | 2026-12-20 |
+| [Bar Stool (878f03)](https://polyfork.dev/asset/bar-stool-878f03) | Polyfork | CC-BY 4.0 | Bar Stool by Polyfork (https://polyfork.dev/asset/bar-stool-878f03), CC BY 4.0 | 2026-12-20 |
+| [Bar-Top Video Poker Unit](https://polyfork.dev/asset/bar-top-video-poker-d53867) | Polyfork | CC-BY 4.0 | Bar-Top Video Poker Unit by Polyfork (https://polyfork.dev/asset/bar-top-video-poker-d53867), CC BY 4.0 | 2026-12-20 |
+| [Barbarian Miniature](https://polyfork.dev/asset/barbarian-miniature-983b18) | Polyfork | CC-BY 4.0 | Barbarian Miniature by Polyfork (https://polyfork.dev/asset/barbarian-miniature-983b18), CC BY 4.0 | 2026-12-20 |
+| [Barbed Wire Fence Section](https://polyfork.dev/asset/barbed-wire-fence-section-a01906) | Polyfork | CC-BY 4.0 | Barbed Wire Fence Section by Polyfork (https://polyfork.dev/asset/barbed-wire-fence-section-a01906), CC BY 4.0 | 2026-12-20 |
+| [Barber and Bath House](https://polyfork.dev/asset/barber-and-bath-house-e0ff5c) | Polyfork | CC-BY 4.0 | Barber and Bath House by Polyfork (https://polyfork.dev/asset/barber-and-bath-house-e0ff5c), CC BY 4.0 | 2026-12-20 |
+| [Bard Miniature](https://polyfork.dev/asset/bard-miniature-274f82) | Polyfork | CC-BY 4.0 | Bard Miniature by Polyfork (https://polyfork.dev/asset/bard-miniature-274f82), CC BY 4.0 | 2026-12-20 |
+| [Barded War Horse](https://polyfork.dev/asset/barded-war-horse-6e921e) | Polyfork | CC-BY 4.0 | Barded War Horse by Polyfork (https://polyfork.dev/asset/barded-war-horse-6e921e), CC BY 4.0 | 2026-12-20 |
+| [Bare Mountain Rowan](https://polyfork.dev/asset/bare-mountain-rowan-10e72e) | Polyfork | CC-BY 4.0 | Bare Mountain Rowan by Polyfork (https://polyfork.dev/asset/bare-mountain-rowan-10e72e), CC BY 4.0 | 2026-12-20 |
+| [Bare Thorn Bush](https://polyfork.dev/asset/bare-thorn-bush-91a238) | Polyfork | CC-BY 4.0 | Bare Thorn Bush by Polyfork (https://polyfork.dev/asset/bare-thorn-bush-91a238), CC BY 4.0 | 2026-12-20 |
+| [Barista](https://polyfork.dev/asset/barista-505240) | Polyfork | CC-BY 4.0 | Barista by Polyfork (https://polyfork.dev/asset/barista-505240), CC BY 4.0 | 2026-12-20 |
+| [Barnacled Ghost Captain](https://polyfork.dev/asset/undead-pirate-608c9b) | Polyfork | CC-BY 4.0 | Barnacled Ghost Captain by Polyfork (https://polyfork.dev/asset/undead-pirate-608c9b), CC BY 4.0 | 2026-12-20 |
+| [Baroque Panelled Wall](https://polyfork.dev/asset/baroque-panelled-wall-8658ed) | Polyfork | CC-BY 4.0 | Baroque Panelled Wall by Polyfork (https://polyfork.dev/asset/baroque-panelled-wall-8658ed), CC BY 4.0 | 2026-12-20 |
+| [Barracuda](https://polyfork.dev/asset/barracuda-base) | Polyfork | CC-BY 4.0 | Barracuda by Polyfork (https://polyfork.dev/asset/barracuda-base), CC BY 4.0 | 2026-12-20 |
+| [Barrage Balloon](https://polyfork.dev/asset/barrage-balloon-2edc43) | Polyfork | CC-BY 4.0 | Barrage Balloon by Polyfork (https://polyfork.dev/asset/barrage-balloon-2edc43), CC BY 4.0 | 2026-12-20 |
+| [Barred Cell Door](https://polyfork.dev/asset/barred-cell-door-571e9c) | Polyfork | CC-BY 4.0 | Barred Cell Door by Polyfork (https://polyfork.dev/asset/barred-cell-door-571e9c), CC BY 4.0 | 2026-12-20 |
+| [Barred Portcullis](https://polyfork.dev/asset/barred-portcullis-2aa444) | Polyfork | CC-BY 4.0 | Barred Portcullis by Polyfork (https://polyfork.dev/asset/barred-portcullis-2aa444), CC BY 4.0 | 2026-12-20 |
+| [Barrel](https://polyfork.dev/asset/barrel-8d63c4) | Polyfork | CC-BY 4.0 | Barrel by Polyfork (https://polyfork.dev/asset/barrel-8d63c4), CC BY 4.0 | 2026-12-20 |
+| [Barrel (aadc94)](https://polyfork.dev/asset/barrel-aadc94) | Polyfork | CC-BY 4.0 | Barrel by Polyfork (https://polyfork.dev/asset/barrel-aadc94), CC BY 4.0 | 2026-12-20 |
+| [Barrel Cactus](https://polyfork.dev/asset/barrel-cactus-2bc75a) | Polyfork | CC-BY 4.0 | Barrel Cactus by Polyfork (https://polyfork.dev/asset/barrel-cactus-2bc75a), CC BY 4.0 | 2026-12-20 |
+| [Barrel Organ Cart](https://polyfork.dev/asset/barrel-organ-cart-30799d) | Polyfork | CC-BY 4.0 | Barrel Organ Cart by Polyfork (https://polyfork.dev/asset/barrel-organ-cart-30799d), CC BY 4.0 | 2026-12-20 |
+| [Barrel Sponge](https://polyfork.dev/asset/barrel-sponge-ab460c) | Polyfork | CC-BY 4.0 | Barrel Sponge by Polyfork (https://polyfork.dev/asset/barrel-sponge-ab460c), CC BY 4.0 | 2026-12-20 |
+| [Basalt Boulder](https://polyfork.dev/asset/basalt-boulder-a1929c) | Polyfork | CC-BY 4.0 | Basalt Boulder by Polyfork (https://polyfork.dev/asset/basalt-boulder-a1929c), CC BY 4.0 | 2026-12-20 |
+| [Car Ferry](https://polyfork.dev/asset/car-ferry-dbee34) | Polyfork | CC-BY 4.0 | Car Ferry by Polyfork (https://polyfork.dev/asset/car-ferry-dbee34), CC BY 4.0 | 2026-12-20 |
+| [Grazing Cow](https://polyfork.dev/asset/grazing-cow-41e33e) | Polyfork | CC-BY 4.0 | Grazing Cow by Polyfork (https://polyfork.dev/asset/grazing-cow-41e33e), CC BY 4.0 | 2026-12-20 |
+| [Teatro Colón, Buenos Aires](https://polyfork.dev/asset/belle-epoque-limestone-grand-a56474) | Polyfork | CC-BY 4.0 | Teatro Colón, Buenos Aires by Polyfork (https://polyfork.dev/asset/belle-epoque-limestone-grand-a56474), CC BY 4.0 | 2026-12-20 |
 | [Ao Dance Paddle](https://polyfork.dev/asset/ao-dance-paddle-8b36c4) | Polyfork | CC-BY 4.0 | Ao Dance Paddle by Polyfork (https://polyfork.dev/asset/ao-dance-paddle-8b36c4), CC BY 4.0 | 2026-12-19 |
 | [Apartment Block](https://polyfork.dev/asset/apartment-block-6445af) | Polyfork | CC-BY 4.0 | Apartment Block by Polyfork (https://polyfork.dev/asset/apartment-block-6445af), CC BY 4.0 | 2026-12-19 |
 | [Apartment Tower](https://polyfork.dev/asset/apartment-tower-ceadb5) | Polyfork | CC-BY 4.0 | Apartment Tower by Polyfork (https://polyfork.dev/asset/apartment-tower-ceadb5), CC BY 4.0 | 2026-12-19 |
