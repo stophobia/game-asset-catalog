@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@10b7f76c305b3bd569d5b3e645a7f368a937e619`
+> generated from `catalog.csv@25638075fe9a3ac8452427c296a0c59260498837`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5615개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5653개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 691 | 691 | 예 |
+| cc-by | CC-BY | 729 | 729 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 544 |
+| CC-BY 4.0 | cc-by | O | 582 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 834개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 872개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -98,9 +98,47 @@
 | [Arming Sword](https://polyfork.dev/asset/arming-sword-401972) | Polyfork | CC-BY 4.0 | Arming Sword by Polyfork (https://polyfork.dev/asset/arming-sword-401972), CC BY 4.0 | 2026-12-19 |
 | [Arming Sword (ab8738)](https://polyfork.dev/asset/arming-sword-ab8738) | Polyfork | CC-BY 4.0 | Arming Sword by Polyfork (https://polyfork.dev/asset/arming-sword-ab8738), CC BY 4.0 | 2026-12-19 |
 | [Armour Stand](https://polyfork.dev/asset/armour-stand-3d77c4) | Polyfork | CC-BY 4.0 | Armour Stand by Polyfork (https://polyfork.dev/asset/armour-stand-3d77c4), CC BY 4.0 | 2026-12-19 |
+| [Armoured Half-Track](https://polyfork.dev/asset/armoured-half-track-3deded) | Polyfork | CC-BY 4.0 | Armoured Half-Track by Polyfork (https://polyfork.dev/asset/armoured-half-track-3deded), CC BY 4.0 | 2026-12-19 |
+| [Armoured Knight Hero](https://polyfork.dev/asset/armoured-knight-hero-07121f) | Polyfork | CC-BY 4.0 | Armoured Knight Hero by Polyfork (https://polyfork.dev/asset/armoured-knight-hero-07121f), CC BY 4.0 | 2026-12-19 |
+| [Arriving Hotel Guest](https://polyfork.dev/asset/arriving-hotel-guest-b03353) | Polyfork | CC-BY 4.0 | Arriving Hotel Guest by Polyfork (https://polyfork.dev/asset/arriving-hotel-guest-b03353), CC BY 4.0 | 2026-12-19 |
+| [Arrow](https://polyfork.dev/asset/arrow-eb66a4) | Polyfork | CC-BY 4.0 | Arrow by Polyfork (https://polyfork.dev/asset/arrow-eb66a4), CC BY 4.0 | 2026-12-19 |
+| [Arrow Board](https://polyfork.dev/asset/arrow-board-2eea6b) | Polyfork | CC-BY 4.0 | Arrow Board by Polyfork (https://polyfork.dev/asset/arrow-board-2eea6b), CC BY 4.0 | 2026-12-19 |
+| [Arrow Cursor](https://polyfork.dev/asset/arrow-cursor-7d5415) | Polyfork | CC-BY 4.0 | Arrow Cursor by Polyfork (https://polyfork.dev/asset/arrow-cursor-7d5415), CC BY 4.0 | 2026-12-19 |
+| [Art Deco Administration Building](https://polyfork.dev/asset/art-deco-administration-building-7ccfb6) | Polyfork | CC-BY 4.0 | Art Deco Administration Building by Polyfork (https://polyfork.dev/asset/art-deco-administration-building-7ccfb6), CC BY 4.0 | 2026-12-19 |
+| [Art Deco Setback Tower](https://polyfork.dev/asset/art-deco-setback-tower-b3a788) | Polyfork | CC-BY 4.0 | Art Deco Setback Tower by Polyfork (https://polyfork.dev/asset/art-deco-setback-tower-b3a788), CC BY 4.0 | 2026-12-19 |
+| [Art Easel](https://polyfork.dev/asset/art-easel-078422) | Polyfork | CC-BY 4.0 | Art Easel by Polyfork (https://polyfork.dev/asset/art-easel-078422), CC BY 4.0 | 2026-12-19 |
+| [Articulated Claw Finger](https://polyfork.dev/asset/articulated-claw-finger-16f729) | Polyfork | CC-BY 4.0 | Articulated Claw Finger by Polyfork (https://polyfork.dev/asset/articulated-claw-finger-16f729), CC BY 4.0 | 2026-12-19 |
+| [Articulated Dump Truck](https://polyfork.dev/asset/articulated-dump-truck-ee50f3) | Polyfork | CC-BY 4.0 | Articulated Dump Truck by Polyfork (https://polyfork.dev/asset/articulated-dump-truck-ee50f3), CC BY 4.0 | 2026-12-19 |
+| [Articulated Joint Piece](https://polyfork.dev/asset/articulated-joint-piece-09da6c) | Polyfork | CC-BY 4.0 | Articulated Joint Piece by Polyfork (https://polyfork.dev/asset/articulated-joint-piece-09da6c), CC BY 4.0 | 2026-12-19 |
+| [Articulated Transit Bus](https://polyfork.dev/asset/articulated-transit-bus-6be725) | Polyfork | CC-BY 4.0 | Articulated Transit Bus by Polyfork (https://polyfork.dev/asset/articulated-transit-bus-6be725), CC BY 4.0 | 2026-12-19 |
+| [Artillery Shell](https://polyfork.dev/asset/artillery-shell-0870bc) | Polyfork | CC-BY 4.0 | Artillery Shell by Polyfork (https://polyfork.dev/asset/artillery-shell-0870bc), CC BY 4.0 | 2026-12-19 |
+| [Ashen assassin](https://polyfork.dev/asset/ashen-assassin-base) | Polyfork | CC-BY 4.0 | Ashen assassin by Polyfork (https://polyfork.dev/asset/ashen-assassin-base), CC BY 4.0 | 2026-12-19 |
+| [Ashigaru Foot Soldier](https://polyfork.dev/asset/ashigaru-foot-soldier-806707) | Polyfork | CC-BY 4.0 | Ashigaru Foot Soldier by Polyfork (https://polyfork.dev/asset/ashigaru-foot-soldier-806707), CC BY 4.0 | 2026-12-19 |
+| [Asphalt Pump Track Section](https://polyfork.dev/asset/asphalt-pump-track-section-e837b1) | Polyfork | CC-BY 4.0 | Asphalt Pump Track Section by Polyfork (https://polyfork.dev/asset/asphalt-pump-track-section-e837b1), CC BY 4.0 | 2026-12-19 |
+| [Asphalt Road Tile](https://polyfork.dev/asset/asphalt-road-tile-f6593c) | Polyfork | CC-BY 4.0 | Asphalt Road Tile by Polyfork (https://polyfork.dev/asset/asphalt-road-tile-f6593c), CC BY 4.0 | 2026-12-19 |
+| [Astronaut Engineer](https://polyfork.dev/asset/astronaut-engineer-20b738) | Polyfork | CC-BY 4.0 | Astronaut Engineer by Polyfork (https://polyfork.dev/asset/astronaut-engineer-20b738), CC BY 4.0 | 2026-12-19 |
+| [Astronaut Explorer](https://polyfork.dev/asset/astronaut-explorer-323482) | Polyfork | CC-BY 4.0 | Astronaut Explorer by Polyfork (https://polyfork.dev/asset/astronaut-explorer-323482), CC BY 4.0 | 2026-12-19 |
+| [Astronaut Scientist](https://polyfork.dev/asset/astronaut-scientist-47d733) | Polyfork | CC-BY 4.0 | Astronaut Scientist by Polyfork (https://polyfork.dev/asset/astronaut-scientist-47d733), CC BY 4.0 | 2026-12-19 |
+| [Athena](https://polyfork.dev/asset/athena-base) | Polyfork | CC-BY 4.0 | Athena by Polyfork (https://polyfork.dev/asset/athena-base), CC BY 4.0 | 2026-12-19 |
+| [Athletics Hurdle](https://polyfork.dev/asset/athletics-hurdle-164f6f) | Polyfork | CC-BY 4.0 | Athletics Hurdle by Polyfork (https://polyfork.dev/asset/athletics-hurdle-164f6f), CC BY 4.0 | 2026-12-19 |
+| [ATM Terminal](https://polyfork.dev/asset/atm-terminal-3b84f5) | Polyfork | CC-BY 4.0 | ATM Terminal by Polyfork (https://polyfork.dev/asset/atm-terminal-3b84f5), CC BY 4.0 | 2026-12-19 |
+| [Audience gentleman](https://polyfork.dev/asset/audience-gentleman-base) | Polyfork | CC-BY 4.0 | Audience gentleman by Polyfork (https://polyfork.dev/asset/audience-gentleman-base), CC BY 4.0 | 2026-12-19 |
+| [Aurelian, the Flawless Judge](https://polyfork.dev/asset/aurelian-base) | Polyfork | CC-BY 4.0 | Aurelian, the Flawless Judge by Polyfork (https://polyfork.dev/asset/aurelian-base), CC BY 4.0 | 2026-12-19 |
+| [Auto Repair Garage](https://polyfork.dev/asset/auto-repair-garage-b91464) | Polyfork | CC-BY 4.0 | Auto Repair Garage by Polyfork (https://polyfork.dev/asset/auto-repair-garage-b91464), CC BY 4.0 | 2026-12-19 |
+| [Autoclave](https://polyfork.dev/asset/autoclave-d34434) | Polyfork | CC-BY 4.0 | Autoclave by Polyfork (https://polyfork.dev/asset/autoclave-d34434), CC BY 4.0 | 2026-12-19 |
+| [Automatic Card Shuffler](https://polyfork.dev/asset/automatic-card-shuffler-441610) | Polyfork | CC-BY 4.0 | Automatic Card Shuffler by Polyfork (https://polyfork.dev/asset/automatic-card-shuffler-441610), CC BY 4.0 | 2026-12-19 |
+| [Automatic Ticket Gate Run](https://polyfork.dev/asset/automatic-ticket-gate-run-972823) | Polyfork | CC-BY 4.0 | Automatic Ticket Gate Run by Polyfork (https://polyfork.dev/asset/automatic-ticket-gate-run-972823), CC BY 4.0 | 2026-12-19 |
+| [Autonomous Mobile Robot](https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64) | Polyfork | CC-BY 4.0 | Autonomous Mobile Robot by Polyfork (https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64), CC BY 4.0 | 2026-12-19 |
+| [Avalanche Barrier Run](https://polyfork.dev/asset/avalanche-barrier-run-02a615) | Polyfork | CC-BY 4.0 | Avalanche Barrier Run by Polyfork (https://polyfork.dev/asset/avalanche-barrier-run-02a615), CC BY 4.0 | 2026-12-19 |
+| [Avalanche Gas Exploder](https://polyfork.dev/asset/avalanche-gas-exploder-78b46f) | Polyfork | CC-BY 4.0 | Avalanche Gas Exploder by Polyfork (https://polyfork.dev/asset/avalanche-gas-exploder-78b46f), CC BY 4.0 | 2026-12-19 |
+| [Avatar Frame](https://polyfork.dev/asset/avatar-frame-793ad0) | Polyfork | CC-BY 4.0 | Avatar Frame by Polyfork (https://polyfork.dev/asset/avatar-frame-793ad0), CC BY 4.0 | 2026-12-19 |
+| [Avenue Road Tile](https://polyfork.dev/asset/avenue-road-tile-3cce24) | Polyfork | CC-BY 4.0 | Avenue Road Tile by Polyfork (https://polyfork.dev/asset/avenue-road-tile-3cce24), CC BY 4.0 | 2026-12-19 |
 | [Bichon frise](https://polyfork.dev/asset/bichon-frise-base) | Polyfork | CC-BY 4.0 | Bichon frise by Polyfork (https://polyfork.dev/asset/bichon-frise-base), CC BY 4.0 | 2026-12-19 |
+| [Casa Rosada, Buenos Aires](https://polyfork.dev/asset/dusty-pink-presidential-triumphal-75bedb) | Polyfork | CC-BY 4.0 | Casa Rosada, Buenos Aires by Polyfork (https://polyfork.dev/asset/dusty-pink-presidential-triumphal-75bedb), CC BY 4.0 | 2026-12-19 |
+| [Chapultepec Castle, Mexico City](https://polyfork.dev/asset/hilltop-neoclassical-palace-with-e10ca4) | Polyfork | CC-BY 4.0 | Chapultepec Castle, Mexico City by Polyfork (https://polyfork.dev/asset/hilltop-neoclassical-palace-with-e10ca4), CC BY 4.0 | 2026-12-19 |
 | [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | Polyfork | CC-BY 4.0 | Fear Light Cluster by Polyfork (https://polyfork.dev/asset/fear-light-cluster-192017), CC BY 4.0 | 2026-12-19 |
 | [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | Polyfork | CC-BY 4.0 | Fragmented Face Sculpture by Polyfork (https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf), CC BY 4.0 | 2026-12-19 |
+| [Metropolitan Cathedral, Mexico City](https://polyfork.dev/asset/baroque-twin-tower-stone-1f2098) | Polyfork | CC-BY 4.0 | Metropolitan Cathedral, Mexico City by Polyfork (https://polyfork.dev/asset/baroque-twin-tower-stone-1f2098), CC BY 4.0 | 2026-12-19 |
 | [Ocotillo](https://polyfork.dev/asset/ocotillo-d7fd28) | Polyfork | CC-BY 4.0 | Ocotillo by Polyfork (https://polyfork.dev/asset/ocotillo-d7fd28), CC BY 4.0 | 2026-12-19 |
 | [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | Polyfork | CC-BY 4.0 | Ragdoll Cat by Polyfork (https://polyfork.dev/asset/ragdoll-cat-e88828), CC BY 4.0 | 2026-12-19 |
 | [Rope Knot](https://polyfork.dev/asset/rope-knot-f7b0d9) | Polyfork | CC-BY 4.0 | Rope Knot by Polyfork (https://polyfork.dev/asset/rope-knot-f7b0d9), CC BY 4.0 | 2026-12-19 |
