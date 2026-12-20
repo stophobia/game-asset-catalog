@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b73aed44eba151356068a5015f00c720502baf09`
+> generated from `catalog.csv@f275abbdb0cae487e292ed5f407f505e32a1537a`
 
 # 음악 모음
 
