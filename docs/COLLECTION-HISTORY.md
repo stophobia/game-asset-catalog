@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261220-21 자동 수집 등록 (3팩, 2026-12-20 21:02 KST)
+
+- 팩: Earthen Temple Wall (slug earthen-temple-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/earthen-temple-wall-5a140b
+- 저장: assets-3d-polyfork earthen-temple-wall/earthen-temple-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5807→5810, 기존 행 불변 확인
+- 팩: Shopping Arcade Roof (slug shopping-arcade-roof), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shopping-arcade-roof-c93ff1
+- 저장: assets-3d-polyfork shopping-arcade-roof/shopping-arcade-roof.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5807→5810, 기존 행 불변 확인
+- 팩: Temple Main Hall (slug temple-main-hall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/temple-main-hall-8234c8
+- 저장: assets-3d-polyfork temple-main-hall/temple-main-hall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5807→5810, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261220-17 자동 수집 등록 (34팩, 2026-12-20 17:43 KST)
 
 - 팩: Bear-Proof Food Locker (slug bear-proof-food-locker), 라이선스: CC-BY 4.0, 제작자: Polyfork

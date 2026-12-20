@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fa336ed5366384c480f631fdbb185d524a53dde6`
+> generated from `catalog.csv@90f35932dda0bc82b97c870436be68bf4214db15`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5807개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5810개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 883 | 883 | 예 |
+| cc-by | CC-BY | 886 | 886 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 736 |
+| CC-BY 4.0 | cc-by | O | 739 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1026개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1029개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -168,6 +168,7 @@
 | [Bistro Chair](https://polyfork.dev/asset/bistro-chair-7c354d) | Polyfork | CC-BY 4.0 | Bistro Chair by Polyfork (https://polyfork.dev/asset/bistro-chair-7c354d), CC BY 4.0 | 2026-12-20 |
 | [Bistro Table](https://polyfork.dev/asset/bistro-table-877a6d) | Polyfork | CC-BY 4.0 | Bistro Table by Polyfork (https://polyfork.dev/asset/bistro-table-877a6d), CC BY 4.0 | 2026-12-20 |
 | [Car Ferry](https://polyfork.dev/asset/car-ferry-dbee34) | Polyfork | CC-BY 4.0 | Car Ferry by Polyfork (https://polyfork.dev/asset/car-ferry-dbee34), CC BY 4.0 | 2026-12-20 |
+| [Earthen Temple Wall](https://polyfork.dev/asset/earthen-temple-wall-5a140b) | Polyfork | CC-BY 4.0 | Earthen Temple Wall by Polyfork (https://polyfork.dev/asset/earthen-temple-wall-5a140b), CC BY 4.0 | 2026-12-20 |
 | [Elevated Glass Office Tower Skybridge](https://polyfork.dev/asset/elevated-glass-office-tower-751c34) | Polyfork | CC-BY 4.0 | Elevated Glass Office Tower Skybridge by Polyfork (https://polyfork.dev/asset/elevated-glass-office-tower-751c34), CC BY 4.0 | 2026-12-20 |
 | [Five-Storey Pagoda](https://polyfork.dev/asset/five-storey-pagoda-18ae30) | Polyfork | CC-BY 4.0 | Five-Storey Pagoda by Polyfork (https://polyfork.dev/asset/five-storey-pagoda-18ae30), CC BY 4.0 | 2026-12-20 |
 | [Floating Pontoon](https://polyfork.dev/asset/floating-pontoon-2b78c7) | Polyfork | CC-BY 4.0 | Floating Pontoon by Polyfork (https://polyfork.dev/asset/floating-pontoon-2b78c7), CC BY 4.0 | 2026-12-20 |
@@ -175,9 +176,11 @@
 | [Japanese Suburban House](https://polyfork.dev/asset/japanese-suburban-house-0d0479) | Polyfork | CC-BY 4.0 | Japanese Suburban House by Polyfork (https://polyfork.dev/asset/japanese-suburban-house-0d0479), CC BY 4.0 | 2026-12-20 |
 | [Japanese Taxi](https://polyfork.dev/asset/japanese-taxi-2c83c4) | Polyfork | CC-BY 4.0 | Japanese Taxi by Polyfork (https://polyfork.dev/asset/japanese-taxi-2c83c4), CC BY 4.0 | 2026-12-20 |
 | [Machiya Townhouse](https://polyfork.dev/asset/machiya-townhouse-3d2d6b) | Polyfork | CC-BY 4.0 | Machiya Townhouse by Polyfork (https://polyfork.dev/asset/machiya-townhouse-3d2d6b), CC BY 4.0 | 2026-12-20 |
+| [Shopping Arcade Roof](https://polyfork.dev/asset/shopping-arcade-roof-c93ff1) | Polyfork | CC-BY 4.0 | Shopping Arcade Roof by Polyfork (https://polyfork.dev/asset/shopping-arcade-roof-c93ff1), CC BY 4.0 | 2026-12-20 |
 | [Sugi Cedar Tree](https://polyfork.dev/asset/sugi-cedar-tree-d1e77b) | Polyfork | CC-BY 4.0 | Sugi Cedar Tree by Polyfork (https://polyfork.dev/asset/sugi-cedar-tree-d1e77b), CC BY 4.0 | 2026-12-20 |
 | [Teatro Colón, Buenos Aires](https://polyfork.dev/asset/belle-epoque-limestone-grand-a56474) | Polyfork | CC-BY 4.0 | Teatro Colón, Buenos Aires by Polyfork (https://polyfork.dev/asset/belle-epoque-limestone-grand-a56474), CC BY 4.0 | 2026-12-20 |
 | [Temple Bell Pavilion](https://polyfork.dev/asset/temple-bell-pavilion-d71264) | Polyfork | CC-BY 4.0 | Temple Bell Pavilion by Polyfork (https://polyfork.dev/asset/temple-bell-pavilion-d71264), CC BY 4.0 | 2026-12-20 |
+| [Temple Main Hall](https://polyfork.dev/asset/temple-main-hall-8234c8) | Polyfork | CC-BY 4.0 | Temple Main Hall by Polyfork (https://polyfork.dev/asset/temple-main-hall-8234c8), CC BY 4.0 | 2026-12-20 |
 | [Yakatabune Pleasure Boat](https://polyfork.dev/asset/yakatabune-pleasure-boat-b8e207) | Polyfork | CC-BY 4.0 | Yakatabune Pleasure Boat by Polyfork (https://polyfork.dev/asset/yakatabune-pleasure-boat-b8e207), CC BY 4.0 | 2026-12-20 |
 | [Ao Dance Paddle](https://polyfork.dev/asset/ao-dance-paddle-8b36c4) | Polyfork | CC-BY 4.0 | Ao Dance Paddle by Polyfork (https://polyfork.dev/asset/ao-dance-paddle-8b36c4), CC BY 4.0 | 2026-12-19 |
 | [Apartment Block](https://polyfork.dev/asset/apartment-block-6445af) | Polyfork | CC-BY 4.0 | Apartment Block by Polyfork (https://polyfork.dev/asset/apartment-block-6445af), CC BY 4.0 | 2026-12-19 |
