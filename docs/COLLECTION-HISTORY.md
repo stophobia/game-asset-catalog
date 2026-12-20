@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261220-10 자동 수집 등록 (3팩, 2026-12-20 10:09 KST)
+
+- 팩: Floating Pontoon (slug floating-pontoon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/floating-pontoon-2b78c7
+- 저장: assets-3d-polyfork floating-pontoon/floating-pontoon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5767→5770, 기존 행 불변 확인
+- 팩: Japanese Suburban House (slug japanese-suburban-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/japanese-suburban-house-0d0479
+- 저장: assets-3d-polyfork japanese-suburban-house/japanese-suburban-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5767→5770, 기존 행 불변 확인
+- 팩: Sugi Cedar Tree (slug sugi-cedar-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sugi-cedar-tree-d1e77b
+- 저장: assets-3d-polyfork sugi-cedar-tree/sugi-cedar-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5767→5770, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261220-07 자동 수집 등록 (38팩, 2026-12-20 07:20 KST)
 
 - 팩: Basalt Column Outcrop (slug basalt-column-outcrop), 라이선스: CC-BY 4.0, 제작자: Polyfork
