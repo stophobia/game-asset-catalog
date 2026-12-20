@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261221-08 자동 수집 등록 (3팩, 2026-12-21 08:48 KST)
+
+- 팩: Government Office Block (slug government-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/government-office-block-b1f549
+- 저장: assets-3d-polyfork government-office-block/government-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5885→5888, 기존 행 불변 확인
+- 팩: Pedestrian Deck Module (slug pedestrian-deck-module), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/pedestrian-deck-module-6f7d81
+- 저장: assets-3d-polyfork pedestrian-deck-module/pedestrian-deck-module.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5885→5888, 기존 행 불변 확인
+- 팩: Wako Clock Tower, Ginza, Tokyo (slug wako-clock-tower-ginza-tokyo), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curved-corner-limestone-clock-3972ba
+- 저장: assets-3d-polyfork wako-clock-tower-ginza-tokyo/wako-clock-tower-ginza-tokyo.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5885→5888, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261221-07 자동 수집 등록 (34팩, 2026-12-21 07:47 KST)
 
 - 팩: Bolt-Action Rifle (slug bolt-action-rifle), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2dc2cc80b2547d5372bb29e55a717129d7c17465`
+> generated from `catalog.csv@c7296a8e56eeca86346b86e2b77afdc0ab7ddeff`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4127개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4130개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4127개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4130개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Yellow Onion](https://polyhaven.com/a/yellow_onion) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-yellow_onion/polyhaven-yellow_onion.zip) | 2026-12-15 |
+| [Round Pet Bed](https://polyfork.dev/asset/round-pet-bed-08831e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/round-pet-bed/round-pet-bed.zip) | 2026-12-15 |
+| [Leading Lady, 1930s Costume](https://polyfork.dev/asset/leading-lady-196f04) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady-1930s-costume/leading-lady-1930s-costume.zip) | 2026-12-14 |
 | [Poly Haven Modern Wooden Cabinet](https://polyhaven.com/a/modern_wooden_cabinet) | `model-3d` | Patrik Pangerl | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_wooden_cabinet/polyhaven-modern_wooden_cabinet.zip) | 2026-12-14 |
 | [Poly Haven Modified Thermos](https://polyhaven.com/a/modified_thermos) | `model-3d` | Alex Weber | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modified_thermos/polyhaven-modified_thermos.zip) | 2026-12-14 |
 | [Poly Haven Modular Airduct Circular 01](https://polyhaven.com/a/modular_airduct_circular_01) | `model-3d` | Riley Queen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modular_airduct_circular_01/polyhaven-modular_airduct_circular_01.zip) | 2026-12-14 |
@@ -414,6 +417,3 @@
 | [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-hidden-places-flora/petalwake-hidden-places-flora.zip) | 2026-12-04 |
 | [Red Carpet Run](https://polyfork.dev/asset/red-carpet-run-248f06) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/red-carpet-run/red-carpet-run.zip) | 2026-12-04 |
 | [Votive Relief Stele](https://polyfork.dev/asset/votive-relief-stele-bbe671) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/votive-relief-stele/votive-relief-stele.zip) | 2026-12-04 |
-| [Basic Mecha](https://opengameart.org/content/basic-mecha) | `model-3d` | TrashProfessor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/basic-mecha/basic-mecha.zip) | 2026-12-03 |
-| [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/curtain-sider-trailer/curtain-sider-trailer.zip) | 2026-12-03 |
-| [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/loading-yard-apron-tile/loading-yard-apron-tile.zip) | 2026-12-03 |

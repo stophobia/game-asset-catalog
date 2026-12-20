@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2dc2cc80b2547d5372bb29e55a717129d7c17465`
+> generated from `catalog.csv@c7296a8e56eeca86346b86e2b77afdc0ab7ddeff`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -48,11 +48,14 @@
 | [Brass Luggage Cart](https://polyfork.dev/asset/brass-luggage-cart-e9f20a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-luggage-cart/brass-luggage-cart.zip) | 2026-12-21 |
 | [Brass post lamp](https://polyfork.dev/asset/brass-post-lamp-984201) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-post-lamp/brass-post-lamp.zip) | 2026-12-21 |
 | [Brick Depot Warehouse](https://polyfork.dev/asset/brick-depot-warehouse-3dd642) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brick-depot-warehouse/brick-depot-warehouse.zip) | 2026-12-21 |
+| [Government Office Block](https://polyfork.dev/asset/government-office-block-b1f549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/government-office-block/government-office-block.zip) | 2026-12-21 |
 | [Gran Torre Santiago](https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/gran-torre-santiago/gran-torre-santiago.zip) | 2026-12-21 |
 | [Hanging Lantern String](https://polyfork.dev/asset/hanging-lantern-string-00e560) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hanging-lantern-string/hanging-lantern-string.zip) | 2026-12-21 |
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-black-pine/japanese-black-pine.zip) | 2026-12-21 |
+| [Pedestrian Deck Module](https://polyfork.dev/asset/pedestrian-deck-module-6f7d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pedestrian-deck-module/pedestrian-deck-module.zip) | 2026-12-21 |
 | [Seafood Market Stall](https://polyfork.dev/asset/seafood-market-stall-de1fa1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/seafood-market-stall/seafood-market-stall.zip) | 2026-12-21 |
 | [Torre Entel, Santiago](https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/torre-entel-santiago/torre-entel-santiago.zip) | 2026-12-21 |
+| [Wako Clock Tower, Ginza, Tokyo](https://polyfork.dev/asset/curved-corner-limestone-clock-3972ba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/wako-clock-tower-ginza-tokyo/wako-clock-tower-ginza-tokyo.zip) | 2026-12-21 |
 | [Bamboo Stalk](https://polyfork.dev/asset/bamboo-stalk-e4d362) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bamboo-stalk/bamboo-stalk.zip) | 2026-12-20 |
 | [Banana](https://polyfork.dev/asset/banana-09c206) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banana/banana.zip) | 2026-12-20 |
 | [Banana Plant](https://polyfork.dev/asset/banana-plant-978d7f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banana-plant/banana-plant.zip) | 2026-12-20 |
@@ -110,6 +113,3 @@
 | [Battle-Damaged Wall Module](https://polyfork.dev/asset/battle-damaged-wall-module-021883) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/battle-damaged-wall-module/battle-damaged-wall-module.zip) | 2026-12-20 |
 | [Bay Fishing Boat](https://polyfork.dev/asset/bay-fishing-boat-16e9df) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bay-fishing-boat/bay-fishing-boat.zip) | 2026-12-20 |
 | [Bay-Fitting Survival Stair](https://polyfork.dev/asset/bay-fitting-survival-stair-b08e0d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bay-fitting-survival-stair/bay-fitting-survival-stair.zip) | 2026-12-20 |
-| [Beach Ball](https://polyfork.dev/asset/beach-ball-4b2a9b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/beach-ball/beach-ball.zip) | 2026-12-20 |
-| [Beach Bucket](https://polyfork.dev/asset/beach-bucket-dc52dd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/beach-bucket/beach-bucket.zip) | 2026-12-20 |
-| [Beach Cafe Kiosk](https://polyfork.dev/asset/beach-cafe-kiosk-9e8f6d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/beach-cafe-kiosk/beach-cafe-kiosk.zip) | 2026-12-20 |

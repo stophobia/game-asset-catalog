@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2dc2cc80b2547d5372bb29e55a717129d7c17465`
+> generated from `catalog.csv@c7296a8e56eeca86346b86e2b77afdc0ab7ddeff`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4127개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4130개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4127개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4130개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Bark Blue gum (Texture)](https://polyhaven.com/a/bark_bluegum) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bark_bluegum-v1/polyhaven-bark_bluegum.zip) | 2026-12-16 |
+| [Poly Haven Bark Brown 01 (Texture)](https://polyhaven.com/a/bark_brown_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bark_brown_01-v1/polyhaven-bark_brown_01.zip) | 2026-12-16 |
+| [Poly Haven Bark Brown 02 (Texture)](https://polyhaven.com/a/bark_brown_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bark_brown_02-v1/polyhaven-bark_brown_02.zip) | 2026-12-16 |
 | [Poly Haven Bark Platanus (Texture)](https://polyhaven.com/a/bark_platanus) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bark_platanus-v1/polyhaven-bark_platanus.zip) | 2026-12-16 |
 | [Poly Haven Bark Willow (Texture)](https://polyhaven.com/a/bark_willow) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bark_willow-v1/polyhaven-bark_willow.zip) | 2026-12-16 |
 | [Poly Haven Bark Willow 02 (Texture)](https://polyhaven.com/a/bark_willow_02) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bark_willow_02-v1/polyhaven-bark_willow_02.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Forest Leaves 02 (Texture)](https://polyhaven.com/a/forest_leaves_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forest_leaves_02-v1/polyhaven-forest_leaves_02.zip) | 2026-12-16 |
 | [Poly Haven Forest Leaves 03 (Texture)](https://polyhaven.com/a/forest_leaves_03) | `model-3d` | Rob Tuytel, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forest_leaves_03-v1/polyhaven-forest_leaves_03.zip) | 2026-12-16 |
 | [Poly Haven Forest Leaves 04 (Texture)](https://polyhaven.com/a/forest_leaves_04) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forest_leaves_04-v1/polyhaven-forest_leaves_04.zip) | 2026-12-16 |
-| [Poly Haven Forest Sand 01 (Texture)](https://polyhaven.com/a/forrest_sand_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forrest_sand_01-v1/polyhaven-forrest_sand_01.zip) | 2026-12-16 |
-| [Poly Haven Ganges River Pebbles (Texture)](https://polyhaven.com/a/ganges_river_pebbles) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-ganges_river_pebbles-v1/polyhaven-ganges_river_pebbles.zip) | 2026-12-16 |
-| [Poly Haven Garage Floor (Texture)](https://polyhaven.com/a/garage_floor) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-garage_floor-v1/polyhaven-garage_floor.zip) | 2026-12-16 |
