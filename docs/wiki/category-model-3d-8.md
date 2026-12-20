@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f494cd6bb3ceed5465a4481f309af2bdc0425d46`
+> generated from `catalog.csv@db671e06a15ccef1ba94e428d9a06f1476f59d23`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4087개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4090개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4087개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4090개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Namaqualand Cliff 02](https://polyhaven.com/a/namaqualand_cliff_02) | `model-3d` | Dario Barresi, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-namaqualand_cliff_02-v1/polyhaven-namaqualand_cliff_02.zip) | 2026-12-14 |
+| [Poly Haven Namaqualand Rocks 01](https://polyhaven.com/a/namaqualand_rocks_01) | `model-3d` | Greg Zaal, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-namaqualand_rocks_01/polyhaven-namaqualand_rocks_01.zip) | 2026-12-14 |
+| [Poly Haven Namaqualand Stones 01](https://polyhaven.com/a/namaqualand_stones_01) | `model-3d` | Greg Zaal, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-namaqualand_stones_01/polyhaven-namaqualand_stones_01.zip) | 2026-12-14 |
 | [Poly Haven Nettle Plant](https://polyhaven.com/a/nettle_plant) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-nettle_plant/polyhaven-nettle_plant.zip) | 2026-12-14 |
 | [Poly Haven Ocean Buoy](https://polyhaven.com/a/ocean_buoy) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-ocean_buoy/polyhaven-ocean_buoy.zip) | 2026-12-14 |
 | [Poly Haven Office Notepads](https://polyhaven.com/a/office_notepads) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-office_notepads/polyhaven-office_notepads.zip) | 2026-12-14 |
@@ -414,6 +417,3 @@
 | [Poly Haven HDRI abandoned games room 02](https://polyhaven.com/a/abandoned_games_room_02) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-games-room-02/abandoned_games_room_02_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI abandoned garage](https://polyhaven.com/a/abandoned_garage) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-garage/abandoned_garage_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI abandoned greenhouse](https://polyhaven.com/a/abandoned_greenhouse) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-greenhouse/abandoned_greenhouse_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI abandoned hall 01](https://polyhaven.com/a/abandoned_hall_01) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-hall-01/abandoned_hall_01_1k.hdr) | 2026-12-02 |
-| [Steppe Pony](https://polyfork.dev/asset/steppe-pony-5fd104) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/steppe-pony/steppe-pony.zip) | 2026-12-02 |
-| [Toon Shooter Game Kit](https://quaternius.com/packs/toonshootergamekit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/toon-shooter-game-kit-v1/toon-shooter-game-kit.zip) | 2026-12-02 |

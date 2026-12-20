@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261221-02 자동 수집 등록 (3팩, 2026-12-21 02:13 KST)
+
+- 팩: Hanging Lantern String (slug hanging-lantern-string), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hanging-lantern-string-00e560
+- 저장: assets-3d-polyfork hanging-lantern-string/hanging-lantern-string.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5845→5848, 기존 행 불변 확인
+- 팩: Japanese Black Pine (slug japanese-black-pine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/japanese-black-pine-153c54
+- 저장: assets-3d-polyfork japanese-black-pine/japanese-black-pine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5845→5848, 기존 행 불변 확인
+- 팩: Seafood Market Stall (slug seafood-market-stall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/seafood-market-stall-de1fa1
+- 저장: assets-3d-polyfork seafood-market-stall/seafood-market-stall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5845→5848, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261221-00 자동 수집 등록 (35팩, 2026-12-21 00:13 KST)
 
 - 팩: Black Bear (slug black-bear), 라이선스: CC-BY 4.0, 제작자: Polyfork
