@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@90f35932dda0bc82b97c870436be68bf4214db15`
+> generated from `catalog.csv@b43f51171f7bb0a827dcf65f05e675ad4257d0e7`
 
 # 게임 에셋 카탈로그 위키
 
@@ -12,7 +12,7 @@
 - 이 위키의 자동 생성 문서는 직접 고치지 않습니다. 에셋이 바뀌면 두 스크립트를 다시 실행합니다(표준 라이브러리만 사용, 같은 입력이면 같은 출력).
 - 에셋마다 쪽을 따로 만들지 않습니다. 표의 이름을 누르면 제작자의 출처 페이지로 갑니다.
 - 손으로 쓰는 문서는 [사용 장부](usage-ledger.md) 하나뿐이며 생성기가 덮어쓰지 않습니다.
-- 현재 색인: 에셋 **5810개** (`catalog.csv@90f35932dda0bc82b97c870436be68bf4214db15`).
+- 현재 색인: 에셋 **5810개** (`catalog.csv@b43f51171f7bb0a827dcf65f05e675ad4257d0e7`).
 
 ## 링크
 
