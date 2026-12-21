@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@03e70e852dfdf1c5fd63faa3e0ea6a11e3ccaf24`
+> generated from `catalog.csv@b8da334e93716404ea5031e59a66ef8aa8775adf`
 
 # 3D 모델 모음 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4168개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4171개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · **9쪽** · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4168개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4171개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Camera operator](https://polyfork.dev/asset/camera-operator-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator/camera-operator.zip) | 2026-12-07 |
+| [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/desert-scorpion/desert-scorpion.zip) | 2026-12-07 |
+| [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/empty-picture-frame/empty-picture-frame.zip) | 2026-12-07 |
 | [Leading man](https://polyfork.dev/asset/leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man/leading-man.zip) | 2026-12-07 |
 | [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man-1930s-costume/leading-man-1930s-costume.zip) | 2026-12-07 |
 | [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/location-sound-recorder-cart/location-sound-recorder-cart.zip) | 2026-12-07 |
@@ -414,6 +417,3 @@
 | [Low-res pistol](https://opengameart.org/content/low-res-pistol) | `model-3d` | arcade\_b | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-low-res-pistol/low-res-pistol.zip) | 2026-11-19 |
 | [Lowpoly pixelart Gatling Gun, Tank and Grass Terrain](https://opengameart.org/content/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain) | `model-3d` | soyGus | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain.zip) | 2026-11-19 |
 | [Lowpoly Shoe](https://opengameart.org/content/lowpoly-shoe) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/lowpoly-shoe/lowpoly-shoe.zip) | 2026-11-19 |
-| [Ludo](https://opengameart.org/content/ludo-0) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/ludo-0/ludo-0.zip) | 2026-11-19 |
-| [Medieval Props textured](https://opengameart.org/content/medieval-props-textured) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/medieval-props-textured/medieval-props-textured.zip) | 2026-11-19 |
-| [Mine Cart Set](https://opengameart.org/content/mine-cart-set) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/mine-cart-set/mine-cart-set.zip) | 2026-11-19 |

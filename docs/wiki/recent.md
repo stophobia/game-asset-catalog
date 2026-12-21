@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@03e70e852dfdf1c5fd63faa3e0ea6a11e3ccaf24`
+> generated from `catalog.csv@b8da334e93716404ea5031e59a66ef8aa8775adf`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-service-rifle/bolt-action-service-rifle.zip) | 2026-12-21 |
 | [Bolted ladder](https://polyfork.dev/asset/bolted-ladder-da8166) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolted-ladder/bolted-ladder.zip) | 2026-12-21 |
@@ -90,7 +91,9 @@
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-black-pine/japanese-black-pine.zip) | 2026-12-21 |
 | [Pedestrian Deck Module](https://polyfork.dev/asset/pedestrian-deck-module-6f7d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pedestrian-deck-module/pedestrian-deck-module.zip) | 2026-12-21 |
 | [Plaza de Armas Glorieta](https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/plaza-de-armas-glorieta/plaza-de-armas-glorieta.zip) | 2026-12-21 |
+| [Providencia Mid-Rise Office Block](https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/providencia-mid-rise-office-block/providencia-mid-rise-office-block.zip) | 2026-12-21 |
 | [Sanhattan Glass Office Tower](https://polyfork.dev/asset/sanhattan-glass-office-tower-4e8743) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sanhattan-glass-office-tower/sanhattan-glass-office-tower.zip) | 2026-12-21 |
+| [Santiago City Bus](https://polyfork.dev/asset/santiago-city-bus-719ebe) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/santiago-city-bus/santiago-city-bus.zip) | 2026-12-21 |
 | [Seafood Market Stall](https://polyfork.dev/asset/seafood-market-stall-de1fa1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/seafood-market-stall/seafood-market-stall.zip) | 2026-12-21 |
 | [Torre Entel, Santiago](https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/torre-entel-santiago/torre-entel-santiago.zip) | 2026-12-21 |
 | [Wako Clock Tower, Ginza, Tokyo](https://polyfork.dev/asset/curved-corner-limestone-clock-3972ba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/wako-clock-tower-ginza-tokyo/wako-clock-tower-ginza-tokyo.zip) | 2026-12-21 |
@@ -110,6 +113,3 @@
 | [Bar Stool (878f03)](https://polyfork.dev/asset/bar-stool-878f03) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bar-stool-878f03/bar-stool-878f03.zip) | 2026-12-20 |
 | [Bar-Top Video Poker Unit](https://polyfork.dev/asset/bar-top-video-poker-d53867) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bar-top-video-poker-unit/bar-top-video-poker-unit.zip) | 2026-12-20 |
 | [Barbarian Miniature](https://polyfork.dev/asset/barbarian-miniature-983b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barbarian-miniature/barbarian-miniature.zip) | 2026-12-20 |
-| [Barbed Wire Fence Section](https://polyfork.dev/asset/barbed-wire-fence-section-a01906) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barbed-wire-fence-section/barbed-wire-fence-section.zip) | 2026-12-20 |
-| [Barber and Bath House](https://polyfork.dev/asset/barber-and-bath-house-e0ff5c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barber-and-bath-house/barber-and-bath-house.zip) | 2026-12-20 |
-| [Bard Miniature](https://polyfork.dev/asset/bard-miniature-274f82) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bard-miniature/bard-miniature.zip) | 2026-12-20 |

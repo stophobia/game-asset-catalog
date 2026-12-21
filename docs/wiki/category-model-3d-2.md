@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@03e70e852dfdf1c5fd63faa3e0ea6a11e3ccaf24`
+> generated from `catalog.csv@b8da334e93716404ea5031e59a66ef8aa8775adf`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4168개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4171개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4168개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4171개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Airport Hotel](https://polyfork.dev/asset/airport-hotel-1a1e0a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airport-hotel/airport-hotel.zip) | 2026-12-18 |
+| [Airport Security Officer](https://polyfork.dev/asset/airport-security-officer-8fd38a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airport-security-officer/airport-security-officer.zip) | 2026-12-18 |
+| [Airport Terrain](https://polyfork.dev/asset/airport-terrain-0871f3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airport-terrain/airport-terrain.zip) | 2026-12-18 |
 | [Airside Service Road Tile](https://polyfork.dev/asset/airside-service-road-tile-f644dd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airside-service-road-tile/airside-service-road-tile.zip) | 2026-12-18 |
 | [Airstairs Truck](https://polyfork.dev/asset/airstairs-truck-de0f4b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airstairs-truck/airstairs-truck.zip) | 2026-12-18 |
 | [Aisle Dome Safety Mirror](https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aisle-dome-safety-mirror/aisle-dome-safety-mirror.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Old house -Argentina- 1872 -2](https://opengameart.org/content/old-house-argentina-1872-2) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-old-house-argentina-1872-2-v1/oga-old-house-argentina-1872-2.zip) | 2026-12-17 |
 | [Old kitchenware](https://opengameart.org/content/old-kitchenware) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-old-kitchenware/oga-old-kitchenware.zip) | 2026-12-17 |
 | [Old shelves](https://opengameart.org/content/old-shelves) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-old-shelves/oga-old-shelves.zip) | 2026-12-17 |
-| [Open crate](https://opengameart.org/content/open-crate) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-open-crate/oga-open-crate.zip) | 2026-12-17 |
-| [OverScore Proxy - Modular Low-Poly Female Character Creation Set](https://opengameart.org/content/overscore-proxy-modular-low-poly-female-character-creation-set) | `model-3d` | overscore\_media | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-overscore-proxy-modular-low-poly-female-character-creation-set-v1/oga-overscore-proxy-modular-low-poly-female-character-creation-set.zip) | 2026-12-17 |
-| [plate with food](https://opengameart.org/content/plate-with-food) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-plate-with-food/oga-plate-with-food.zip) | 2026-12-17 |

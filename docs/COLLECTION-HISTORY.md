@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261221-18 자동 수집 등록 (3팩, 2026-12-21 18:47 KST)
+
+- 팩: Adobe Barrio House (slug adobe-barrio-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adobe-barrio-house-73d549
+- 저장: assets-3d-polyfork adobe-barrio-house/adobe-barrio-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5926→5929, 기존 행 불변 확인
+- 팩: Providencia Mid-Rise Office Block (slug providencia-mid-rise-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9
+- 저장: assets-3d-polyfork providencia-mid-rise-office-block/providencia-mid-rise-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5926→5929, 기존 행 불변 확인
+- 팩: Santiago City Bus (slug santiago-city-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/santiago-city-bus-719ebe
+- 저장: assets-3d-polyfork santiago-city-bus/santiago-city-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5926→5929, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261221-17 자동 수집 등록 (35팩, 2026-12-21 17:47 KST)
 
 - 팩: Brass-fitted water butt (slug brass-fitted-water-butt), 라이선스: CC-BY 4.0, 제작자: Polyfork

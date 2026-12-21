@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@03e70e852dfdf1c5fd63faa3e0ea6a11e3ccaf24`
+> generated from `catalog.csv@b8da334e93716404ea5031e59a66ef8aa8775adf`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5926개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5929개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1002 | 1002 | 예 |
+| cc-by | CC-BY | 1005 | 1005 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 855 |
+| CC-BY 4.0 | cc-by | O | 858 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,10 +59,11 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1145개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1148개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | Polyfork | CC-BY 4.0 | Adobe Barrio House by Polyfork (https://polyfork.dev/asset/adobe-barrio-house-73d549), CC BY 4.0 | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | Polyfork | CC-BY 4.0 | Bolt-Action Rifle by Polyfork (https://polyfork.dev/asset/bolt-action-rifle-2f1793), CC BY 4.0 | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | Polyfork | CC-BY 4.0 | Bolt-Action Service Rifle by Polyfork (https://polyfork.dev/asset/righthand-item-6c7ff0), CC BY 4.0 | 2026-12-21 |
 | [Bolted ladder](https://polyfork.dev/asset/bolted-ladder-da8166) | Polyfork | CC-BY 4.0 | Bolted ladder by Polyfork (https://polyfork.dev/asset/bolted-ladder-da8166), CC BY 4.0 | 2026-12-21 |
@@ -140,7 +141,9 @@
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | Polyfork | CC-BY 4.0 | Japanese Black Pine by Polyfork (https://polyfork.dev/asset/japanese-black-pine-153c54), CC BY 4.0 | 2026-12-21 |
 | [Pedestrian Deck Module](https://polyfork.dev/asset/pedestrian-deck-module-6f7d81) | Polyfork | CC-BY 4.0 | Pedestrian Deck Module by Polyfork (https://polyfork.dev/asset/pedestrian-deck-module-6f7d81), CC BY 4.0 | 2026-12-21 |
 | [Plaza de Armas Glorieta](https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a) | Polyfork | CC-BY 4.0 | Plaza de Armas Glorieta by Polyfork (https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a), CC BY 4.0 | 2026-12-21 |
+| [Providencia Mid-Rise Office Block](https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9) | Polyfork | CC-BY 4.0 | Providencia Mid-Rise Office Block by Polyfork (https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9), CC BY 4.0 | 2026-12-21 |
 | [Sanhattan Glass Office Tower](https://polyfork.dev/asset/sanhattan-glass-office-tower-4e8743) | Polyfork | CC-BY 4.0 | Sanhattan Glass Office Tower by Polyfork (https://polyfork.dev/asset/sanhattan-glass-office-tower-4e8743), CC BY 4.0 | 2026-12-21 |
+| [Santiago City Bus](https://polyfork.dev/asset/santiago-city-bus-719ebe) | Polyfork | CC-BY 4.0 | Santiago City Bus by Polyfork (https://polyfork.dev/asset/santiago-city-bus-719ebe), CC BY 4.0 | 2026-12-21 |
 | [Seafood Market Stall](https://polyfork.dev/asset/seafood-market-stall-de1fa1) | Polyfork | CC-BY 4.0 | Seafood Market Stall by Polyfork (https://polyfork.dev/asset/seafood-market-stall-de1fa1), CC BY 4.0 | 2026-12-21 |
 | [Torre Entel, Santiago](https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784) | Polyfork | CC-BY 4.0 | Torre Entel, Santiago by Polyfork (https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784), CC BY 4.0 | 2026-12-21 |
 | [Wako Clock Tower, Ginza, Tokyo](https://polyfork.dev/asset/curved-corner-limestone-clock-3972ba) | Polyfork | CC-BY 4.0 | Wako Clock Tower, Ginza, Tokyo by Polyfork (https://polyfork.dev/asset/curved-corner-limestone-clock-3972ba), CC BY 4.0 | 2026-12-21 |
