@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b8da334e93716404ea5031e59a66ef8aa8775adf`
+> generated from `catalog.csv@1b1d8fe911f7f6b13462774b738cd32c989e18a6`
 
 # 레이저 이펙트 모음
 
