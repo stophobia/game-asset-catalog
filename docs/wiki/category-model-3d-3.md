@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9da409f83ce7232b9c3cdcd33257e76213b38915`
+> generated from `catalog.csv@17ef7f45a325ee647e21ee21cb3f941f00c728bc`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4251개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4254개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽** · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4251개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4254개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Stickman Stickman](https://opengameart.org/content/stickman-stickman) | `model-3d` | Eldritch Grim | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-stickman-stickman/oga-stickman-stickman.zip) | 2026-12-18 |
+| [Street lights](https://opengameart.org/content/street-lights) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-street-lights/oga-street-lights.zip) | 2026-12-18 |
+| [Street tiles - Tramo calles](https://opengameart.org/content/street-tiles-tramo-calles) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-street-tiles-tramo-calles/oga-street-tiles-tramo-calles.zip) | 2026-12-18 |
 | [Sword + Scabbard](https://opengameart.org/content/sword-scabbard) | `model-3d` | IkBenAnders | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-sword-scabbard/oga-sword-scabbard.zip) | 2026-12-18 |
 | [Tokyo lamp](https://opengameart.org/content/tokyo-lamp) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-tokyo-lamp/oga-tokyo-lamp.zip) | 2026-12-18 |
 | [Tomato Box](https://opengameart.org/content/tomato-box) | `model-3d` | Kutejnikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-tomato-box/oga-tomato-box.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Poly Haven Museum of History (HDRI)](https://polyhaven.com/a/museum_of_history) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-museum_of_history-v1/polyhaven-museum_of_history.zip) | 2026-12-17 |
 | [Poly Haven Museumplein (HDRI)](https://polyhaven.com/a/museumplein) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-museumplein-v1/polyhaven-museumplein.zip) | 2026-12-17 |
 | [Poly Haven Music Hall 01 (HDRI)](https://polyhaven.com/a/music_hall_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-music_hall_01-v1/polyhaven-music_hall_01.zip) | 2026-12-17 |
-| [Poly Haven Music Hall 02 (HDRI)](https://polyhaven.com/a/music_hall_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-music_hall_02-v1/polyhaven-music_hall_02.zip) | 2026-12-17 |
-| [Poly Haven Mutianyu (HDRI)](https://polyhaven.com/a/mutianyu) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-mutianyu-v1/polyhaven-mutianyu.zip) | 2026-12-17 |
-| [Poly Haven Nagoya Wall Path (HDRI)](https://polyhaven.com/a/nagoya_wall_path) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-nagoya_wall_path-v1/polyhaven-nagoya_wall_path.zip) | 2026-12-17 |

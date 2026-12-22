@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9da409f83ce7232b9c3cdcd33257e76213b38915`
+> generated from `catalog.csv@17ef7f45a325ee647e21ee21cb3f941f00c728bc`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -85,10 +85,13 @@
 | [Campfire Parent](https://polyfork.dev/asset/campfire-parent-b1c0d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire-parent/campfire-parent.zip) | 2026-12-22 |
 | [Campground & Lake Terrain](https://polyfork.dev/asset/campground-lake-terrain-b5f899) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-lake-terrain/campground-lake-terrain.zip) | 2026-12-22 |
 | [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | `model-3d` | Zelkami | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cryptoclidus/sketchfab-cryptoclidus.zip) | 2026-12-22 |
+| [Crystal-Capped Obelisk](https://polyfork.dev/asset/crystal-capped-obelisk-d128c5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-capped-obelisk/crystal-capped-obelisk.zip) | 2026-12-22 |
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | `model-3d` | pravees\_3d | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cute-human-creature/sketchfab-cute-human-creature.zip) | 2026-12-22 |
 | [Diver Hand Lamp](https://polyfork.dev/asset/diver-hand-lamp-27bed9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/diver-hand-lamp/diver-hand-lamp.zip) | 2026-12-22 |
+| [Fallen Frieze Block](https://polyfork.dev/asset/fallen-frieze-block-019e43) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fallen-frieze-block/fallen-frieze-block.zip) | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
+| [Orichalcum Trident](https://polyfork.dev/asset/orichalcum-trident-9802f6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/orichalcum-trident/orichalcum-trident.zip) | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | `model-3d` | Víctu | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-sakura/sketchfab-sakura.zip) | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |
 | [Spiral Relief Urn](https://polyfork.dev/asset/spiral-relief-urn-8a957d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spiral-relief-urn/spiral-relief-urn.zip) | 2026-12-22 |
@@ -110,6 +113,3 @@
 | [Bougainvillea](https://polyfork.dev/asset/bougainvillea-cb4728) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bougainvillea/bougainvillea.zip) | 2026-12-21 |
 | [Bougainvillea Wall](https://polyfork.dev/asset/bougainvillea-wall-b67305) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bougainvillea-wall/bougainvillea-wall.zip) | 2026-12-21 |
 | [Boulder Field Cluster](https://polyfork.dev/asset/boulder-field-cluster-08e364) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boulder-field-cluster/boulder-field-cluster.zip) | 2026-12-21 |
-| [Boundary Fence Run](https://polyfork.dev/asset/boundary-fence-run-ed6782) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boundary-fence-run/boundary-fence-run.zip) | 2026-12-21 |
-| [Bounding Box Cage](https://polyfork.dev/asset/bounding-box-cage-57c3d1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bounding-box-cage/bounding-box-cage.zip) | 2026-12-21 |
-| [Bow](https://polyfork.dev/asset/bow-9a225d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bow/bow.zip) | 2026-12-21 |

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-00 자동 수집 등록 (3팩, 2026-12-23 00:48 KST)
+
+- 팩: Crystal-Capped Obelisk (slug crystal-capped-obelisk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-capped-obelisk-d128c5
+- 저장: assets-3d-polyfork crystal-capped-obelisk/crystal-capped-obelisk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6009→6012, 기존 행 불변 확인
+- 팩: Fallen Frieze Block (slug fallen-frieze-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/fallen-frieze-block-019e43
+- 저장: assets-3d-polyfork fallen-frieze-block/fallen-frieze-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6009→6012, 기존 행 불변 확인
+- 팩: Orichalcum Trident (slug orichalcum-trident), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/orichalcum-trident-9802f6
+- 저장: assets-3d-polyfork orichalcum-trident/orichalcum-trident.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6009→6012, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261222-16 자동 수집 등록 (35팩, 2026-12-22 16:56 KST)
 
 - 팩: Atlantean Plaza Paving Tile (slug atlantean-plaza-paving-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
