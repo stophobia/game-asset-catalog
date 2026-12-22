@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@47301555b5947a0377f4e4bd90270920ce603990`
+> generated from `catalog.csv@1032a6b98f29ef786866ba0500b390575560d679`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4213개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4216개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4213개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4216개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -55,10 +55,13 @@
 | [Cafe Parasol](https://polyfork.dev/asset/cafe-parasol-61a313) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cafe-parasol/cafe-parasol.zip) | 2026-12-22 |
 | [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | `model-3d` | Zelkami | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cryptoclidus/sketchfab-cryptoclidus.zip) | 2026-12-22 |
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | `model-3d` | pravees\_3d | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cute-human-creature/sketchfab-cute-human-creature.zip) | 2026-12-22 |
+| [Diver Hand Lamp](https://polyfork.dev/asset/diver-hand-lamp-27bed9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/diver-hand-lamp/diver-hand-lamp.zip) | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | `model-3d` | Víctu | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-sakura/sketchfab-sakura.zip) | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |
+| [Spiral Relief Urn](https://polyfork.dev/asset/spiral-relief-urn-8a957d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spiral-relief-urn/spiral-relief-urn.zip) | 2026-12-22 |
+| [Stone Shell Bench](https://polyfork.dev/asset/stone-shell-bench-25a581) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-shell-bench/stone-shell-bench.zip) | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-service-rifle/bolt-action-service-rifle.zip) | 2026-12-21 |
@@ -414,6 +417,3 @@
 | [Palacio de Bellas Artes, Mexico City](https://polyfork.dev/asset/white-marble-orange-domed-e052c7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/palacio-de-bellas-artes-mexico-city/palacio-de-bellas-artes-mexico-city.zip) | 2026-12-19 |
 | [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ragdoll-cat/ragdoll-cat.zip) | 2026-12-19 |
 | [Rope Knot](https://polyfork.dev/asset/rope-knot-f7b0d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rope-knot/rope-knot.zip) | 2026-12-19 |
-| [Siamese Cat](https://polyfork.dev/asset/siamese-cat-4e8612) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/siamese-cat/siamese-cat.zip) | 2026-12-19 |
-| [Vinyl Tunnel Greenhouse](https://polyfork.dev/asset/vinyl-tunnel-greenhouse-457ea4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/vinyl-tunnel-greenhouse/vinyl-tunnel-greenhouse.zip) | 2026-12-19 |
-| [Water Droplet](https://polyfork.dev/asset/water-droplet-ed9c9e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/water-droplet/water-droplet.zip) | 2026-12-19 |

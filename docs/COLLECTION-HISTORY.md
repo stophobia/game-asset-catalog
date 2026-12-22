@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261222-10 자동 수집 등록 (3팩, 2026-12-22 10:51 KST)
+
+- 팩: Diver Hand Lamp (slug diver-hand-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/diver-hand-lamp-27bed9
+- 저장: assets-3d-polyfork diver-hand-lamp/diver-hand-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5971→5974, 기존 행 불변 확인
+- 팩: Spiral Relief Urn (slug spiral-relief-urn), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/spiral-relief-urn-8a957d
+- 저장: assets-3d-polyfork spiral-relief-urn/spiral-relief-urn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5971→5974, 기존 행 불변 확인
+- 팩: Stone Shell Bench (slug stone-shell-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/stone-shell-bench-25a581
+- 저장: assets-3d-polyfork stone-shell-bench/stone-shell-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5971→5974, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261222-10 자동 수집 등록 (35팩, 2026-12-22 10:21 KST)
 
 - 팩: Buckboard Wagon (slug buckboard-wagon), 라이선스: CC-BY 4.0, 제작자: Polyfork
