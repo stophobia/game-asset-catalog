@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1032a6b98f29ef786866ba0500b390575560d679`
+> generated from `catalog.csv@f04b654eec46ef2670be5c77241654b45768a5c0`
 
 # 번개 이펙트 모음
 
