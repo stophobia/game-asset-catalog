@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261224-06 자동 수집 등록 (3팩, 2026-12-24 06:33 KST)
+
+- 팩: Park azumaya shelter (slug park-azumaya-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/park-azumaya-shelter-38e160
+- 저장: assets-3d-polyfork park-azumaya-shelter/park-azumaya-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6131→6134, 기존 행 불변 확인
+- 팩: Warehouse ridge lantern (slug warehouse-ridge-lantern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f
+- 저장: assets-3d-polyfork warehouse-ridge-lantern/warehouse-ridge-lantern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6131→6134, 기존 행 불변 확인
+- 팩: Weeping Willow Tree (slug weeping-willow-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/weeping-willow-tree-86ff7e
+- 저장: assets-3d-polyfork weeping-willow-tree/weeping-willow-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6131→6134, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261224-05 자동 수집 등록 (35팩, 2026-12-24 05:37 KST)
 
 - 팩: Casino Die (slug casino-die), 라이선스: CC-BY 4.0, 제작자: Polyfork

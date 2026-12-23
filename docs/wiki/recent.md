@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@71f06e982293ee4a24e0aaeffe9bd7e9ffc2f4d0`
+> generated from `catalog.csv@81a59b5a99930f7bd4147bf3a1bdc944e68e7fdc`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -50,7 +50,10 @@
 | [Ceiling Pendant](https://polyfork.dev/asset/ceiling-pendant-d21307) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-pendant/ceiling-pendant.zip) | 2026-12-24 |
 | [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
 | [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/orichalcum-gate-door/orichalcum-gate-door.zip) | 2026-12-24 |
+| [Park azumaya shelter](https://polyfork.dev/asset/park-azumaya-shelter-38e160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/park-azumaya-shelter/park-azumaya-shelter.zip) | 2026-12-24 |
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
+| [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/warehouse-ridge-lantern/warehouse-ridge-lantern.zip) | 2026-12-24 |
+| [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/weeping-willow-tree/weeping-willow-tree.zip) | 2026-12-24 |
 | [Angry Mask](https://polyfork.dev/asset/angry-mask-aed276) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/angry-mask/angry-mask.zip) | 2026-12-23 |
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-market-stall/atlantean-market-stall.zip) | 2026-12-23 |
 | [Atlantean Stair Flight](https://polyfork.dev/asset/atlantean-stair-flight-bfbbab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-stair-flight/atlantean-stair-flight.zip) | 2026-12-23 |
@@ -110,6 +113,3 @@
 | [Caroler](https://polyfork.dev/asset/caroler-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/caroler/caroler.zip) | 2026-12-23 |
 | [Carrera a la Chilena Straight](https://polyfork.dev/asset/carrera-a-la-chilena-fd9544) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carrera-a-la-chilena-straight/carrera-a-la-chilena-straight.zip) | 2026-12-23 |
 | [Carreta](https://polyfork.dev/asset/carreta-caeccd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carreta/carreta.zip) | 2026-12-23 |
-| [Carrot](https://polyfork.dev/asset/carrot-1f7e61) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carrot/carrot.zip) | 2026-12-23 |
-| [Carrying Chair](https://polyfork.dev/asset/carrying-chair-6f0e62) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carrying-chair/carrying-chair.zip) | 2026-12-23 |
-| [Carton Flow Rack](https://polyfork.dev/asset/carton-flow-rack-da4815) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carton-flow-rack/carton-flow-rack.zip) | 2026-12-23 |

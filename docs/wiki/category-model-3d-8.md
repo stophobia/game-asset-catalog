@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@71f06e982293ee4a24e0aaeffe9bd7e9ffc2f4d0`
+> generated from `catalog.csv@81a59b5a99930f7bd4147bf3a1bdc944e68e7fdc`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4373개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4376개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4373개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4376개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Ramen](https://opengameart.org/content/ramen) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-ramen-v1/oga-ramen.zip) | 2026-12-16 |
+| [Ravioli with tomato sauce and cheese.](https://opengameart.org/content/ravioli-with-tomato-sauce-and-cheese) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-ravioli-with-tomato-sauce-and-cheese/oga-ravioli-with-tomato-sauce-and-cheese.zip) | 2026-12-16 |
+| [Residential building (lowpoly apartment block)](https://opengameart.org/content/residential-building-lowpoly-apartment-block) | `model-3d` | Mixazzz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-residential-building-lowpoly-apartment-block-v1/oga-residential-building-lowpoly-apartment-block.zip) | 2026-12-16 |
 | [Retro World 64](https://opengameart.org/content/retro-world-64) | `model-3d` | joyfulsquirrel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-retro-world-64/oga-retro-world-64.zip) | 2026-12-16 |
 | [Sandwich](https://opengameart.org/content/sandwich) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-sandwich-v1/oga-sandwich.zip) | 2026-12-16 |
 | [School from Moscow (lowpoly building)](https://opengameart.org/content/school-from-moscow-lowpoly-building) | `model-3d` | Mixazzz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-school-from-moscow-lowpoly-building-v1/oga-school-from-moscow-lowpoly-building.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Coastal Cliff 02](https://polyhaven.com/a/coastal_cliff_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coastal_cliff_02-v1/polyhaven-coastal_cliff_02.zip) | 2026-12-12 |
 | [Poly Haven Coffee Table Round 01](https://polyhaven.com/a/coffee_table_round_01) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-coffee_table_round_01/polyhaven-coffee_table_round_01.zip) | 2026-12-12 |
 | [Poly Haven Compost Bag 02](https://polyhaven.com/a/compost_bag_02) | `model-3d` | Satyaki Mandal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-compost_bag_02/polyhaven-compost_bag_02.zip) | 2026-12-12 |
-| [Poly Haven Compost Bags](https://polyhaven.com/a/compost_bags) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-compost_bags/polyhaven-compost_bags.zip) | 2026-12-12 |
-| [Poly Haven Concrete Cat Statue](https://polyhaven.com/a/concrete_cat_statue) | `model-3d` | Rico Cilliers, Riley Queen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-concrete_cat_statue/polyhaven-concrete_cat_statue.zip) | 2026-12-12 |
-| [Poly Haven Concrete Road Barrier](https://polyhaven.com/a/concrete_road_barrier) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-concrete_road_barrier/polyhaven-concrete_road_barrier.zip) | 2026-12-12 |

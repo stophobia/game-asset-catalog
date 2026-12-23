@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@71f06e982293ee4a24e0aaeffe9bd7e9ffc2f4d0`
+> generated from `catalog.csv@81a59b5a99930f7bd4147bf3a1bdc944e68e7fdc`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4373개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4376개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4373개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4376개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Cave Wall (HDRI)](https://polyhaven.com/a/cave_wall) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cave_wall-v1/polyhaven-cave_wall.zip) | 2026-12-16 |
+| [Poly Haven Cayley Interior (HDRI)](https://polyhaven.com/a/cayley_interior) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cayley_interior-v1/polyhaven-cayley_interior.zip) | 2026-12-16 |
+| [Poly Haven Cayley Lookout (HDRI)](https://polyhaven.com/a/cayley_lookout) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cayley_lookout-v1/polyhaven-cayley_lookout.zip) | 2026-12-16 |
 | [Poly Haven Cedar Bridge (HDRI)](https://polyhaven.com/a/cedar_bridge) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cedar_bridge-v1/polyhaven-cedar_bridge.zip) | 2026-12-16 |
 | [Poly Haven Cedar Bridge 2 (HDRI)](https://polyhaven.com/a/cedar_bridge_2) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cedar_bridge_2-v1/polyhaven-cedar_bridge_2.zip) | 2026-12-16 |
 | [Poly Haven Cedar Bridge Sunset 1 (HDRI)](https://polyhaven.com/a/cedar_bridge_sunset_1) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cedar_bridge_sunset_1-v1/polyhaven-cedar_bridge_sunset_1.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Mossy Rock (Texture)](https://polyhaven.com/a/mossy_rock) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mossy_rock-v1/polyhaven-mossy_rock.zip) | 2026-12-16 |
 | [Poly Haven Mossy Sandstone (Texture)](https://polyhaven.com/a/mossy_sandstone) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mossy_sandstone-v1/polyhaven-mossy_sandstone.zip) | 2026-12-16 |
 | [Poly Haven Mossy Stone Wall (Texture)](https://polyhaven.com/a/mossy_stone_wall) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mossy_stone_wall-v1/polyhaven-mossy_stone_wall.zip) | 2026-12-16 |
-| [Poly Haven Mud Cracked Dry 03 (Texture)](https://polyhaven.com/a/mud_cracked_dry_03) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mud_cracked_dry_03-v1/polyhaven-mud_cracked_dry_03.zip) | 2026-12-16 |
-| [Poly Haven Mud Cracked Dry Riverbed 002 (Texture)](https://polyhaven.com/a/mud_cracked_dry_riverbed_002) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mud_cracked_dry_riverbed_002-v1/polyhaven-mud_cracked_dry_riverbed_002.zip) | 2026-12-16 |
-| [Poly Haven Mud Forest (Texture)](https://polyhaven.com/a/mud_forest) | `model-3d` | eye-candy.xyz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mud_forest-v1/polyhaven-mud_forest.zip) | 2026-12-16 |
