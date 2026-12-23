@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f55149e42f506e0424d270fd1ef57d7357482861`
+> generated from `catalog.csv@30204f2334dcc34601d9d8e393679975ab7d621d`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,6 +14,7 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-market-stall/atlantean-market-stall.zip) | 2026-12-23 |
+| [Atlantean Stair Flight](https://polyfork.dev/asset/atlantean-stair-flight-bfbbab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-stair-flight/atlantean-stair-flight.zip) | 2026-12-23 |
 | [Campground Pine Stand](https://polyfork.dev/asset/campground-pine-stand-0bf4f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-pine-stand/campground-pine-stand.zip) | 2026-12-23 |
 | [Campground Rail Fence Run](https://polyfork.dev/asset/campground-rail-fence-run-524013) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-rail-fence-run/campground-rail-fence-run.zip) | 2026-12-23 |
 | [Camping Lantern](https://polyfork.dev/asset/camping-lantern-21d14b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camping-lantern/camping-lantern.zip) | 2026-12-23 |
@@ -49,7 +50,9 @@
 | [Car Park Tile](https://polyfork.dev/asset/car-park-tile-0fddaa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/car-park-tile/car-park-tile.zip) | 2026-12-23 |
 | [Car Park Tile (c14e8c)](https://polyfork.dev/asset/car-park-tile-c14e8c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/car-park-tile-c14e8c/car-park-tile-c14e8c.zip) | 2026-12-23 |
 | [Carbon-Arc Spotlight](https://polyfork.dev/asset/carbon-arc-spotlight-3902e8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carbon-arc-spotlight/carbon-arc-spotlight.zip) | 2026-12-23 |
+| [Glowing lanternfish](https://polyfork.dev/asset/glowing-lanternfish-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-lanternfish/glowing-lanternfish.zip) | 2026-12-23 |
 | [Glowing Sea Pen](https://polyfork.dev/asset/glowing-sea-pen-5312c0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-sea-pen/glowing-sea-pen.zip) | 2026-12-23 |
+| [Shell Fountain](https://polyfork.dev/asset/shell-fountain-675959) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-fountain/shell-fountain.zip) | 2026-12-23 |
 | [Shell Hand Lantern](https://polyfork.dev/asset/shell-hand-lantern-6bceba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-hand-lantern/shell-hand-lantern.zip) | 2026-12-23 |
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | `model-3d` | Damco | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-american-bison/sketchfab-american-bison.zip) | 2026-12-22 |
 | [Atlantean Plaza Paving Tile](https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-plaza-paving-tile/atlantean-plaza-paving-tile.zip) | 2026-12-22 |
@@ -110,6 +113,3 @@
 | [Camp Dutch Oven](https://polyfork.dev/asset/camp-dutch-oven-843dda) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camp-dutch-oven/camp-dutch-oven.zip) | 2026-12-22 |
 | [Camp Gate](https://polyfork.dev/asset/camp-gate-2de13f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camp-gate/camp-gate.zip) | 2026-12-22 |
 | [Camp Kitchen Table](https://polyfork.dev/asset/camp-kitchen-table-dfa2ab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camp-kitchen-table/camp-kitchen-table.zip) | 2026-12-22 |
-| [Camp Notice Board](https://polyfork.dev/asset/camp-notice-board-c0be42) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camp-notice-board/camp-notice-board.zip) | 2026-12-22 |
-| [Camp Tent](https://polyfork.dev/asset/camp-tent-3c5c89) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camp-tent/camp-tent.zip) | 2026-12-22 |
-| [Camp Water Jug](https://polyfork.dev/asset/camp-water-jug-1aba54) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camp-water-jug/camp-water-jug.zip) | 2026-12-22 |

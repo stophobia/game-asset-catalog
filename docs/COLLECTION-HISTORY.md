@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-10 자동 수집 등록 (3팩, 2026-12-23 10:16 KST)
+
+- 팩: Atlantean Stair Flight (slug atlantean-stair-flight), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-stair-flight-bfbbab
+- 저장: assets-3d-polyfork atlantean-stair-flight/atlantean-stair-flight.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6050→6053, 기존 행 불변 확인
+- 팩: Glowing lanternfish (slug glowing-lanternfish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/glowing-lanternfish-base
+- 저장: assets-3d-polyfork glowing-lanternfish/glowing-lanternfish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6050→6053, 기존 행 불변 확인
+- 팩: Shell Fountain (slug shell-fountain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shell-fountain-675959
+- 저장: assets-3d-polyfork shell-fountain/shell-fountain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6050→6053, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-06 자동 수집 등록 (38팩, 2026-12-23 06:06 KST)
 
 - 팩: Atlantean Market Stall (slug atlantean-market-stall), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f55149e42f506e0424d270fd1ef57d7357482861`
+> generated from `catalog.csv@30204f2334dcc34601d9d8e393679975ab7d621d`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6050개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6053개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1126 | 1126 | 예 |
+| cc-by | CC-BY | 1129 | 1129 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 979 |
+| CC-BY 4.0 | cc-by | O | 982 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,11 +59,12 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1269개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1272개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | Polyfork | CC-BY 4.0 | Atlantean Market Stall by Polyfork (https://polyfork.dev/asset/atlantean-market-stall-402081), CC BY 4.0 | 2026-12-23 |
+| [Atlantean Stair Flight](https://polyfork.dev/asset/atlantean-stair-flight-bfbbab) | Polyfork | CC-BY 4.0 | Atlantean Stair Flight by Polyfork (https://polyfork.dev/asset/atlantean-stair-flight-bfbbab), CC BY 4.0 | 2026-12-23 |
 | [Campground Pine Stand](https://polyfork.dev/asset/campground-pine-stand-0bf4f2) | Polyfork | CC-BY 4.0 | Campground Pine Stand by Polyfork (https://polyfork.dev/asset/campground-pine-stand-0bf4f2), CC BY 4.0 | 2026-12-23 |
 | [Campground Rail Fence Run](https://polyfork.dev/asset/campground-rail-fence-run-524013) | Polyfork | CC-BY 4.0 | Campground Rail Fence Run by Polyfork (https://polyfork.dev/asset/campground-rail-fence-run-524013), CC BY 4.0 | 2026-12-23 |
 | [Camping Lantern](https://polyfork.dev/asset/camping-lantern-21d14b) | Polyfork | CC-BY 4.0 | Camping Lantern by Polyfork (https://polyfork.dev/asset/camping-lantern-21d14b), CC BY 4.0 | 2026-12-23 |
@@ -99,7 +100,9 @@
 | [Car Park Tile](https://polyfork.dev/asset/car-park-tile-0fddaa) | Polyfork | CC-BY 4.0 | Car Park Tile by Polyfork (https://polyfork.dev/asset/car-park-tile-0fddaa), CC BY 4.0 | 2026-12-23 |
 | [Car Park Tile (c14e8c)](https://polyfork.dev/asset/car-park-tile-c14e8c) | Polyfork | CC-BY 4.0 | Car Park Tile by Polyfork (https://polyfork.dev/asset/car-park-tile-c14e8c), CC BY 4.0 | 2026-12-23 |
 | [Carbon-Arc Spotlight](https://polyfork.dev/asset/carbon-arc-spotlight-3902e8) | Polyfork | CC-BY 4.0 | Carbon-Arc Spotlight by Polyfork (https://polyfork.dev/asset/carbon-arc-spotlight-3902e8), CC BY 4.0 | 2026-12-23 |
+| [Glowing lanternfish](https://polyfork.dev/asset/glowing-lanternfish-base) | Polyfork | CC-BY 4.0 | Glowing lanternfish by Polyfork (https://polyfork.dev/asset/glowing-lanternfish-base), CC BY 4.0 | 2026-12-23 |
 | [Glowing Sea Pen](https://polyfork.dev/asset/glowing-sea-pen-5312c0) | Polyfork | CC-BY 4.0 | Glowing Sea Pen by Polyfork (https://polyfork.dev/asset/glowing-sea-pen-5312c0), CC BY 4.0 | 2026-12-23 |
+| [Shell Fountain](https://polyfork.dev/asset/shell-fountain-675959) | Polyfork | CC-BY 4.0 | Shell Fountain by Polyfork (https://polyfork.dev/asset/shell-fountain-675959), CC BY 4.0 | 2026-12-23 |
 | [Shell Hand Lantern](https://polyfork.dev/asset/shell-hand-lantern-6bceba) | Polyfork | CC-BY 4.0 | Shell Hand Lantern by Polyfork (https://polyfork.dev/asset/shell-hand-lantern-6bceba), CC BY 4.0 | 2026-12-23 |
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | Damco | CC-BY 4.0 | American Bison by Damco (https://sketchfab.com/jondameron5), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579 | 2026-12-22 |
 | [Atlantean Plaza Paving Tile](https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5) | Polyfork | CC-BY 4.0 | Atlantean Plaza Paving Tile by Polyfork (https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5), CC BY 4.0 | 2026-12-22 |
