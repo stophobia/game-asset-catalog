@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a9f7e4e23b388f590cc9971d437af05d669d117c`
+> generated from `catalog.csv@ce07bf6b7468eb1f324ef2bcfe75e63f32074675`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
+| [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/orichalcum-gate-door/orichalcum-gate-door.zip) | 2026-12-24 |
+| [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
 | [Angry Mask](https://polyfork.dev/asset/angry-mask-aed276) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/angry-mask/angry-mask.zip) | 2026-12-23 |
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-market-stall/atlantean-market-stall.zip) | 2026-12-23 |
 | [Atlantean Stair Flight](https://polyfork.dev/asset/atlantean-stair-flight-bfbbab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-stair-flight/atlantean-stair-flight.zip) | 2026-12-23 |
@@ -110,6 +113,3 @@
 | [Built-In Oven Housing](https://polyfork.dev/asset/built-in-oven-housing-d292c6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/built-in-oven-housing/built-in-oven-housing.zip) | 2026-12-22 |
 | [Bumblebee queen](https://polyfork.dev/asset/bumblebee-queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bumblebee-queen/bumblebee-queen.zip) | 2026-12-22 |
 | [Bumper Car](https://polyfork.dev/asset/bumper-car-eda915) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bumper-car/bumper-car.zip) | 2026-12-22 |
-| [Bunsen Burner](https://polyfork.dev/asset/bunsen-burner-445465) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bunsen-burner/bunsen-burner.zip) | 2026-12-22 |
-| [Bunting Run](https://polyfork.dev/asset/bunting-run-2ac207) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bunting-run/bunting-run.zip) | 2026-12-22 |
-| [Burial Chamber](https://polyfork.dev/asset/burial-chamber-e17837) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burial-chamber/burial-chamber.zip) | 2026-12-22 |

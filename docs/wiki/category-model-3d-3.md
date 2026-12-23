@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a9f7e4e23b388f590cc9971d437af05d669d117c`
+> generated from `catalog.csv@ce07bf6b7468eb1f324ef2bcfe75e63f32074675`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4335개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4338개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽** · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4335개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4338개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Wasteland Clouds (Pure Sky) (HDRI)](https://polyhaven.com/a/wasteland_clouds_puresky) | `model-3d` | Jarod Guest, Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wasteland_clouds_puresky-v1/polyhaven-wasteland_clouds_puresky.zip) | 2026-12-18 |
+| [Poly Haven Waterbuck Trail (HDRI)](https://polyhaven.com/a/waterbuck_trail) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-waterbuck_trail-v1/polyhaven-waterbuck_trail.zip) | 2026-12-18 |
+| [Poly Haven Waterkloof Farm (HDRI)](https://polyhaven.com/a/waterkloof_farm) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-waterkloof_farm-v1/polyhaven-waterkloof_farm.zip) | 2026-12-18 |
 | [Poly Haven Whale Skeleton (HDRI)](https://polyhaven.com/a/whale_skeleton) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-whale_skeleton-v1/polyhaven-whale_skeleton.zip) | 2026-12-18 |
 | [Poly Haven Whipple Creek Gazebo (HDRI)](https://polyhaven.com/a/whipple_creek_gazebo) | `model-3d` | Philip Modin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-whipple_creek_gazebo-v1/polyhaven-whipple_creek_gazebo.zip) | 2026-12-18 |
 | [Poly Haven Whipple Creek Regional Park 01 (HDRI)](https://polyhaven.com/a/whipple_creek_regional_park_01) | `model-3d` | Philip Modin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-whipple_creek_regional_park_01-v1/polyhaven-whipple_creek_regional_park_01.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Poly Haven Kourion Stadium (HDRI)](https://polyhaven.com/a/kourion_stadium) | `model-3d` | Jarod Guest, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kourion_stadium-v1/polyhaven-kourion_stadium.zip) | 2026-12-17 |
 | [Poly Haven Ladybrand Heritage House (HDRI)](https://polyhaven.com/a/ladybrand_heritage_house) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-ladybrand_heritage_house-v1/polyhaven-ladybrand_heritage_house.zip) | 2026-12-17 |
 | [Poly Haven Lago d'Isola (HDRI)](https://polyhaven.com/a/lago_disola) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-lago_disola-v1/polyhaven-lago_disola.zip) | 2026-12-17 |
-| [Poly Haven Lake Pier (HDRI)](https://polyhaven.com/a/lake_pier) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-lake_pier-v1/polyhaven-lake_pier.zip) | 2026-12-17 |
-| [Poly Haven Lakes (HDRI)](https://polyhaven.com/a/lakes) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-lakes-v1/polyhaven-lakes.zip) | 2026-12-17 |
-| [Poly Haven Lakeside (HDRI)](https://polyhaven.com/a/lakeside) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-lakeside-v1/polyhaven-lakeside.zip) | 2026-12-17 |
