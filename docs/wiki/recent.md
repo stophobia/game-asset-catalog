@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5d1a7ff333fc42571ae71a2e4882bc9cafc4e539`
+> generated from `catalog.csv@a9f7e4e23b388f590cc9971d437af05d669d117c`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -87,9 +87,12 @@
 | [Glow-Lichen Basalt Rock](https://polyfork.dev/asset/glow-lichen-basalt-rock-534a67) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glow-lichen-basalt-rock/glow-lichen-basalt-rock.zip) | 2026-12-23 |
 | [Glowing lanternfish](https://polyfork.dev/asset/glowing-lanternfish-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-lanternfish/glowing-lanternfish.zip) | 2026-12-23 |
 | [Glowing Sea Pen](https://polyfork.dev/asset/glowing-sea-pen-5312c0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-sea-pen/glowing-sea-pen.zip) | 2026-12-23 |
+| [Nile Field Tile](https://polyfork.dev/asset/nile-field-tile-f9bea7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nile-field-tile/nile-field-tile.zip) | 2026-12-23 |
+| [Santiago Metro Red Diamond Totem](https://polyfork.dev/asset/santiago-metro-red-diamond-ea7814) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/santiago-metro-red-diamond-totem/santiago-metro-red-diamond-totem.zip) | 2026-12-23 |
 | [Shell Fountain](https://polyfork.dev/asset/shell-fountain-675959) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-fountain/shell-fountain.zip) | 2026-12-23 |
 | [Shell Hand Lantern](https://polyfork.dev/asset/shell-hand-lantern-6bceba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-hand-lantern/shell-hand-lantern.zip) | 2026-12-23 |
 | [Shell Lyre](https://polyfork.dev/asset/shell-lyre-f4c556) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-lyre/shell-lyre.zip) | 2026-12-23 |
+| [Student with a backpack](https://polyfork.dev/asset/student-with-a-backpack-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/student-with-a-backpack/student-with-a-backpack.zip) | 2026-12-23 |
 | [Wall Emblem Relief](https://polyfork.dev/asset/wall-emblem-relief-84dee2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/wall-emblem-relief/wall-emblem-relief.zip) | 2026-12-23 |
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | `model-3d` | Damco | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-american-bison/sketchfab-american-bison.zip) | 2026-12-22 |
 | [Atlantean Plaza Paving Tile](https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-plaza-paving-tile/atlantean-plaza-paving-tile.zip) | 2026-12-22 |
@@ -110,6 +113,3 @@
 | [Bunsen Burner](https://polyfork.dev/asset/bunsen-burner-445465) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bunsen-burner/bunsen-burner.zip) | 2026-12-22 |
 | [Bunting Run](https://polyfork.dev/asset/bunting-run-2ac207) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bunting-run/bunting-run.zip) | 2026-12-22 |
 | [Burial Chamber](https://polyfork.dev/asset/burial-chamber-e17837) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burial-chamber/burial-chamber.zip) | 2026-12-22 |
-| [Burial Niche Wall](https://polyfork.dev/asset/burial-niche-wall-1b937f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burial-niche-wall/burial-niche-wall.zip) | 2026-12-22 |
-| [Burrito](https://polyfork.dev/asset/burrito-5208d8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burrito/burrito.zip) | 2026-12-22 |
-| [Burro With Marigold Panniers](https://polyfork.dev/asset/burro-with-marigold-panniers-1f04ab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burro-with-marigold-panniers/burro-with-marigold-panniers.zip) | 2026-12-22 |

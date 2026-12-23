@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5d1a7ff333fc42571ae71a2e4882bc9cafc4e539`
+> generated from `catalog.csv@a9f7e4e23b388f590cc9971d437af05d669d117c`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4332개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4335개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4332개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4335개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Voxel Pumpkin](https://opengameart.org/content/voxel-pumpkin) | `model-3d` | MonoTone | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-voxel-pumpkin/oga-voxel-pumpkin.zip) | 2026-12-16 |
+| [voxel roboter](https://opengameart.org/content/voxel-roboter) | `model-3d` | mattn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-voxel-roboter/oga-voxel-roboter.zip) | 2026-12-16 |
+| [Voxel Vending Machine](https://opengameart.org/content/voxel-vending-machine) | `model-3d` | MonoTone | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-voxel-vending-machine/oga-voxel-vending-machine.zip) | 2026-12-16 |
 | [VRoid Studio CC0 models](https://opengameart.org/content/vroid-studio-cc0-models) | `model-3d` | VRoid Project | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-vroid-studio-cc0-models-v1/oga-vroid-studio-cc0-models.zip) | 2026-12-16 |
 | [Warehouse building, low poly](https://opengameart.org/content/warehouse-building-low-poly) | `model-3d` | 32kda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-warehouse-building-low-poly-v1/oga-warehouse-building-low-poly.zip) | 2026-12-16 |
 | [Warrior Female - 3D model](https://opengameart.org/content/warrior-female-3d-model) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-warrior-female-3d-model-v1/oga-warrior-female-3d-model.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Fire Hydrant](https://polyhaven.com/a/fire_hydrant) | `model-3d` | Gonçalo Felício | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fire_hydrant/polyhaven-fire_hydrant.zip) | 2026-12-12 |
 | [Poly Haven Fish Knife](https://polyhaven.com/a/fish_knife) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fish_knife/polyhaven-fish_knife.zip) | 2026-12-12 |
 | [Poly Haven Fishermans Hat](https://polyhaven.com/a/fishermans_hat) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fishermans_hat/polyhaven-fishermans_hat.zip) | 2026-12-12 |
-| [Poly Haven Flathead Screwdriver](https://polyhaven.com/a/flathead_screwdriver) | `model-3d` | Dylan Detwiller | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flathead_screwdriver/polyhaven-flathead_screwdriver.zip) | 2026-12-12 |
-| [Poly Haven Flower Empodium](https://polyhaven.com/a/flower_empodium) | `model-3d` | Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_empodium/polyhaven-flower_empodium.zip) | 2026-12-12 |
-| [Poly Haven Flower Gazania](https://polyhaven.com/a/flower_gazania) | `model-3d` | James Ray Cock, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_gazania/polyhaven-flower_gazania.zip) | 2026-12-12 |

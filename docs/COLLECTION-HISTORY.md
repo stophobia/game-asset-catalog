@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-17 자동 수집 등록 (3팩, 2026-12-23 17:42 KST)
+
+- 팩: Nile Field Tile (slug nile-field-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/nile-field-tile-f9bea7
+- 저장: assets-3d-polyfork nile-field-tile/nile-field-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6090→6093, 기존 행 불변 확인
+- 팩: Santiago Metro Red Diamond Totem (slug santiago-metro-red-diamond-totem), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/santiago-metro-red-diamond-ea7814
+- 저장: assets-3d-polyfork santiago-metro-red-diamond-totem/santiago-metro-red-diamond-totem.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6090→6093, 기존 행 불변 확인
+- 팩: Student with a backpack (slug student-with-a-backpack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/student-with-a-backpack-base
+- 저장: assets-3d-polyfork student-with-a-backpack/student-with-a-backpack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6090→6093, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-16 자동 수집 등록 (37팩, 2026-12-23 16:24 KST)
 
 - 팩: Angry Mask (slug angry-mask), 라이선스: CC-BY 4.0, 제작자: Polyfork
