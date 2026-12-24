@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4feaba2658a359bff5b64798d526ec8c90a17df3`
+> generated from `catalog.csv@41d7c692faac9006bab9d24c620777e44781025d`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-manta-ray/glowing-manta-ray.zip) | 2026-12-25 |
+| [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-samurai/japanese-samurai.zip) | 2026-12-25 |
+| [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trident-rack/trident-rack.zip) | 2026-12-25 |
 | [Aqueduct Span](https://polyfork.dev/asset/aqueduct-span-6ba972) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aqueduct-span/aqueduct-span.zip) | 2026-12-24 |
 | [Atlantean Column](https://polyfork.dev/asset/atlantean-column-d7a7bb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-column/atlantean-column.zip) | 2026-12-24 |
 | [Atlantean Stone Anchor](https://polyfork.dev/asset/atlantean-stone-anchor-03aeb6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-stone-anchor/atlantean-stone-anchor.zip) | 2026-12-24 |
@@ -110,6 +113,3 @@
 | [Campus Lamp Post](https://polyfork.dev/asset/campus-lamp-post-579291) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-lamp-post/campus-lamp-post.zip) | 2026-12-23 |
 | [Campus Map Board](https://polyfork.dev/asset/campus-map-board-90e067) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-map-board/campus-map-board.zip) | 2026-12-23 |
 | [Campus Planter Box](https://polyfork.dev/asset/campus-planter-box-10970a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-planter-box/campus-planter-box.zip) | 2026-12-23 |
-| [Campus Plaza Fountain](https://polyfork.dev/asset/campus-plaza-fountain-a0cab1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-plaza-fountain/campus-plaza-fountain.zip) | 2026-12-23 |
-| [Campus Railing Run](https://polyfork.dev/asset/campus-railing-run-2ceb3e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-railing-run/campus-railing-run.zip) | 2026-12-23 |
-| [Campus Shuttle Bus](https://polyfork.dev/asset/campus-shuttle-bus-27dcaa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-shuttle-bus/campus-shuttle-bus.zip) | 2026-12-23 |

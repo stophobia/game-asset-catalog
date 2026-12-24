@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4feaba2658a359bff5b64798d526ec8c90a17df3`
+> generated from `catalog.csv@41d7c692faac9006bab9d24c620777e44781025d`
 
 # 오라 이펙트 모음
 

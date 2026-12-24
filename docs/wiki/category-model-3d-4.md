@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4feaba2658a359bff5b64798d526ec8c90a17df3`
+> generated from `catalog.csv@41d7c692faac9006bab9d24c620777e44781025d`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4417개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4420개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4417개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4420개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Hausdorf Clear Sky (HDRI)](https://polyhaven.com/a/hausdorf_clear_sky) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hausdorf_clear_sky-v1/polyhaven-hausdorf_clear_sky.zip) | 2026-12-17 |
+| [Poly Haven Hausdorf Meadow (HDRI)](https://polyhaven.com/a/hausdorf_meadow) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hausdorf_meadow-v1/polyhaven-hausdorf_meadow.zip) | 2026-12-17 |
+| [Poly Haven Hay Bales (HDRI)](https://polyhaven.com/a/hay_bales) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hay_bales-v1/polyhaven-hay_bales.zip) | 2026-12-17 |
 | [Poly Haven Hayloft (HDRI)](https://polyhaven.com/a/hayloft) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hayloft-v1/polyhaven-hayloft.zip) | 2026-12-17 |
 | [Poly Haven Herkulessäulen (HDRI)](https://polyhaven.com/a/herkulessaulen) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-herkulessaulen-v1/polyhaven-herkulessaulen.zip) | 2026-12-17 |
 | [Poly Haven Highway Bridge Sunset (HDRI)](https://polyhaven.com/a/highway_bridge_sunset) | `model-3d` | Dario Barresi, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-highway_bridge_sunset-v1/polyhaven-highway_bridge_sunset.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Small Empty Room 2 (HDRI)](https://polyhaven.com/a/small_empty_room_2) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_empty_room_2-v1/polyhaven-small_empty_room_2.zip) | 2026-12-17 |
 | [Poly Haven Small Empty Room 3 (HDRI)](https://polyhaven.com/a/small_empty_room_3) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_empty_room_3-v1/polyhaven-small_empty_room_3.zip) | 2026-12-17 |
 | [Poly Haven Small Empty Room 4 (HDRI)](https://polyhaven.com/a/small_empty_room_4) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_empty_room_4-v1/polyhaven-small_empty_room_4.zip) | 2026-12-17 |
-| [Poly Haven Small Hangar 01 (HDRI)](https://polyhaven.com/a/small_hangar_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_hangar_01-v1/polyhaven-small_hangar_01.zip) | 2026-12-17 |
-| [Poly Haven Small Hangar 02 (HDRI)](https://polyhaven.com/a/small_hangar_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_hangar_02-v1/polyhaven-small_hangar_02.zip) | 2026-12-17 |
-| [Poly Haven Small Harbor 01 (HDRI)](https://polyhaven.com/a/small_harbor_01) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_harbor_01-v1/polyhaven-small_harbor_01.zip) | 2026-12-17 |
