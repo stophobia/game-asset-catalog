@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261224-10 자동 수집 등록 (3팩, 2026-12-24 10:52 KST)
+
+- 팩: Office Tower Roof Plant Set (slug office-tower-roof-plant-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/office-tower-roof-plant-186cb9
+- 저장: assets-3d-polyfork office-tower-roof-plant-set/office-tower-roof-plant-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6134→6137, 기존 행 불변 확인
+- 팩: Port authority office (slug port-authority-office), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/port-authority-office-769fdc
+- 저장: assets-3d-polyfork port-authority-office/port-authority-office.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6134→6137, 기존 행 불변 확인
+- 팩: Steel arch street bridge (slug steel-arch-street-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/steel-arch-street-bridge-f7786a
+- 저장: assets-3d-polyfork steel-arch-street-bridge/steel-arch-street-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6134→6137, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261224-06 자동 수집 등록 (3팩, 2026-12-24 06:33 KST)
 
 - 팩: Park azumaya shelter (slug park-azumaya-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork

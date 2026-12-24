@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@81a59b5a99930f7bd4147bf3a1bdc944e68e7fdc`
+> generated from `catalog.csv@b1a655c98aef9dd0ccc519a0e22c46bf9c324fe2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -49,9 +49,12 @@
 | [Ceiling Cornice Run](https://polyfork.dev/asset/ceiling-cornice-run-d70ecd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-cornice-run/ceiling-cornice-run.zip) | 2026-12-24 |
 | [Ceiling Pendant](https://polyfork.dev/asset/ceiling-pendant-d21307) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-pendant/ceiling-pendant.zip) | 2026-12-24 |
 | [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
+| [Office Tower Roof Plant Set](https://polyfork.dev/asset/office-tower-roof-plant-186cb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/office-tower-roof-plant-set/office-tower-roof-plant-set.zip) | 2026-12-24 |
 | [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/orichalcum-gate-door/orichalcum-gate-door.zip) | 2026-12-24 |
 | [Park azumaya shelter](https://polyfork.dev/asset/park-azumaya-shelter-38e160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/park-azumaya-shelter/park-azumaya-shelter.zip) | 2026-12-24 |
+| [Port authority office](https://polyfork.dev/asset/port-authority-office-769fdc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/port-authority-office/port-authority-office.zip) | 2026-12-24 |
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
+| [Steel arch street bridge](https://polyfork.dev/asset/steel-arch-street-bridge-f7786a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/steel-arch-street-bridge/steel-arch-street-bridge.zip) | 2026-12-24 |
 | [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/warehouse-ridge-lantern/warehouse-ridge-lantern.zip) | 2026-12-24 |
 | [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/weeping-willow-tree/weeping-willow-tree.zip) | 2026-12-24 |
 | [Angry Mask](https://polyfork.dev/asset/angry-mask-aed276) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/angry-mask/angry-mask.zip) | 2026-12-23 |
@@ -110,6 +113,3 @@
 | [Cargo trailer](https://polyfork.dev/asset/cargo-trailer-213847) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-trailer/cargo-trailer.zip) | 2026-12-23 |
 | [Cargo Trailer (66ea3c)](https://polyfork.dev/asset/cargo-trailer-66ea3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-trailer-66ea3c/cargo-trailer-66ea3c.zip) | 2026-12-23 |
 | [Cargo walker](https://polyfork.dev/asset/cargo-walker-6b8a31) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-walker/cargo-walker.zip) | 2026-12-23 |
-| [Caroler](https://polyfork.dev/asset/caroler-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/caroler/caroler.zip) | 2026-12-23 |
-| [Carrera a la Chilena Straight](https://polyfork.dev/asset/carrera-a-la-chilena-fd9544) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carrera-a-la-chilena-straight/carrera-a-la-chilena-straight.zip) | 2026-12-23 |
-| [Carreta](https://polyfork.dev/asset/carreta-caeccd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carreta/carreta.zip) | 2026-12-23 |

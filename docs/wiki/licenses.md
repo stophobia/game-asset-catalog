@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@81a59b5a99930f7bd4147bf3a1bdc944e68e7fdc`
+> generated from `catalog.csv@b1a655c98aef9dd0ccc519a0e22c46bf9c324fe2`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6134개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6137개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1210 | 1210 | 예 |
+| cc-by | CC-BY | 1213 | 1213 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1063 |
+| CC-BY 4.0 | cc-by | O | 1066 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1353개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1356개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -99,9 +99,12 @@
 | [Ceiling Cornice Run](https://polyfork.dev/asset/ceiling-cornice-run-d70ecd) | Polyfork | CC-BY 4.0 | Ceiling Cornice Run by Polyfork (https://polyfork.dev/asset/ceiling-cornice-run-d70ecd), CC BY 4.0 | 2026-12-24 |
 | [Ceiling Pendant](https://polyfork.dev/asset/ceiling-pendant-d21307) | Polyfork | CC-BY 4.0 | Ceiling Pendant by Polyfork (https://polyfork.dev/asset/ceiling-pendant-d21307), CC BY 4.0 | 2026-12-24 |
 | [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | Polyfork | CC-BY 4.0 | Harbour Ship Shed Bay by Polyfork (https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029), CC BY 4.0 | 2026-12-24 |
+| [Office Tower Roof Plant Set](https://polyfork.dev/asset/office-tower-roof-plant-186cb9) | Polyfork | CC-BY 4.0 | Office Tower Roof Plant Set by Polyfork (https://polyfork.dev/asset/office-tower-roof-plant-186cb9), CC BY 4.0 | 2026-12-24 |
 | [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | Polyfork | CC-BY 4.0 | Orichalcum Gate Door by Polyfork (https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9), CC BY 4.0 | 2026-12-24 |
 | [Park azumaya shelter](https://polyfork.dev/asset/park-azumaya-shelter-38e160) | Polyfork | CC-BY 4.0 | Park azumaya shelter by Polyfork (https://polyfork.dev/asset/park-azumaya-shelter-38e160), CC BY 4.0 | 2026-12-24 |
+| [Port authority office](https://polyfork.dev/asset/port-authority-office-769fdc) | Polyfork | CC-BY 4.0 | Port authority office by Polyfork (https://polyfork.dev/asset/port-authority-office-769fdc), CC BY 4.0 | 2026-12-24 |
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | Polyfork | CC-BY 4.0 | Ring Wall Tower by Polyfork (https://polyfork.dev/asset/ring-wall-tower-3bc4e6), CC BY 4.0 | 2026-12-24 |
+| [Steel arch street bridge](https://polyfork.dev/asset/steel-arch-street-bridge-f7786a) | Polyfork | CC-BY 4.0 | Steel arch street bridge by Polyfork (https://polyfork.dev/asset/steel-arch-street-bridge-f7786a), CC BY 4.0 | 2026-12-24 |
 | [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | Polyfork | CC-BY 4.0 | Warehouse ridge lantern by Polyfork (https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f), CC BY 4.0 | 2026-12-24 |
 | [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | Polyfork | CC-BY 4.0 | Weeping Willow Tree by Polyfork (https://polyfork.dev/asset/weeping-willow-tree-86ff7e), CC BY 4.0 | 2026-12-24 |
 | [Angry Mask](https://polyfork.dev/asset/angry-mask-aed276) | Polyfork | CC-BY 4.0 | Angry Mask by Polyfork (https://polyfork.dev/asset/angry-mask-aed276), CC BY 4.0 | 2026-12-23 |
