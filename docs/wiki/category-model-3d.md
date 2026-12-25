@@ -1,22 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@88aabfcc4f189b50148fb980532f6e161e731984`
+> generated from `catalog.csv@0c261d250c16faf71163eeb333958b8ec74fae19`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4455개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4458개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4455개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4458개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/biblioteca-nacional-santiago/biblioteca-nacional-santiago.zip) | 2026-12-25 |
 | [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chakram/chakram.zip) | 2026-12-25 |
 | [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chalkboard-menu-board/chalkboard-menu-board.zip) | 2026-12-25 |
 | [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/champagne-ice-bucket-stand/champagne-ice-bucket-stand.zip) | 2026-12-25 |
@@ -52,8 +53,10 @@
 | [Child's Grave](https://polyfork.dev/asset/child-s-grave-d45e1a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/child-s-grave/child-s-grave.zip) | 2026-12-25 |
 | [Chile: Fiestas Patrias Terrain](https://polyfork.dev/asset/chile-fiestas-patrias-terrain-c8ce87) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chile-fiestas-patrias-terrain/chile-fiestas-patrias-terrain.zip) | 2026-12-25 |
 | [Chilean Flag on a Flagpole](https://polyfork.dev/asset/chilean-flag-on-a-8b9693) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chilean-flag-on-a-flagpole/chilean-flag-on-a-flagpole.zip) | 2026-12-25 |
+| [Corner Shop and Bakery](https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shop-and-bakery/corner-shop-and-bakery.zip) | 2026-12-25 |
 | [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-manta-ray/glowing-manta-ray.zip) | 2026-12-25 |
 | [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-samurai/japanese-samurai.zip) | 2026-12-25 |
+| [Street vendor](https://polyfork.dev/asset/street-vendor-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/street-vendor/street-vendor.zip) | 2026-12-25 |
 | [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trident-rack/trident-rack.zip) | 2026-12-25 |
 | [Aqueduct Span](https://polyfork.dev/asset/aqueduct-span-6ba972) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aqueduct-span/aqueduct-span.zip) | 2026-12-24 |
 | [Atlantean Column](https://polyfork.dev/asset/atlantean-column-d7a7bb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-column/atlantean-column.zip) | 2026-12-24 |
@@ -414,6 +417,3 @@
 | [Barrage Balloon](https://polyfork.dev/asset/barrage-balloon-2edc43) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrage-balloon/barrage-balloon.zip) | 2026-12-20 |
 | [Barred Cell Door](https://polyfork.dev/asset/barred-cell-door-571e9c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barred-cell-door/barred-cell-door.zip) | 2026-12-20 |
 | [Barred Portcullis](https://polyfork.dev/asset/barred-portcullis-2aa444) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barred-portcullis/barred-portcullis.zip) | 2026-12-20 |
-| [Barrel](https://polyfork.dev/asset/barrel-8d63c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrel/barrel.zip) | 2026-12-20 |
-| [Barrel (aadc94)](https://polyfork.dev/asset/barrel-aadc94) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrel-aadc94/barrel-aadc94.zip) | 2026-12-20 |
-| [Barrel Cactus](https://polyfork.dev/asset/barrel-cactus-2bc75a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrel-cactus/barrel-cactus.zip) | 2026-12-20 |

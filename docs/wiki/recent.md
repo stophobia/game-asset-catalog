@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@88aabfcc4f189b50148fb980532f6e161e731984`
+> generated from `catalog.csv@0c261d250c16faf71163eeb333958b8ec74fae19`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/biblioteca-nacional-santiago/biblioteca-nacional-santiago.zip) | 2026-12-25 |
 | [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chakram/chakram.zip) | 2026-12-25 |
 | [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chalkboard-menu-board/chalkboard-menu-board.zip) | 2026-12-25 |
 | [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/champagne-ice-bucket-stand/champagne-ice-bucket-stand.zip) | 2026-12-25 |
@@ -48,8 +49,10 @@
 | [Child's Grave](https://polyfork.dev/asset/child-s-grave-d45e1a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/child-s-grave/child-s-grave.zip) | 2026-12-25 |
 | [Chile: Fiestas Patrias Terrain](https://polyfork.dev/asset/chile-fiestas-patrias-terrain-c8ce87) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chile-fiestas-patrias-terrain/chile-fiestas-patrias-terrain.zip) | 2026-12-25 |
 | [Chilean Flag on a Flagpole](https://polyfork.dev/asset/chilean-flag-on-a-8b9693) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chilean-flag-on-a-flagpole/chilean-flag-on-a-flagpole.zip) | 2026-12-25 |
+| [Corner Shop and Bakery](https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shop-and-bakery/corner-shop-and-bakery.zip) | 2026-12-25 |
 | [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-manta-ray/glowing-manta-ray.zip) | 2026-12-25 |
 | [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-samurai/japanese-samurai.zip) | 2026-12-25 |
+| [Street vendor](https://polyfork.dev/asset/street-vendor-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/street-vendor/street-vendor.zip) | 2026-12-25 |
 | [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trident-rack/trident-rack.zip) | 2026-12-25 |
 | [Aqueduct Span](https://polyfork.dev/asset/aqueduct-span-6ba972) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aqueduct-span/aqueduct-span.zip) | 2026-12-24 |
 | [Atlantean Column](https://polyfork.dev/asset/atlantean-column-d7a7bb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-column/atlantean-column.zip) | 2026-12-24 |
@@ -110,6 +113,3 @@
 | [Cempasúchil Pot](https://polyfork.dev/asset/cempas-chil-pot-04c481) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cempas-chil-pot/cempas-chil-pot.zip) | 2026-12-24 |
 | [Centaur](https://polyfork.dev/asset/centaur-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/centaur/centaur.zip) | 2026-12-24 |
 | [Central Valley Field Tile](https://polyfork.dev/asset/central-valley-field-tile-f4ec17) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/central-valley-field-tile/central-valley-field-tile.zip) | 2026-12-24 |
-| [Centrifuge](https://polyfork.dev/asset/centrifuge-benchtop-b76ef2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/centrifuge/centrifuge.zip) | 2026-12-24 |
-| [Ceramic Floor Tile](https://polyfork.dev/asset/ceramic-floor-tile-ecf05f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceramic-floor-tile/ceramic-floor-tile.zip) | 2026-12-24 |
-| [Ceramic Pot Stall](https://polyfork.dev/asset/ceramic-pot-stall-7e9181) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceramic-pot-stall/ceramic-pot-stall.zip) | 2026-12-24 |

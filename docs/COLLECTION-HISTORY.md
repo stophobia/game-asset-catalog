@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-09 자동 수집 등록 (3팩, 2026-12-25 09:23 KST)
+
+- 팩: Biblioteca Nacional, Santiago (slug biblioteca-nacional-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f
+- 저장: assets-3d-polyfork biblioteca-nacional-santiago/biblioteca-nacional-santiago.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6213→6216, 기존 행 불변 확인
+- 팩: Corner Shop and Bakery (slug corner-shop-and-bakery), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5
+- 저장: assets-3d-polyfork corner-shop-and-bakery/corner-shop-and-bakery.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6213→6216, 기존 행 불변 확인
+- 팩: Street vendor (slug street-vendor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/street-vendor-base
+- 저장: assets-3d-polyfork street-vendor/street-vendor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6213→6216, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-05 자동 수집 등록 (35팩, 2026-12-25 05:13 KST)
 
 - 팩: Chakram (slug chakram), 라이선스: CC-BY 4.0, 제작자: Polyfork
