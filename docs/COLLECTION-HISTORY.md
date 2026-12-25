@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261226-06 자동 수집 등록 (3팩, 2026-12-26 06:35 KST)
+
+- 팩: Agapanthus Clump (slug agapanthus-clump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/agapanthus-clump-97e5d4
+- 저장: assets-3d-polyfork agapanthus-clump/agapanthus-clump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6295→6298, 기존 행 불변 확인
+- 팩: Canary Island Date Palm (slug canary-island-date-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canary-island-date-palm-552d70
+- 저장: assets-3d-polyfork canary-island-date-palm/canary-island-date-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6295→6298, 기존 행 불변 확인
+- 팩: Mapocho Pedestrian Footbridge (slug mapocho-pedestrian-footbridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954
+- 저장: assets-3d-polyfork mapocho-pedestrian-footbridge/mapocho-pedestrian-footbridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6295→6298, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261226-04 자동 수집 등록 (35팩, 2026-12-26 04:58 KST)
 
 - 팩: Clapperboard Slate (slug clapperboard-slate), 라이선스: CC-BY 4.0, 제작자: Polyfork

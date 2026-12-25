@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a1a76ba47d821c34e50f2d3aa1653af825f64dc5`
+> generated from `catalog.csv@4468f26898c6c84f119d74e8ea28f1dec47658e2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,8 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Agapanthus Clump](https://polyfork.dev/asset/agapanthus-clump-97e5d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agapanthus-clump/agapanthus-clump.zip) | 2026-12-26 |
+| [Canary Island Date Palm](https://polyfork.dev/asset/canary-island-date-palm-552d70) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/canary-island-date-palm/canary-island-date-palm.zip) | 2026-12-26 |
 | [Clapperboard Slate](https://polyfork.dev/asset/clapperboard-slate-ac5898) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clapperboard-slate/clapperboard-slate.zip) | 2026-12-26 |
 | [Clarinet](https://polyfork.dev/asset/clarinet-4e9b0b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clarinet/clarinet.zip) | 2026-12-26 |
 | [Class TV Trolley](https://polyfork.dev/asset/class-tv-trolley-2f9fa2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/class-tv-trolley/class-tv-trolley.zip) | 2026-12-26 |
@@ -48,6 +50,7 @@
 | [Clock Tower](https://polyfork.dev/asset/clock-tower-752081) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clock-tower/clock-tower.zip) | 2026-12-26 |
 | [Clockwork Back Plate](https://polyfork.dev/asset/clockwork-back-plate-92537f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-back-plate/clockwork-back-plate.zip) | 2026-12-26 |
 | [Clockwork Cuff Bracelet](https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-cuff-bracelet/clockwork-cuff-bracelet.zip) | 2026-12-26 |
+| [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mapocho-pedestrian-footbridge/mapocho-pedestrian-footbridge.zip) | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
 | [Queen](https://polyfork.dev/asset/queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/queen/queen.zip) | 2026-12-26 |
 | [Samoyed](https://polyfork.dev/asset/samoyed-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samoyed/samoyed.zip) | 2026-12-26 |
@@ -110,6 +113,3 @@
 | [Church Bell](https://polyfork.dev/asset/church-bell-ccef99) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/church-bell/church-bell.zip) | 2026-12-25 |
 | [Church Flagstone Floor Tile](https://polyfork.dev/asset/church-flagstone-floor-tile-ab3cf2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/church-flagstone-floor-tile/church-flagstone-floor-tile.zip) | 2026-12-25 |
 | [Church Nave Wall](https://polyfork.dev/asset/church-nave-wall-a6f070) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/church-nave-wall/church-nave-wall.zip) | 2026-12-25 |
-| [Church Pew](https://polyfork.dev/asset/church-pew-dae6d7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/church-pew/church-pew.zip) | 2026-12-25 |
-| [Cinema Ticket Booth](https://polyfork.dev/asset/cinema-ticket-booth-b2da4b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cinema-ticket-booth/cinema-ticket-booth.zip) | 2026-12-25 |
-| [Cirio Stand](https://polyfork.dev/asset/cirio-stand-828e85) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cirio-stand/cirio-stand.zip) | 2026-12-25 |
