@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@203737bd244370b97589d6ed5f37901c7650c30b`
+> generated from `catalog.csv@e787f6d87b7d1173f0a84b1223d68b82abf3b8c5`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4499개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4502개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4499개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4502개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Reinforced Concrete 01 (HDRI)](https://polyhaven.com/a/reinforced_concrete_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-reinforced_concrete_01-v1/polyhaven-reinforced_concrete_01.zip) | 2026-12-17 |
+| [Poly Haven Reinforced Concrete 02 (HDRI)](https://polyhaven.com/a/reinforced_concrete_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-reinforced_concrete_02-v1/polyhaven-reinforced_concrete_02.zip) | 2026-12-17 |
+| [Poly Haven Relax Inn Seaview Suite (HDRI)](https://polyhaven.com/a/relax_inn_seaview_suite) | `model-3d` | Dario Barresi, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-relax_inn_seaview_suite-v1/polyhaven-relax_inn_seaview_suite.zip) | 2026-12-17 |
 | [Poly Haven Residential Garden (HDRI)](https://polyhaven.com/a/residential_garden) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-residential_garden-v1/polyhaven-residential_garden.zip) | 2026-12-17 |
 | [Poly Haven Resting Place (HDRI)](https://polyhaven.com/a/resting_place) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-resting_place-v1/polyhaven-resting_place.zip) | 2026-12-17 |
 | [Poly Haven Resting Place 2 (HDRI)](https://polyhaven.com/a/resting_place_2) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-resting_place_2-v1/polyhaven-resting_place_2.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Belvedere (HDRI)](https://polyhaven.com/a/belvedere) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-belvedere-v1/polyhaven-belvedere.zip) | 2026-12-16 |
 | [Poly Haven Bergen (HDRI)](https://polyhaven.com/a/bergen) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-bergen-v1/polyhaven-bergen.zip) | 2026-12-16 |
 | [Poly Haven Bethnal Green Entrance (HDRI)](https://polyhaven.com/a/bethnal_green_entrance) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-bethnal_green_entrance-v1/polyhaven-bethnal_green_entrance.zip) | 2026-12-16 |
-| [Poly Haven Between Bridges (HDRI)](https://polyhaven.com/a/between_bridges) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-between_bridges-v1/polyhaven-between_bridges.zip) | 2026-12-16 |
-| [Poly Haven Bi Stretch (Texture)](https://polyhaven.com/a/bi_stretch) | `model-3d` | colormass, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bi_stretch-v1/polyhaven-bi_stretch.zip) | 2026-12-16 |
-| [Poly Haven Bicolour Gravel (Texture)](https://polyhaven.com/a/bicolour_gravel) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-bicolour_gravel-v1/polyhaven-bicolour_gravel.zip) | 2026-12-16 |

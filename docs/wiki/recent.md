@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@203737bd244370b97589d6ed5f37901c7650c30b`
+> generated from `catalog.csv@e787f6d87b7d1173f0a84b1223d68b82abf3b8c5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
+| [Queen](https://polyfork.dev/asset/queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/queen/queen.zip) | 2026-12-26 |
+| [Samoyed](https://polyfork.dev/asset/samoyed-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samoyed/samoyed.zip) | 2026-12-26 |
 | [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/biblioteca-nacional-santiago/biblioteca-nacional-santiago.zip) | 2026-12-25 |
 | [Cafe customer (r-base)](https://polyfork.dev/asset/cafe-customer-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cafe-customer-r-base/cafe-customer-r-base.zip) | 2026-12-25 |
 | [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chakram/chakram.zip) | 2026-12-25 |
@@ -110,6 +113,3 @@
 | [Castanets](https://polyfork.dev/asset/castanets-50fc2f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/castanets/castanets.zip) | 2026-12-24 |
 | [Castle Drawbridge](https://polyfork.dev/asset/castle-drawbridge-3c119c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/castle-drawbridge/castle-drawbridge.zip) | 2026-12-24 |
 | [Castle Gatehouse](https://polyfork.dev/asset/castle-gatehouse-4ed5c6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/castle-gatehouse/castle-gatehouse.zip) | 2026-12-24 |
-| [Casualty Stretcher](https://polyfork.dev/asset/casualty-stretcher-965771) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/casualty-stretcher/casualty-stretcher.zip) | 2026-12-24 |
-| [Cat](https://polyfork.dev/asset/cat-option-b-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cat/cat.zip) | 2026-12-24 |
-| [Cat Cave Bed](https://polyfork.dev/asset/cat-cave-bed-2f6f97) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cat-cave-bed/cat-cave-bed.zip) | 2026-12-24 |
