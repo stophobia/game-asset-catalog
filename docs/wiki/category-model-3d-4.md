@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0c261d250c16faf71163eeb333958b8ec74fae19`
+> generated from `catalog.csv@e04a84bdf1d8db1b948793faaa017aae119f9101`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4458개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4461개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4458개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4461개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Furstenstein (HDRI)](https://polyhaven.com/a/furstenstein) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-furstenstein-v1/polyhaven-furstenstein.zip) | 2026-12-17 |
+| [Poly Haven Future Parking (HDRI)](https://polyhaven.com/a/future_parking) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-future_parking-v1/polyhaven-future_parking.zip) | 2026-12-17 |
+| [Poly Haven Gamrig (HDRI)](https://polyhaven.com/a/gamrig) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-gamrig-v1/polyhaven-gamrig.zip) | 2026-12-17 |
 | [Poly Haven Garden Nook (HDRI)](https://polyhaven.com/a/garden_nook) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-garden_nook-v1/polyhaven-garden_nook.zip) | 2026-12-17 |
 | [Poly Haven Gear Store (HDRI)](https://polyhaven.com/a/gear_store) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-gear_store-v1/polyhaven-gear_store.zip) | 2026-12-17 |
 | [Poly Haven Geislingen An Der Steige (HDRI)](https://polyhaven.com/a/geislingen_an_der_steige) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-geislingen_an_der_steige-v1/polyhaven-geislingen_an_der_steige.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Rural Landscape (HDRI)](https://polyhaven.com/a/rural_landscape) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rural_landscape-v1/polyhaven-rural_landscape.zip) | 2026-12-17 |
 | [Poly Haven Rural Winter Roadside (HDRI)](https://polyhaven.com/a/rural_winter_roadside) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rural_winter_roadside-v1/polyhaven-rural_winter_roadside.zip) | 2026-12-17 |
 | [Poly Haven Rustig Koppie (HDRI)](https://polyhaven.com/a/rustig_koppie) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rustig_koppie-v1/polyhaven-rustig_koppie.zip) | 2026-12-17 |
-| [Poly Haven Rustig Koppie (Pure Sky) (HDRI)](https://polyhaven.com/a/rustig_koppie_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rustig_koppie_puresky-v1/polyhaven-rustig_koppie_puresky.zip) | 2026-12-17 |
-| [Poly Haven Sabie Tent (HDRI)](https://polyhaven.com/a/sabie_tent) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-sabie_tent-v1/polyhaven-sabie_tent.zip) | 2026-12-17 |
-| [Poly Haven Safari Sunset (HDRI)](https://polyhaven.com/a/safari_sunset) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-safari_sunset-v1/polyhaven-safari_sunset.zip) | 2026-12-17 |

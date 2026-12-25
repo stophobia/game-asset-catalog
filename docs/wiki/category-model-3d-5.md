@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0c261d250c16faf71163eeb333958b8ec74fae19`
+> generated from `catalog.csv@e04a84bdf1d8db1b948793faaa017aae119f9101`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4458개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4461개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4458개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4461개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Rustig Koppie (Pure Sky) (HDRI)](https://polyhaven.com/a/rustig_koppie_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rustig_koppie_puresky-v1/polyhaven-rustig_koppie_puresky.zip) | 2026-12-17 |
+| [Poly Haven Sabie Tent (HDRI)](https://polyhaven.com/a/sabie_tent) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-sabie_tent-v1/polyhaven-sabie_tent.zip) | 2026-12-17 |
+| [Poly Haven Safari Sunset (HDRI)](https://polyhaven.com/a/safari_sunset) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-safari_sunset-v1/polyhaven-safari_sunset.zip) | 2026-12-17 |
 | [Poly Haven San Giuseppe Bridge (HDRI)](https://polyhaven.com/a/san_giuseppe_bridge) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-san_giuseppe_bridge-v1/polyhaven-san_giuseppe_bridge.zip) | 2026-12-17 |
 | [Poly Haven Sandsloot (HDRI)](https://polyhaven.com/a/sandsloot) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-sandsloot-v1/polyhaven-sandsloot.zip) | 2026-12-17 |
 | [Poly Haven Satara Night (HDRI)](https://polyhaven.com/a/satara_night) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-satara_night-v1/polyhaven-satara_night.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Blue Photo Studio (HDRI)](https://polyhaven.com/a/blue_photo_studio) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blue_photo_studio-v1/polyhaven-blue_photo_studio.zip) | 2026-12-16 |
 | [Poly Haven Blue Plaster Wall (Texture)](https://polyhaven.com/a/blue_plaster_wall) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-blue_plaster_wall-v1/polyhaven-blue_plaster_wall.zip) | 2026-12-16 |
 | [Poly Haven Blue Plaster Weathered (Texture)](https://polyhaven.com/a/blue_plaster_weathered) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-blue_plaster_weathered-v1/polyhaven-blue_plaster_weathered.zip) | 2026-12-16 |
-| [Poly Haven Boiler Room (HDRI)](https://polyhaven.com/a/boiler_room) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-boiler_room-v1/polyhaven-boiler_room.zip) | 2026-12-16 |
-| [Poly Haven Boma (HDRI)](https://polyhaven.com/a/boma) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-boma-v1/polyhaven-boma.zip) | 2026-12-16 |
-| [Poly Haven Book Pattern (Texture)](https://polyhaven.com/a/book_pattern) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-book_pattern-v1/polyhaven-book_pattern.zip) | 2026-12-16 |

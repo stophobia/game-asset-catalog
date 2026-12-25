@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0c261d250c16faf71163eeb333958b8ec74fae19`
+> generated from `catalog.csv@e04a84bdf1d8db1b948793faaa017aae119f9101`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -52,7 +52,10 @@
 | [Corner Shop and Bakery](https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shop-and-bakery/corner-shop-and-bakery.zip) | 2026-12-25 |
 | [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-manta-ray/glowing-manta-ray.zip) | 2026-12-25 |
 | [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-samurai/japanese-samurai.zip) | 2026-12-25 |
+| [Rockefeller Center, New York](https://polyfork.dev/asset/rockefeller-center-new-york-1ccd48) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rockefeller-center-new-york/rockefeller-center-new-york.zip) | 2026-12-25 |
+| [Samurai bear](https://polyfork.dev/asset/samurai-bear-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samurai-bear/samurai-bear.zip) | 2026-12-25 |
 | [Street vendor](https://polyfork.dev/asset/street-vendor-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/street-vendor/street-vendor.zip) | 2026-12-25 |
+| [Transatlantic Ocean Liner](https://polyfork.dev/asset/transatlantic-ocean-liner-bb34cd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/transatlantic-ocean-liner/transatlantic-ocean-liner.zip) | 2026-12-25 |
 | [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trident-rack/trident-rack.zip) | 2026-12-25 |
 | [Aqueduct Span](https://polyfork.dev/asset/aqueduct-span-6ba972) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aqueduct-span/aqueduct-span.zip) | 2026-12-24 |
 | [Atlantean Column](https://polyfork.dev/asset/atlantean-column-d7a7bb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-column/atlantean-column.zip) | 2026-12-24 |
@@ -110,6 +113,3 @@
 | [Cemetery Wall Run](https://polyfork.dev/asset/cemetery-wall-run-9c8a94) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cemetery-wall-run/cemetery-wall-run.zip) | 2026-12-24 |
 | [Cempasúchil Arch](https://polyfork.dev/asset/cempas-chil-arch-18b848) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cempas-chil-arch/cempas-chil-arch.zip) | 2026-12-24 |
 | [Cempasúchil Field Plot Tile](https://polyfork.dev/asset/cempas-chil-field-plot-4e36ba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cempas-chil-field-plot-tile/cempas-chil-field-plot-tile.zip) | 2026-12-24 |
-| [Cempasúchil Pot](https://polyfork.dev/asset/cempas-chil-pot-04c481) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cempas-chil-pot/cempas-chil-pot.zip) | 2026-12-24 |
-| [Centaur](https://polyfork.dev/asset/centaur-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/centaur/centaur.zip) | 2026-12-24 |
-| [Central Valley Field Tile](https://polyfork.dev/asset/central-valley-field-tile-f4ec17) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/central-valley-field-tile/central-valley-field-tile.zip) | 2026-12-24 |
