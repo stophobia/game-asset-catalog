@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8b846b8eaae7f77ed788fa8a1b677efb480bc2f9`
+> generated from `catalog.csv@ccb5723446ddee2f3087bd92f9c45c8ac904d29f`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4584개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4587개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4584개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4587개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Low poly Well](https://opengameart.org/content/low-poly-well) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-well/oga-low-poly-well.zip) | 2026-12-17 |
+| [Low Spec Pirate's Cutlass](https://opengameart.org/content/low-spec-pirates-cutlass) | `model-3d` | pistachio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-spec-pirates-cutlass/oga-low-spec-pirates-cutlass.zip) | 2026-12-17 |
+| [Low Spec Toon Pirate Chest](https://opengameart.org/content/low-spec-toon-pirate-chest) | `model-3d` | pistachio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-spec-toon-pirate-chest/oga-low-spec-toon-pirate-chest.zip) | 2026-12-17 |
 | [Lowpoly Dummy Character(10 Animations)](https://opengameart.org/content/lowpoly-dummy-character10-animations) | `model-3d` | Umplix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-dummy-character10-animations/oga-lowpoly-dummy-character10-animations.zip) | 2026-12-17 |
 | [Modern studio camera](https://opengameart.org/content/modern-studio-camera) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-modern-studio-camera/oga-modern-studio-camera.zip) | 2026-12-17 |
 | [Modular Wooden Docks](https://opengameart.org/content/modular-wooden-docks) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-modular-wooden-docks-v1/oga-modular-wooden-docks.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Pergola Walkway (HDRI)](https://polyhaven.com/a/pergola_walkway) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-pergola_walkway-v1/polyhaven-pergola_walkway.zip) | 2026-12-17 |
 | [Poly Haven Petit Port (HDRI)](https://polyhaven.com/a/petit_port) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-petit_port-v1/polyhaven-petit_port.zip) | 2026-12-17 |
 | [Poly Haven Pfälzer Forest 01 (HDRI)](https://polyhaven.com/a/phalzer_forest_01) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-phalzer_forest_01-v1/polyhaven-phalzer_forest_01.zip) | 2026-12-17 |
-| [Poly Haven Phone Shop (HDRI)](https://polyhaven.com/a/phone_shop) | `model-3d` | Philip Modin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-phone_shop-v1/polyhaven-phone_shop.zip) | 2026-12-17 |
-| [Poly Haven Photo Studio 01 (HDRI)](https://polyhaven.com/a/photo_studio_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-photo_studio_01-v1/polyhaven-photo_studio_01.zip) | 2026-12-17 |
-| [Poly Haven Photo Studio Broadway Hall (HDRI)](https://polyhaven.com/a/photo_studio_broadway_hall) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-photo_studio_broadway_hall-v1/polyhaven-photo_studio_broadway_hall.zip) | 2026-12-17 |

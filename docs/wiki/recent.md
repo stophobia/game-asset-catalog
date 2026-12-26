@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8b846b8eaae7f77ed788fa8a1b677efb480bc2f9`
+> generated from `catalog.csv@ccb5723446ddee2f3087bd92f9c45c8ac904d29f`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Chinese White Poplar Street Tree](https://polyfork.dev/asset/chinese-white-poplar-street-e10690) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-white-poplar-street-tree/chinese-white-poplar-street-tree.zip) | 2026-12-27 |
+| [Neighbourhood auntie with shopping trolley](https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/neighbourhood-auntie-with-shopping-trolley/neighbourhood-auntie-with-shopping-trolley.zip) | 2026-12-27 |
+| [Tlatelolco Housing Slab](https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/tlatelolco-housing-slab/tlatelolco-housing-slab.zip) | 2026-12-27 |
 | [1990s Blue-Glass Office Block](https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-blue-glass-office-block/1990s-blue-glass-office-block.zip) | 2026-12-26 |
 | [Adobe Wine Bodega](https://polyfork.dev/asset/adobe-wine-bodega-3cf830) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-wine-bodega/adobe-wine-bodega.zip) | 2026-12-26 |
 | [Agapanthus Clump](https://polyfork.dev/asset/agapanthus-clump-97e5d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agapanthus-clump/agapanthus-clump.zip) | 2026-12-26 |
@@ -110,6 +113,3 @@
 | [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/charcoal-skinned-fire-cultist/charcoal-skinned-fire-cultist.zip) | 2026-12-25 |
 | [Charred Meat Haunch](https://polyfork.dev/asset/charred-meat-haunch-be1ea2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/charred-meat-haunch/charred-meat-haunch.zip) | 2026-12-25 |
 | [Chaser Bulb Arrow](https://polyfork.dev/asset/chaser-bulb-arrow-7122c6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chaser-bulb-arrow/chaser-bulb-arrow.zip) | 2026-12-25 |
-| [Check-In Desk Run](https://polyfork.dev/asset/check-in-desk-run-b96c12) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/check-in-desk-run/check-in-desk-run.zip) | 2026-12-25 |
-| [Checkbox](https://polyfork.dev/asset/checkbox-094277) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/checkbox/checkbox.zip) | 2026-12-25 |
-| [Checkered-flag](https://polyfork.dev/asset/checkered-flag-81784a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/checkered-flag/checkered-flag.zip) | 2026-12-25 |
