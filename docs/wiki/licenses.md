@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@096488540842258255e411d995f875f3499c4d56`
+> generated from `catalog.csv@0d4b2ddc329631ed034f6fb5248f6bc7a7fe9da8`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6301개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6339개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1377 | 1377 | 예 |
+| cc-by | CC-BY | 1415 | 1415 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1230 |
+| CC-BY 4.0 | cc-by | O | 1268 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,14 +59,40 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1520개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1558개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [1990s Blue-Glass Office Block](https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57) | Polyfork | CC-BY 4.0 | 1990s Blue-Glass Office Block by Polyfork (https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57), CC BY 4.0 | 2026-12-26 |
+| [Adobe Wine Bodega](https://polyfork.dev/asset/adobe-wine-bodega-3cf830) | Polyfork | CC-BY 4.0 | Adobe Wine Bodega by Polyfork (https://polyfork.dev/asset/adobe-wine-bodega-3cf830), CC BY 4.0 | 2026-12-26 |
 | [Agapanthus Clump](https://polyfork.dev/asset/agapanthus-clump-97e5d4) | Polyfork | CC-BY 4.0 | Agapanthus Clump by Polyfork (https://polyfork.dev/asset/agapanthus-clump-97e5d4), CC BY 4.0 | 2026-12-26 |
+| [Andesite Hill Boulder](https://polyfork.dev/asset/andesite-hill-boulder-81148d) | Polyfork | CC-BY 4.0 | Andesite Hill Boulder by Polyfork (https://polyfork.dev/asset/andesite-hill-boulder-81148d), CC BY 4.0 | 2026-12-26 |
+| [Art Deco Corner Apartment Building](https://polyfork.dev/asset/art-deco-corner-apartment-2d00cd) | Polyfork | CC-BY 4.0 | Art Deco Corner Apartment Building by Polyfork (https://polyfork.dev/asset/art-deco-corner-apartment-2d00cd), CC BY 4.0 | 2026-12-26 |
 | [Avenida de Mayo Iron Lamp](https://polyfork.dev/asset/avenida-de-mayo-iron-b84664) | Polyfork | CC-BY 4.0 | Avenida de Mayo Iron Lamp by Polyfork (https://polyfork.dev/asset/avenida-de-mayo-iron-b84664), CC BY 4.0 | 2026-12-26 |
+| [Barra Condominium Tower](https://polyfork.dev/asset/barra-condominium-tower-15a073) | Polyfork | CC-BY 4.0 | Barra Condominium Tower by Polyfork (https://polyfork.dev/asset/barra-condominium-tower-15a073), CC BY 4.0 | 2026-12-26 |
+| [Barrio Civico Ministry Block](https://polyfork.dev/asset/barrio-civico-ministry-block-f037b9) | Polyfork | CC-BY 4.0 | Barrio Civico Ministry Block by Polyfork (https://polyfork.dev/asset/barrio-civico-ministry-block-f037b9), CC BY 4.0 | 2026-12-26 |
 | [Barrio Shops with Flats Above](https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7) | Polyfork | CC-BY 4.0 | Barrio Shops with Flats Above by Polyfork (https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7), CC BY 4.0 | 2026-12-26 |
+| [Barrio Yungay Townhouse](https://polyfork.dev/asset/barrio-yungay-townhouse-619ec6) | Polyfork | CC-BY 4.0 | Barrio Yungay Townhouse by Polyfork (https://polyfork.dev/asset/barrio-yungay-townhouse-619ec6), CC BY 4.0 | 2026-12-26 |
+| [Beachfront Coconut Kiosk](https://polyfork.dev/asset/beachfront-coconut-kiosk-527fe7) | Polyfork | CC-BY 4.0 | Beachfront Coconut Kiosk by Polyfork (https://polyfork.dev/asset/beachfront-coconut-kiosk-527fe7), CC BY 4.0 | 2026-12-26 |
+| [Bellavista Mural Wall Run](https://polyfork.dev/asset/bellavista-mural-wall-run-c1c6b9) | Polyfork | CC-BY 4.0 | Bellavista Mural Wall Run by Polyfork (https://polyfork.dev/asset/bellavista-mural-wall-run-c1c6b9), CC BY 4.0 | 2026-12-26 |
+| [Boulevard Cast-Iron Bench](https://polyfork.dev/asset/boulevard-cast-iron-bench-8125ca) | Polyfork | CC-BY 4.0 | Boulevard Cast-Iron Bench by Polyfork (https://polyfork.dev/asset/boulevard-cast-iron-bench-8125ca), CC BY 4.0 | 2026-12-26 |
+| [Bund Heritage Cluster Lamp](https://polyfork.dev/asset/bund-heritage-cluster-lamp-7f2550) | Polyfork | CC-BY 4.0 | Bund Heritage Cluster Lamp by Polyfork (https://polyfork.dev/asset/bund-heritage-cluster-lamp-7f2550), CC BY 4.0 | 2026-12-26 |
+| [Cairo Ahwa Street Cafe Table Set](https://polyfork.dev/asset/cairo-ahwa-street-cafe-897cf0) | Polyfork | CC-BY 4.0 | Cairo Ahwa Street Cafe Table Set by Polyfork (https://polyfork.dev/asset/cairo-ahwa-street-cafe-897cf0), CC BY 4.0 | 2026-12-26 |
+| [Cairo Corniche Bench](https://polyfork.dev/asset/cairo-corniche-bench-25cb16) | Polyfork | CC-BY 4.0 | Cairo Corniche Bench by Polyfork (https://polyfork.dev/asset/cairo-corniche-bench-25cb16), CC BY 4.0 | 2026-12-26 |
+| [Cairo Ful Breakfast Cart](https://polyfork.dev/asset/cairo-ful-breakfast-cart-9b1246) | Polyfork | CC-BY 4.0 | Cairo Ful Breakfast Cart by Polyfork (https://polyfork.dev/asset/cairo-ful-breakfast-cart-9b1246), CC BY 4.0 | 2026-12-26 |
+| [Cairo Mid-Century Office Building with Sunbreakers](https://polyfork.dev/asset/cairo-mid-century-office-fee5b7) | Polyfork | CC-BY 4.0 | Cairo Mid-Century Office Building with Sunbreakers by Polyfork (https://polyfork.dev/asset/cairo-mid-century-office-fee5b7), CC BY 4.0 | 2026-12-26 |
+| [Cairo Neighbourhood Mosque with Minaret](https://polyfork.dev/asset/cairo-neighbourhood-mosque-with-ce6938) | Polyfork | CC-BY 4.0 | Cairo Neighbourhood Mosque with Minaret by Polyfork (https://polyfork.dev/asset/cairo-neighbourhood-mosque-with-ce6938), CC BY 4.0 | 2026-12-26 |
+| [Cairo Red-and-White City Bus](https://polyfork.dev/asset/cairo-red-and-white-df264d) | Polyfork | CC-BY 4.0 | Cairo Red-and-White City Bus by Polyfork (https://polyfork.dev/asset/cairo-red-and-white-df264d), CC BY 4.0 | 2026-12-26 |
+| [Cairo Red-Brick and Sand-Stucco Urban Apartment Block](https://polyfork.dev/asset/cairo-red-brick-and-929f6e) | Polyfork | CC-BY 4.0 | Cairo Red-Brick and Sand-Stucco Urban Apartment Block by Polyfork (https://polyfork.dev/asset/cairo-red-brick-and-929f6e), CC BY 4.0 | 2026-12-26 |
+| [Cairo Tower, Gezira](https://polyfork.dev/asset/cairo-tower-gezira-29ea05) | Polyfork | CC-BY 4.0 | Cairo Tower, Gezira by Polyfork (https://polyfork.dev/asset/cairo-tower-gezira-29ea05), CC BY 4.0 | 2026-12-26 |
 | [Canary Island Date Palm](https://polyfork.dev/asset/canary-island-date-palm-552d70) | Polyfork | CC-BY 4.0 | Canary Island Date Palm by Polyfork (https://polyfork.dev/asset/canary-island-date-palm-552d70), CC BY 4.0 | 2026-12-26 |
+| [Capybara](https://polyfork.dev/asset/capybara-base) | Polyfork | CC-BY 4.0 | Capybara by Polyfork (https://polyfork.dev/asset/capybara-base), CC BY 4.0 | 2026-12-26 |
+| [Centro Arcaded Office Block](https://polyfork.dev/asset/centro-arcaded-office-block-cffcfb) | Polyfork | CC-BY 4.0 | Centro Arcaded Office Block by Polyfork (https://polyfork.dev/asset/centro-arcaded-office-block-cffcfb), CC BY 4.0 | 2026-12-26 |
+| [Centro Cultural GAM, Santiago](https://polyfork.dev/asset/centro-cultural-gam-santiago-7e68a6) | Polyfork | CC-BY 4.0 | Centro Cultural GAM, Santiago by Polyfork (https://polyfork.dev/asset/centro-cultural-gam-santiago-7e68a6), CC BY 4.0 | 2026-12-26 |
+| [Centro Histórico Twin-Lantern Lamp](https://polyfork.dev/asset/centro-hist-rico-twin-b8a32a) | Polyfork | CC-BY 4.0 | Centro Histórico Twin-Lantern Lamp by Polyfork (https://polyfork.dev/asset/centro-hist-rico-twin-b8a32a), CC BY 4.0 | 2026-12-26 |
+| [Centro Sobrado Shophouse](https://polyfork.dev/asset/centro-sobrado-shophouse-132bbb) | Polyfork | CC-BY 4.0 | Centro Sobrado Shophouse by Polyfork (https://polyfork.dev/asset/centro-sobrado-shophouse-132bbb), CC BY 4.0 | 2026-12-26 |
+| [Chilean Suburban House (Las Condes)](https://polyfork.dev/asset/chilean-suburban-house-las-368c6d) | Polyfork | CC-BY 4.0 | Chilean Suburban House (Las Condes) by Polyfork (https://polyfork.dev/asset/chilean-suburban-house-las-368c6d), CC BY 4.0 | 2026-12-26 |
+| [China Art Museum, Shanghai](https://polyfork.dev/asset/china-art-museum-shanghai-4bdc95) | Polyfork | CC-BY 4.0 | China Art Museum, Shanghai by Polyfork (https://polyfork.dev/asset/china-art-museum-shanghai-4bdc95), CC BY 4.0 | 2026-12-26 |
 | [Clapperboard Slate](https://polyfork.dev/asset/clapperboard-slate-ac5898) | Polyfork | CC-BY 4.0 | Clapperboard Slate by Polyfork (https://polyfork.dev/asset/clapperboard-slate-ac5898), CC BY 4.0 | 2026-12-26 |
 | [Clarinet](https://polyfork.dev/asset/clarinet-4e9b0b) | Polyfork | CC-BY 4.0 | Clarinet by Polyfork (https://polyfork.dev/asset/clarinet-4e9b0b), CC BY 4.0 | 2026-12-26 |
 | [Class TV Trolley](https://polyfork.dev/asset/class-tv-trolley-2f9fa2) | Polyfork | CC-BY 4.0 | Class TV Trolley by Polyfork (https://polyfork.dev/asset/class-tv-trolley-2f9fa2), CC BY 4.0 | 2026-12-26 |
@@ -98,12 +124,24 @@
 | [Clipped Boundary Hedge Run](https://polyfork.dev/asset/clipped-boundary-hedge-run-c9027b) | Polyfork | CC-BY 4.0 | Clipped Boundary Hedge Run by Polyfork (https://polyfork.dev/asset/clipped-boundary-hedge-run-c9027b), CC BY 4.0 | 2026-12-26 |
 | [Clipped Hedge Run](https://polyfork.dev/asset/clipped-hedge-run-6b1e58) | Polyfork | CC-BY 4.0 | Clipped Hedge Run by Polyfork (https://polyfork.dev/asset/clipped-hedge-run-6b1e58), CC BY 4.0 | 2026-12-26 |
 | [Clipped Hedge Section](https://polyfork.dev/asset/clipped-hedge-section-11a067) | Polyfork | CC-BY 4.0 | Clipped Hedge Section by Polyfork (https://polyfork.dev/asset/clipped-hedge-section-11a067), CC BY 4.0 | 2026-12-26 |
+| [Clipped Indian Laurel Street Tree](https://polyfork.dev/asset/clipped-indian-laurel-street-7a029b) | Polyfork | CC-BY 4.0 | Clipped Indian Laurel Street Tree by Polyfork (https://polyfork.dev/asset/clipped-indian-laurel-street-7a029b), CC BY 4.0 | 2026-12-26 |
 | [Clock](https://polyfork.dev/asset/clock-69b9b4) | Polyfork | CC-BY 4.0 | Clock by Polyfork (https://polyfork.dev/asset/clock-69b9b4), CC BY 4.0 | 2026-12-26 |
 | [Clock Tower](https://polyfork.dev/asset/clock-tower-752081) | Polyfork | CC-BY 4.0 | Clock Tower by Polyfork (https://polyfork.dev/asset/clock-tower-752081), CC BY 4.0 | 2026-12-26 |
 | [Clockwork Back Plate](https://polyfork.dev/asset/clockwork-back-plate-92537f) | Polyfork | CC-BY 4.0 | Clockwork Back Plate by Polyfork (https://polyfork.dev/asset/clockwork-back-plate-92537f), CC BY 4.0 | 2026-12-26 |
 | [Clockwork Cuff Bracelet](https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f) | Polyfork | CC-BY 4.0 | Clockwork Cuff Bracelet by Polyfork (https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f), CC BY 4.0 | 2026-12-26 |
+| [Clockwork Finger Set](https://polyfork.dev/asset/small-pipe-joint-e037a0) | Polyfork | CC-BY 4.0 | Clockwork Finger Set by Polyfork (https://polyfork.dev/asset/small-pipe-joint-e037a0), CC BY 4.0 | 2026-12-26 |
+| [Clockwork Hand Adornments Loadout](https://polyfork.dev/asset/clockwork-hand-adornments-loadout-f66238) | Polyfork | CC-BY 4.0 | Clockwork Hand Adornments Loadout by Polyfork (https://polyfork.dev/asset/clockwork-hand-adornments-loadout-f66238), CC BY 4.0 | 2026-12-26 |
+| [Clockwork Index Finger](https://polyfork.dev/asset/clockwork-index-finger-29f445) | Polyfork | CC-BY 4.0 | Clockwork Index Finger by Polyfork (https://polyfork.dev/asset/clockwork-index-finger-29f445), CC BY 4.0 | 2026-12-26 |
+| [Clockwork Palm](https://polyfork.dev/asset/riveted-grip-pad-1c0abc) | Polyfork | CC-BY 4.0 | Clockwork Palm by Polyfork (https://polyfork.dev/asset/riveted-grip-pad-1c0abc), CC BY 4.0 | 2026-12-26 |
+| [Closed-Fist Sculpture](https://polyfork.dev/asset/closed-fist-sculpture-69e6f3) | Polyfork | CC-BY 4.0 | Closed-Fist Sculpture by Polyfork (https://polyfork.dev/asset/closed-fist-sculpture-69e6f3), CC BY 4.0 | 2026-12-26 |
+| [Clothes Line](https://polyfork.dev/asset/clothes-line-ee47e4) | Polyfork | CC-BY 4.0 | Clothes Line by Polyfork (https://polyfork.dev/asset/clothes-line-ee47e4), CC BY 4.0 | 2026-12-26 |
+| [Clownfish](https://polyfork.dev/asset/clownfish-base) | Polyfork | CC-BY 4.0 | Clownfish by Polyfork (https://polyfork.dev/asset/clownfish-base), CC BY 4.0 | 2026-12-26 |
+| [Club and Mace](https://polyfork.dev/asset/club-and-mace-34b88c) | Polyfork | CC-BY 4.0 | Club and Mace by Polyfork (https://polyfork.dev/asset/club-and-mace-34b88c), CC BY 4.0 | 2026-12-26 |
+| [Club-Moss Mat](https://polyfork.dev/asset/club-moss-mat-edcb1b) | Polyfork | CC-BY 4.0 | Club-Moss Mat by Polyfork (https://polyfork.dev/asset/club-moss-mat-edcb1b), CC BY 4.0 | 2026-12-26 |
+| [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | Polyfork | CC-BY 4.0 | Green Pesero Microbus by Polyfork (https://polyfork.dev/asset/green-pesero-microbus-7cf991), CC BY 4.0 | 2026-12-26 |
 | [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | Polyfork | CC-BY 4.0 | Mapocho Pedestrian Footbridge by Polyfork (https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954), CC BY 4.0 | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | Polyfork | CC-BY 4.0 | Nine-Headed Hydra by Polyfork (https://polyfork.dev/asset/nine-headed-hydra-def8bf), CC BY 4.0 | 2026-12-26 |
+| [Party-Wall Apartment Block](https://polyfork.dev/asset/party-wall-apartment-block-cafb97) | Polyfork | CC-BY 4.0 | Party-Wall Apartment Block by Polyfork (https://polyfork.dev/asset/party-wall-apartment-block-cafb97), CC BY 4.0 | 2026-12-26 |
 | [Queen](https://polyfork.dev/asset/queen-base) | Polyfork | CC-BY 4.0 | Queen by Polyfork (https://polyfork.dev/asset/queen-base), CC BY 4.0 | 2026-12-26 |
 | [Rio City Bus](https://polyfork.dev/asset/rio-city-bus-3b7ebf) | Polyfork | CC-BY 4.0 | Rio City Bus by Polyfork (https://polyfork.dev/asset/rio-city-bus-3b7ebf), CC BY 4.0 | 2026-12-26 |
 | [Samoyed](https://polyfork.dev/asset/samoyed-base) | Polyfork | CC-BY 4.0 | Samoyed by Polyfork (https://polyfork.dev/asset/samoyed-base), CC BY 4.0 | 2026-12-26 |
