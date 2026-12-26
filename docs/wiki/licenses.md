@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d4b2ddc329631ed034f6fb5248f6bc7a7fe9da8`
+> generated from `catalog.csv@8b846b8eaae7f77ed788fa8a1b677efb480bc2f9`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6339개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6342개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1415 | 1415 | 예 |
+| cc-by | CC-BY | 1418 | 1418 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1268 |
+| CC-BY 4.0 | cc-by | O | 1271 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1558개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1561개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -139,6 +139,9 @@
 | [Club and Mace](https://polyfork.dev/asset/club-and-mace-34b88c) | Polyfork | CC-BY 4.0 | Club and Mace by Polyfork (https://polyfork.dev/asset/club-and-mace-34b88c), CC BY 4.0 | 2026-12-26 |
 | [Club-Moss Mat](https://polyfork.dev/asset/club-moss-mat-edcb1b) | Polyfork | CC-BY 4.0 | Club-Moss Mat by Polyfork (https://polyfork.dev/asset/club-moss-mat-edcb1b), CC BY 4.0 | 2026-12-26 |
 | [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | Polyfork | CC-BY 4.0 | Green Pesero Microbus by Polyfork (https://polyfork.dev/asset/green-pesero-microbus-7cf991), CC BY 4.0 | 2026-12-26 |
+| [Hardsuit explorer](https://polyfork.dev/asset/hardsuit-explorer-base) | Polyfork | CC-BY 4.0 | Hardsuit explorer by Polyfork (https://polyfork.dev/asset/hardsuit-explorer-base), CC BY 4.0 | 2026-12-26 |
+| [Hutong Sightseeing Pedicab](https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763) | Polyfork | CC-BY 4.0 | Hutong Sightseeing Pedicab by Polyfork (https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763), CC BY 4.0 | 2026-12-26 |
+| [Jungle guide](https://polyfork.dev/asset/jungle-guide-base) | Polyfork | CC-BY 4.0 | Jungle guide by Polyfork (https://polyfork.dev/asset/jungle-guide-base), CC BY 4.0 | 2026-12-26 |
 | [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | Polyfork | CC-BY 4.0 | Mapocho Pedestrian Footbridge by Polyfork (https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954), CC BY 4.0 | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | Polyfork | CC-BY 4.0 | Nine-Headed Hydra by Polyfork (https://polyfork.dev/asset/nine-headed-hydra-def8bf), CC BY 4.0 | 2026-12-26 |
 | [Party-Wall Apartment Block](https://polyfork.dev/asset/party-wall-apartment-block-cafb97) | Polyfork | CC-BY 4.0 | Party-Wall Apartment Block by Polyfork (https://polyfork.dev/asset/party-wall-apartment-block-cafb97), CC BY 4.0 | 2026-12-26 |

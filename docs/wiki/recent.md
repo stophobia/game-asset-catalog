@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d4b2ddc329631ed034f6fb5248f6bc7a7fe9da8`
+> generated from `catalog.csv@8b846b8eaae7f77ed788fa8a1b677efb480bc2f9`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -89,6 +89,9 @@
 | [Club and Mace](https://polyfork.dev/asset/club-and-mace-34b88c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/club-and-mace/club-and-mace.zip) | 2026-12-26 |
 | [Club-Moss Mat](https://polyfork.dev/asset/club-moss-mat-edcb1b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/club-moss-mat/club-moss-mat.zip) | 2026-12-26 |
 | [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/green-pesero-microbus/green-pesero-microbus.zip) | 2026-12-26 |
+| [Hardsuit explorer](https://polyfork.dev/asset/hardsuit-explorer-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hardsuit-explorer/hardsuit-explorer.zip) | 2026-12-26 |
+| [Hutong Sightseeing Pedicab](https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hutong-sightseeing-pedicab/hutong-sightseeing-pedicab.zip) | 2026-12-26 |
+| [Jungle guide](https://polyfork.dev/asset/jungle-guide-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jungle-guide/jungle-guide.zip) | 2026-12-26 |
 | [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mapocho-pedestrian-footbridge/mapocho-pedestrian-footbridge.zip) | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
 | [Party-Wall Apartment Block](https://polyfork.dev/asset/party-wall-apartment-block-cafb97) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/party-wall-apartment-block/party-wall-apartment-block.zip) | 2026-12-26 |
@@ -110,6 +113,3 @@
 | [Check-In Desk Run](https://polyfork.dev/asset/check-in-desk-run-b96c12) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/check-in-desk-run/check-in-desk-run.zip) | 2026-12-25 |
 | [Checkbox](https://polyfork.dev/asset/checkbox-094277) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/checkbox/checkbox.zip) | 2026-12-25 |
 | [Checkered-flag](https://polyfork.dev/asset/checkered-flag-81784a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/checkered-flag/checkered-flag.zip) | 2026-12-25 |
-| [Checkpoint Barrier Pole](https://polyfork.dev/asset/checkpoint-barrier-pole-59c197) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/checkpoint-barrier-pole/checkpoint-barrier-pole.zip) | 2026-12-25 |
-| [Cheerleader](https://polyfork.dev/asset/cheerleader-90875e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cheerleader/cheerleader.zip) | 2026-12-25 |
-| [Cheese Wedge](https://polyfork.dev/asset/cheese-wedge-a5c99b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cheese-wedge/cheese-wedge.zip) | 2026-12-25 |

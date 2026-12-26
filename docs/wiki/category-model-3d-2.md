@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d4b2ddc329631ed034f6fb5248f6bc7a7fe9da8`
+> generated from `catalog.csv@8b846b8eaae7f77ed788fa8a1b677efb480bc2f9`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4581개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4584개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4581개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4584개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Campground & Lake Terrain](https://polyfork.dev/asset/campground-lake-terrain-b5f899) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-lake-terrain/campground-lake-terrain.zip) | 2026-12-22 |
+| [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | `model-3d` | Zelkami | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cryptoclidus/sketchfab-cryptoclidus.zip) | 2026-12-22 |
+| [Crystal-Capped Obelisk](https://polyfork.dev/asset/crystal-capped-obelisk-d128c5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-capped-obelisk/crystal-capped-obelisk.zip) | 2026-12-22 |
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | `model-3d` | pravees\_3d | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cute-human-creature/sketchfab-cute-human-creature.zip) | 2026-12-22 |
 | [Diver Hand Lamp](https://polyfork.dev/asset/diver-hand-lamp-27bed9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/diver-hand-lamp/diver-hand-lamp.zip) | 2026-12-22 |
 | [Fallen Frieze Block](https://polyfork.dev/asset/fallen-frieze-block-019e43) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fallen-frieze-block/fallen-frieze-block.zip) | 2026-12-22 |
@@ -414,6 +417,3 @@
 | [Agile Starfighter](https://polyfork.dev/asset/agile-starfighter-89805f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agile-starfighter/agile-starfighter.zip) | 2026-12-18 |
 | [Agility Bag Set](https://polyfork.dev/asset/agility-bag-set-e25fcd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agility-bag-set/agility-bag-set.zip) | 2026-12-18 |
 | [Agility Ladder](https://polyfork.dev/asset/agility-ladder-2a8267) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agility-ladder/agility-ladder.zip) | 2026-12-18 |
-| [Ahu Platform Bay](https://polyfork.dev/asset/ahu-platform-bay-ffe2b7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ahu-platform-bay/ahu-platform-bay.zip) | 2026-12-18 |
-| [Air Ambulance Helicopter](https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/air-ambulance-helicopter/air-ambulance-helicopter.zip) | 2026-12-18 |
-| [Air and Water Post](https://polyfork.dev/asset/air-and-water-post-44487a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/air-and-water-post/air-and-water-post.zip) | 2026-12-18 |

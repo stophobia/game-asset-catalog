@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d4b2ddc329631ed034f6fb5248f6bc7a7fe9da8`
+> generated from `catalog.csv@8b846b8eaae7f77ed788fa8a1b677efb480bc2f9`
 
 # 3D 모델 모음 (7쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4581개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4584개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · **7쪽** · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4581개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4584개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Double Brick Floor (Texture)](https://polyhaven.com/a/double_brick_floor) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-double_brick_floor-v1/polyhaven-double_brick_floor.zip) | 2026-12-16 |
+| [Poly Haven Dry Decay Leaves (Texture)](https://polyhaven.com/a/dry_decay_leaves) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-dry_decay_leaves-v1/polyhaven-dry_decay_leaves.zip) | 2026-12-16 |
+| [Poly Haven Dry Ground 01 (Texture)](https://polyhaven.com/a/dry_ground_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-dry_ground_01-v1/polyhaven-dry_ground_01.zip) | 2026-12-16 |
 | [Poly Haven Dry Ground Rocks (Texture)](https://polyhaven.com/a/dry_ground_rocks) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-dry_ground_rocks-v1/polyhaven-dry_ground_rocks.zip) | 2026-12-16 |
 | [Poly Haven Dry Mud Field 001 (Texture)](https://polyhaven.com/a/dry_mud_field_001) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-dry_mud_field_001-v1/polyhaven-dry_mud_field_001.zip) | 2026-12-16 |
 | [Poly Haven Dry River Pebbles (Texture)](https://polyhaven.com/a/dry_river_pebbles) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-dry_river_pebbles-v1/polyhaven-dry_river_pebbles.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Roof 09 (Texture)](https://polyhaven.com/a/roof_09) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_09-v1/polyhaven-roof_09.zip) | 2026-12-16 |
 | [Poly Haven Roof 3 (Texture)](https://polyhaven.com/a/roof_3) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_3-v1/polyhaven-roof_3.zip) | 2026-12-16 |
 | [Poly Haven Roof Planks (Texture)](https://polyhaven.com/a/roof_planks) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_planks-v1/polyhaven-roof_planks.zip) | 2026-12-16 |
-| [Poly Haven Roof Slates 02 (Texture)](https://polyhaven.com/a/roof_slates_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_slates_02-v1/polyhaven-roof_slates_02.zip) | 2026-12-16 |
-| [Poly Haven Roof Slates 03 (Texture)](https://polyhaven.com/a/roof_slates_03) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_slates_03-v1/polyhaven-roof_slates_03.zip) | 2026-12-16 |
-| [Poly Haven Roof Tiles (Texture)](https://polyhaven.com/a/roof_tiles) | `model-3d` | Stephan Seeliger | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_tiles-v1/polyhaven-roof_tiles.zip) | 2026-12-16 |

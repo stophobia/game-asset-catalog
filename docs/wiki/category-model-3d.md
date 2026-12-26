@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d4b2ddc329631ed034f6fb5248f6bc7a7fe9da8`
+> generated from `catalog.csv@8b846b8eaae7f77ed788fa8a1b677efb480bc2f9`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4581개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4584개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4581개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4584개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -93,6 +93,9 @@
 | [Club and Mace](https://polyfork.dev/asset/club-and-mace-34b88c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/club-and-mace/club-and-mace.zip) | 2026-12-26 |
 | [Club-Moss Mat](https://polyfork.dev/asset/club-moss-mat-edcb1b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/club-moss-mat/club-moss-mat.zip) | 2026-12-26 |
 | [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/green-pesero-microbus/green-pesero-microbus.zip) | 2026-12-26 |
+| [Hardsuit explorer](https://polyfork.dev/asset/hardsuit-explorer-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hardsuit-explorer/hardsuit-explorer.zip) | 2026-12-26 |
+| [Hutong Sightseeing Pedicab](https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hutong-sightseeing-pedicab/hutong-sightseeing-pedicab.zip) | 2026-12-26 |
+| [Jungle guide](https://polyfork.dev/asset/jungle-guide-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jungle-guide/jungle-guide.zip) | 2026-12-26 |
 | [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mapocho-pedestrian-footbridge/mapocho-pedestrian-footbridge.zip) | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
 | [Party-Wall Apartment Block](https://polyfork.dev/asset/party-wall-apartment-block-cafb97) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/party-wall-apartment-block/party-wall-apartment-block.zip) | 2026-12-26 |
@@ -414,6 +417,3 @@
 | [Campfire Cook Tripod](https://polyfork.dev/asset/campfire-cook-tripod-d95a1e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire-cook-tripod/campfire-cook-tripod.zip) | 2026-12-22 |
 | [Campfire Cooking Grate](https://polyfork.dev/asset/campfire-cooking-grate-884d56) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire-cooking-grate/campfire-cooking-grate.zip) | 2026-12-22 |
 | [Campfire Parent](https://polyfork.dev/asset/campfire-parent-b1c0d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire-parent/campfire-parent.zip) | 2026-12-22 |
-| [Campground & Lake Terrain](https://polyfork.dev/asset/campground-lake-terrain-b5f899) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-lake-terrain/campground-lake-terrain.zip) | 2026-12-22 |
-| [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | `model-3d` | Zelkami | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cryptoclidus/sketchfab-cryptoclidus.zip) | 2026-12-22 |
-| [Crystal-Capped Obelisk](https://polyfork.dev/asset/crystal-capped-obelisk-d128c5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-capped-obelisk/crystal-capped-obelisk.zip) | 2026-12-22 |
