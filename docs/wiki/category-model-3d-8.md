@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@85ac87cd6987583371a915a60a62b78ac8a298eb`
+> generated from `catalog.csv@c5350cb2904ed8575139ee16c5ed6d1aa0714c50`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4624개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4627개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4624개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4627개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Rock Ground (Texture)](https://polyhaven.com/a/rock_ground) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_ground-v1/polyhaven-rock_ground.zip) | 2026-12-16 |
+| [Poly Haven Rock Ground 02 (Texture)](https://polyhaven.com/a/rock_ground_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_ground_02-v1/polyhaven-rock_ground_02.zip) | 2026-12-16 |
+| [Poly Haven Rock Path (Texture)](https://polyhaven.com/a/rock_path) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_path-v1/polyhaven-rock_path.zip) | 2026-12-16 |
 | [Poly Haven Rock Pitted Mossy (Texture)](https://polyhaven.com/a/rock_pitted_mossy) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_pitted_mossy-v1/polyhaven-rock_pitted_mossy.zip) | 2026-12-16 |
 | [Poly Haven Rock Surface (Texture)](https://polyhaven.com/a/rock_surface) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_surface-v1/polyhaven-rock_surface.zip) | 2026-12-16 |
 | [Poly Haven Rock Tile Floor (Texture)](https://polyhaven.com/a/rock_tile_floor) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_tile_floor-v1/polyhaven-rock_tile_floor.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Side Table Tall 01](https://polyhaven.com/a/side_table_tall_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-side_table_tall_01/polyhaven-side_table_tall_01.zip) | 2026-12-15 |
 | [Poly Haven Signal Flashlight](https://polyhaven.com/a/signal_flashlight) | `model-3d` | Jiří Ptáček | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-signal_flashlight/polyhaven-signal_flashlight.zip) | 2026-12-15 |
 | [Poly Haven Single Root](https://polyhaven.com/a/single_root) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-single_root/polyhaven-single_root.zip) | 2026-12-15 |
-| [Poly Haven Sledgehammer 01](https://polyhaven.com/a/sledgehammer_01) | `model-3d` | Dylan Guzman | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-sledgehammer_01/polyhaven-sledgehammer_01.zip) | 2026-12-15 |
-| [Poly Haven Small Lpg Tank](https://polyhaven.com/a/small_lpg_tank) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-small_lpg_tank/polyhaven-small_lpg_tank.zip) | 2026-12-15 |
-| [Poly Haven Small Oil Can 01](https://polyhaven.com/a/small_oil_can_01) | `model-3d` | Raven van de Werken | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-small_oil_can_01/polyhaven-small_oil_can_01.zip) | 2026-12-15 |

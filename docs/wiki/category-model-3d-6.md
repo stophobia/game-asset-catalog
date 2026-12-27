@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@85ac87cd6987583371a915a60a62b78ac8a298eb`
+> generated from `catalog.csv@c5350cb2904ed8575139ee16c5ed6d1aa0714c50`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4624개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4627개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4624개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4627개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Pixel Houses 3D](https://opengameart.org/content/pixel-houses-3d) | `model-3d` | methodical pixel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-pixel-houses-3d/oga-pixel-houses-3d.zip) | 2026-12-16 |
+| [Plastic Cart](https://opengameart.org/content/plastic-cart) | `model-3d` | neincenets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-plastic-cart-v1/oga-plastic-cart.zip) | 2026-12-16 |
+| [Poly Haven Abandoned Hopper Terminal 01 (HDRI)](https://polyhaven.com/a/abandoned_hopper_terminal_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-abandoned_hopper_terminal_01-v1/polyhaven-abandoned_hopper_terminal_01.zip) | 2026-12-16 |
 | [Poly Haven Abandoned Hopper Terminal 02 (HDRI)](https://polyhaven.com/a/abandoned_hopper_terminal_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-abandoned_hopper_terminal_02-v1/polyhaven-abandoned_hopper_terminal_02.zip) | 2026-12-16 |
 | [Poly Haven Abandoned Hopper Terminal 03 (HDRI)](https://polyhaven.com/a/abandoned_hopper_terminal_03) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-abandoned_hopper_terminal_03-v1/polyhaven-abandoned_hopper_terminal_03.zip) | 2026-12-16 |
 | [Poly Haven Abandoned Hopper Terminal 04 (HDRI)](https://polyhaven.com/a/abandoned_hopper_terminal_04) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-abandoned_hopper_terminal_04-v1/polyhaven-abandoned_hopper_terminal_04.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Coral Stone Wall (Texture)](https://polyhaven.com/a/coral_stone_wall) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coral_stone_wall-v1/polyhaven-coral_stone_wall.zip) | 2026-12-16 |
 | [Poly Haven Corrugated Iron (Texture)](https://polyhaven.com/a/corrugated_iron) | `model-3d` | Jenelle van Heerden, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-corrugated_iron-v1/polyhaven-corrugated_iron.zip) | 2026-12-16 |
 | [Poly Haven Corrugated Iron 02 (Texture)](https://polyhaven.com/a/corrugated_iron_02) | `model-3d` | Jenelle van Heerden, Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-corrugated_iron_02-v1/polyhaven-corrugated_iron_02.zip) | 2026-12-16 |
-| [Poly Haven Corrugated Iron 03 (Texture)](https://polyhaven.com/a/corrugated_iron_03) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-corrugated_iron_03-v1/polyhaven-corrugated_iron_03.zip) | 2026-12-16 |
-| [Poly Haven Cotton Jersey (Texture)](https://polyhaven.com/a/cotton_jersey) | `model-3d` | colormass, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-cotton_jersey-v1/polyhaven-cotton_jersey.zip) | 2026-12-16 |
-| [Poly Haven Cracked Concrete (Texture)](https://polyhaven.com/a/cracked_concrete) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-cracked_concrete-v1/polyhaven-cracked_concrete.zip) | 2026-12-16 |
