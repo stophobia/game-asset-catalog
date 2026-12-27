@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4a7212b2b12cb09f9f4f2e2a2d5755eea525e7bf`
+> generated from `catalog.csv@287d287fec2b3131585b1f4bef484e944e365ca4`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/los-angeles-man-in-a-blue-ball-cap/los-angeles-man-in-a-blue-ball-cap.zip) | 2026-12-28 |
+| [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip) | 2026-12-28 |
+| [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-leading-man/1970s-leading-man.zip) | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip) | 2026-12-27 |
 | [Al-Azhar Mosque, Cairo](https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/al-azhar-mosque-cairo/al-azhar-mosque-cairo.zip) | 2026-12-27 |
@@ -110,6 +113,3 @@
 | [Bund Heritage Cluster Lamp](https://polyfork.dev/asset/bund-heritage-cluster-lamp-7f2550) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bund-heritage-cluster-lamp/bund-heritage-cluster-lamp.zip) | 2026-12-26 |
 | [Cairo Ahwa Street Cafe Table Set](https://polyfork.dev/asset/cairo-ahwa-street-cafe-897cf0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-ahwa-street-cafe-table-set/cairo-ahwa-street-cafe-table-set.zip) | 2026-12-26 |
 | [Cairo Corniche Bench](https://polyfork.dev/asset/cairo-corniche-bench-25cb16) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-corniche-bench/cairo-corniche-bench.zip) | 2026-12-26 |
-| [Cairo Ful Breakfast Cart](https://polyfork.dev/asset/cairo-ful-breakfast-cart-9b1246) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-ful-breakfast-cart/cairo-ful-breakfast-cart.zip) | 2026-12-26 |
-| [Cairo Mid-Century Office Building with Sunbreakers](https://polyfork.dev/asset/cairo-mid-century-office-fee5b7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-mid-century-office-building-with-sunbreakers/cairo-mid-century-office-building-with-sunbreakers.zip) | 2026-12-26 |
-| [Cairo Neighbourhood Mosque with Minaret](https://polyfork.dev/asset/cairo-neighbourhood-mosque-with-ce6938) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-neighbourhood-mosque-with-minaret/cairo-neighbourhood-mosque-with-minaret.zip) | 2026-12-26 |
