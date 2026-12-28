@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@37a9fd14181f91b42b922c37242acdc811ddc909`
+> generated from `catalog.csv@6d5cd7f18dbcb248eee03b7eefe31cc1f0b51735`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6506개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6541개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1582 | 1582 | 예 |
+| cc-by | CC-BY | 1617 | 1617 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1435 |
+| CC-BY 4.0 | cc-by | O | 1470 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,14 +59,39 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1725개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1760개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | Polyfork | CC-BY 4.0 | Arc de Triomphe, Paris by Polyfork (https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c), CC BY 4.0 | 2026-12-28 |
+| [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | Polyfork | CC-BY 4.0 | Avenida Paulista Office Tower by Polyfork (https://polyfork.dev/asset/avenida-paulista-office-tower-41edda), CC BY 4.0 | 2026-12-28 |
+| [Bay Broadcaster Headquarters with Silver Sphere, Odaiba](https://polyfork.dev/asset/bay-broadcaster-headquarters-with-d926d5) | Polyfork | CC-BY 4.0 | Bay Broadcaster Headquarters with Silver Sphere, Odaiba by Polyfork (https://polyfork.dev/asset/bay-broadcaster-headquarters-with-d926d5), CC BY 4.0 | 2026-12-28 |
+| [Beijing 1990s Point-Block Tower](https://polyfork.dev/asset/beijing-1990s-point-block-ff0f80) | Polyfork | CC-BY 4.0 | Beijing 1990s Point-Block Tower by Polyfork (https://polyfork.dev/asset/beijing-1990s-point-block-ff0f80), CC BY 4.0 | 2026-12-28 |
+| [Beijing Articulated City Bus](https://polyfork.dev/asset/beijing-articulated-city-bus-78dc34) | Polyfork | CC-BY 4.0 | Beijing Articulated City Bus by Polyfork (https://polyfork.dev/asset/beijing-articulated-city-bus-78dc34), CC BY 4.0 | 2026-12-28 |
+| [Beijing Financial Street Office](https://polyfork.dev/asset/beijing-financial-street-office-0adaf4) | Polyfork | CC-BY 4.0 | Beijing Financial Street Office by Polyfork (https://polyfork.dev/asset/beijing-financial-street-office-0adaf4), CC BY 4.0 | 2026-12-28 |
+| [Beijing Hutong Courtyard House](https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162) | Polyfork | CC-BY 4.0 | Beijing Hutong Courtyard House by Polyfork (https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162), CC BY 4.0 | 2026-12-28 |
+| [Beijing neighbourhood volunteer](https://polyfork.dev/asset/beijing-neighbourhood-volunteer-base) | Polyfork | CC-BY 4.0 | Beijing neighbourhood volunteer by Polyfork (https://polyfork.dev/asset/beijing-neighbourhood-volunteer-base), CC BY 4.0 | 2026-12-28 |
+| [Beijing pupil in school tracksuit](https://polyfork.dev/asset/beijing-pupil-in-school-tracksuit-base) | Polyfork | CC-BY 4.0 | Beijing pupil in school tracksuit by Polyfork (https://polyfork.dev/asset/beijing-pupil-in-school-tracksuit-base), CC BY 4.0 | 2026-12-28 |
+| [Beijing Street Name Sign](https://polyfork.dev/asset/beijing-street-name-sign-fe7e1d) | Polyfork | CC-BY 4.0 | Beijing Street Name Sign by Polyfork (https://polyfork.dev/asset/beijing-street-name-sign-fe7e1d), CC BY 4.0 | 2026-12-28 |
+| [Beijing Subway Train Car](https://polyfork.dev/asset/beijing-subway-train-car-dfc958) | Polyfork | CC-BY 4.0 | Beijing Subway Train Car by Polyfork (https://polyfork.dev/asset/beijing-subway-train-car-dfc958), CC BY 4.0 | 2026-12-28 |
+| [Beijing Two-Tone City Taxi](https://polyfork.dev/asset/beijing-two-tone-city-14dca6) | Polyfork | CC-BY 4.0 | Beijing Two-Tone City Taxi by Polyfork (https://polyfork.dev/asset/beijing-two-tone-city-14dca6), CC BY 4.0 | 2026-12-28 |
 | [Berliner Dom, Berlin Cathedral](https://polyfork.dev/asset/berliner-dom-berlin-cathedral-5de94d) | Polyfork | CC-BY 4.0 | Berliner Dom, Berlin Cathedral by Polyfork (https://polyfork.dev/asset/berliner-dom-berlin-cathedral-5de94d), CC BY 4.0 | 2026-12-28 |
+| [Black-and-Yellow Porteno City Taxi](https://polyfork.dev/asset/black-and-yellow-porteno-81ef81) | Polyfork | CC-BY 4.0 | Black-and-Yellow Porteno City Taxi by Polyfork (https://polyfork.dev/asset/black-and-yellow-porteno-81ef81), CC BY 4.0 | 2026-12-28 |
+| [Bolshoi Theatre, Moscow](https://polyfork.dev/asset/bolshoi-theatre-moscow-38e599) | Polyfork | CC-BY 4.0 | Bolshoi Theatre, Moscow by Polyfork (https://polyfork.dev/asset/bolshoi-theatre-moscow-38e599), CC BY 4.0 | 2026-12-28 |
+| [Cairo Metro Station Entrance](https://polyfork.dev/asset/cairo-metro-station-entrance-350a2f) | Polyfork | CC-BY 4.0 | Cairo Metro Station Entrance by Polyfork (https://polyfork.dev/asset/cairo-metro-station-entrance-350a2f), CC BY 4.0 | 2026-12-28 |
+| [Cairo White Microbus](https://polyfork.dev/asset/cairo-white-microbus-d1fd4f) | Polyfork | CC-BY 4.0 | Cairo White Microbus by Polyfork (https://polyfork.dev/asset/cairo-white-microbus-d1fd4f), CC BY 4.0 | 2026-12-28 |
+| [Cairo White Taxi](https://polyfork.dev/asset/cairo-white-taxi-fd99e2) | Polyfork | CC-BY 4.0 | Cairo White Taxi by Polyfork (https://polyfork.dev/asset/cairo-white-taxi-fd99e2), CC BY 4.0 | 2026-12-28 |
+| [Cairo woman in a headscarf](https://polyfork.dev/asset/cairo-woman-in-a-headscarf-base) | Polyfork | CC-BY 4.0 | Cairo woman in a headscarf by Polyfork (https://polyfork.dev/asset/cairo-woman-in-a-headscarf-base), CC BY 4.0 | 2026-12-28 |
+| [Cerro Santa Lucia Baroque Entry Arch](https://polyfork.dev/asset/cerro-santa-lucia-baroque-5a3552) | Polyfork | CC-BY 4.0 | Cerro Santa Lucia Baroque Entry Arch by Polyfork (https://polyfork.dev/asset/cerro-santa-lucia-baroque-5a3552), CC BY 4.0 | 2026-12-28 |
+| [Chang'an Avenue Magnolia Lamp](https://polyfork.dev/asset/chang-an-avenue-magnolia-b7b36e) | Polyfork | CC-BY 4.0 | Chang'an Avenue Magnolia Lamp by Polyfork (https://polyfork.dev/asset/chang-an-avenue-magnolia-b7b36e), CC BY 4.0 | 2026-12-28 |
+| [Choripán Grill Cart](https://polyfork.dev/asset/chorip-n-grill-cart-c1d3ec) | Polyfork | CC-BY 4.0 | Choripán Grill Cart by Polyfork (https://polyfork.dev/asset/chorip-n-grill-cart-c1d3ec), CC BY 4.0 | 2026-12-28 |
+| [City of Capitals Towers, Moscow City](https://polyfork.dev/asset/city-of-capitals-towers-384f76) | Polyfork | CC-BY 4.0 | City of Capitals Towers, Moscow City by Polyfork (https://polyfork.dev/asset/city-of-capitals-towers-384f76), CC BY 4.0 | 2026-12-28 |
+| [Civic Monument Statue](https://polyfork.dev/asset/civic-monument-statue-22c7e9) | Polyfork | CC-BY 4.0 | Civic Monument Statue by Polyfork (https://polyfork.dev/asset/civic-monument-statue-22c7e9), CC BY 4.0 | 2026-12-28 |
+| [Colectivo Shared Taxi](https://polyfork.dev/asset/colectivo-shared-taxi-6fdf92) | Polyfork | CC-BY 4.0 | Colectivo Shared Taxi by Polyfork (https://polyfork.dev/asset/colectivo-shared-taxi-6fdf92), CC BY 4.0 | 2026-12-28 |
+| [Colonia Self-Built House](https://polyfork.dev/asset/colonia-self-built-house-ad3cd6) | Polyfork | CC-BY 4.0 | Colonia Self-Built House by Polyfork (https://polyfork.dev/asset/colonia-self-built-house-ad3cd6), CC BY 4.0 | 2026-12-28 |
 | [Commuter Hover Pod](https://polyfork.dev/asset/commuter-hover-pod-5b6307) | Polyfork | CC-BY 4.0 | Commuter Hover Pod by Polyfork (https://polyfork.dev/asset/commuter-hover-pod-5b6307), CC BY 4.0 | 2026-12-28 |
 | [Commuter in a light jacket](https://polyfork.dev/asset/commuter-in-a-light-jacket-base) | Polyfork | CC-BY 4.0 | Commuter in a light jacket by Polyfork (https://polyfork.dev/asset/commuter-in-a-light-jacket-base), CC BY 4.0 | 2026-12-28 |
+| [Commuter on an electric scooter](https://polyfork.dev/asset/commuter-on-an-electric-scooter-base) | Polyfork | CC-BY 4.0 | Commuter on an electric scooter by Polyfork (https://polyfork.dev/asset/commuter-on-an-electric-scooter-base), CC BY 4.0 | 2026-12-28 |
 | [Commuter Train Car](https://polyfork.dev/asset/commuter-train-car-58ad69) | Polyfork | CC-BY 4.0 | Commuter Train Car by Polyfork (https://polyfork.dev/asset/commuter-train-car-58ad69), CC BY 4.0 | 2026-12-28 |
 | [Compact Hatchback](https://polyfork.dev/asset/compact-hatchback-386417) | Polyfork | CC-BY 4.0 | Compact Hatchback by Polyfork (https://polyfork.dev/asset/compact-hatchback-386417), CC BY 4.0 | 2026-12-28 |
 | [Compact Tractor](https://polyfork.dev/asset/compact-tractor-35b84b) | Polyfork | CC-BY 4.0 | Compact Tractor by Polyfork (https://polyfork.dev/asset/compact-tractor-35b84b), CC BY 4.0 | 2026-12-28 |
@@ -122,8 +147,14 @@
 | [Construction Worker](https://polyfork.dev/asset/construction-worker-c1ad8c) | Polyfork | CC-BY 4.0 | Construction Worker by Polyfork (https://polyfork.dev/asset/construction-worker-c1ad8c), CC BY 4.0 | 2026-12-28 |
 | [Container Dolly](https://polyfork.dev/asset/container-dolly-0e4b32) | Polyfork | CC-BY 4.0 | Container Dolly by Polyfork (https://polyfork.dev/asset/container-dolly-0e4b32), CC BY 4.0 | 2026-12-28 |
 | [Container Snack Kiosk](https://polyfork.dev/asset/container-snack-kiosk-7036e5) | Polyfork | CC-BY 4.0 | Container Snack Kiosk by Polyfork (https://polyfork.dev/asset/container-snack-kiosk-7036e5), CC BY 4.0 | 2026-12-28 |
+| [Contemporary Beijing Terrain](https://polyfork.dev/asset/contemporary-beijing-terrain-6ba6c7) | Polyfork | CC-BY 4.0 | Contemporary Beijing Terrain by Polyfork (https://polyfork.dev/asset/contemporary-beijing-terrain-6ba6c7), CC BY 4.0 | 2026-12-28 |
+| [Contemporary Manila Terrain](https://polyfork.dev/asset/contemporary-manila-terrain-455f5d) | Polyfork | CC-BY 4.0 | Contemporary Manila Terrain by Polyfork (https://polyfork.dev/asset/contemporary-manila-terrain-455f5d), CC BY 4.0 | 2026-12-28 |
+| [Contemporary Mumbai Terrain](https://polyfork.dev/asset/contemporary-mumbai-terrain-137dcc) | Polyfork | CC-BY 4.0 | Contemporary Mumbai Terrain by Polyfork (https://polyfork.dev/asset/contemporary-mumbai-terrain-137dcc), CC BY 4.0 | 2026-12-28 |
+| [Contemporary Paris Terrain](https://polyfork.dev/asset/contemporary-paris-terrain-882617) | Polyfork | CC-BY 4.0 | Contemporary Paris Terrain by Polyfork (https://polyfork.dev/asset/contemporary-paris-terrain-882617), CC BY 4.0 | 2026-12-28 |
 | [Contemporary Residential Tower](https://polyfork.dev/asset/contemporary-residential-tower-4c1cb6) | Polyfork | CC-BY 4.0 | Contemporary Residential Tower by Polyfork (https://polyfork.dev/asset/contemporary-residential-tower-4c1cb6), CC BY 4.0 | 2026-12-28 |
 | [Contemporary Street Lamp](https://polyfork.dev/asset/contemporary-street-lamp-40e800) | Polyfork | CC-BY 4.0 | Contemporary Street Lamp by Polyfork (https://polyfork.dev/asset/contemporary-street-lamp-40e800), CC BY 4.0 | 2026-12-28 |
+| [Contemporary São Paulo Terrain](https://polyfork.dev/asset/contemporary-s-o-paulo-53063d) | Polyfork | CC-BY 4.0 | Contemporary São Paulo Terrain by Polyfork (https://polyfork.dev/asset/contemporary-s-o-paulo-53063d), CC BY 4.0 | 2026-12-28 |
+| [Contemporary Ōsaka Terrain](https://polyfork.dev/asset/contemporary-saka-terrain-af4886) | Polyfork | CC-BY 4.0 | Contemporary Ōsaka Terrain by Polyfork (https://polyfork.dev/asset/contemporary-saka-terrain-af4886), CC BY 4.0 | 2026-12-28 |
 | [Content Card](https://polyfork.dev/asset/content-card-1e37ea) | Polyfork | CC-BY 4.0 | Content Card by Polyfork (https://polyfork.dev/asset/content-card-1e37ea), CC BY 4.0 | 2026-12-28 |
 | [Context Menu List](https://polyfork.dev/asset/context-menu-list-551201) | Polyfork | CC-BY 4.0 | Context Menu List by Polyfork (https://polyfork.dev/asset/context-menu-list-551201), CC BY 4.0 | 2026-12-28 |
 | [Contrabassoon](https://polyfork.dev/asset/contrabassoon-d65a7e) | Polyfork | CC-BY 4.0 | Contrabassoon by Polyfork (https://polyfork.dev/asset/contrabassoon-d65a7e), CC BY 4.0 | 2026-12-28 |
@@ -135,6 +166,10 @@
 | [Cookie](https://polyfork.dev/asset/cookie-2016bb) | Polyfork | CC-BY 4.0 | Cookie by Polyfork (https://polyfork.dev/asset/cookie-2016bb), CC BY 4.0 | 2026-12-28 |
 | [Coolant Cell Canister](https://polyfork.dev/asset/coolant-cell-canister-0ee57e) | Polyfork | CC-BY 4.0 | Coolant Cell Canister by Polyfork (https://polyfork.dev/asset/coolant-cell-canister-0ee57e), CC BY 4.0 | 2026-12-28 |
 | [Copal Burner](https://polyfork.dev/asset/copal-burner-0b0774) | Polyfork | CC-BY 4.0 | Copal Burner by Polyfork (https://polyfork.dev/asset/copal-burner-0b0774), CC BY 4.0 | 2026-12-28 |
+| [Copihue Bunch](https://polyfork.dev/asset/copihue-bunch-de8436) | Polyfork | CC-BY 4.0 | Copihue Bunch by Polyfork (https://polyfork.dev/asset/copihue-bunch-de8436), CC BY 4.0 | 2026-12-28 |
+| [Copper Coin](https://polyfork.dev/asset/copper-coin-b4ebbb) | Polyfork | CC-BY 4.0 | Copper Coin by Polyfork (https://polyfork.dev/asset/copper-coin-b4ebbb), CC BY 4.0 | 2026-12-28 |
+| [Copper dome dwelling](https://polyfork.dev/asset/copper-dome-dwelling-dc8848) | Polyfork | CC-BY 4.0 | Copper dome dwelling by Polyfork (https://polyfork.dev/asset/copper-dome-dwelling-dc8848), CC BY 4.0 | 2026-12-28 |
+| [Copper Ingot](https://polyfork.dev/asset/copper-ingot-7f0a20) | Polyfork | CC-BY 4.0 | Copper Ingot by Polyfork (https://polyfork.dev/asset/copper-ingot-7f0a20), CC BY 4.0 | 2026-12-28 |
 | [Kyoto Corner Flats over Shops](https://polyfork.dev/asset/kyoto-corner-flats-over-47e3f4) | Polyfork | CC-BY 4.0 | Kyoto Corner Flats over Shops by Polyfork (https://polyfork.dev/asset/kyoto-corner-flats-over-47e3f4), CC BY 4.0 | 2026-12-28 |
 | [Kyoto Lantern Street Lamp](https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b) | Polyfork | CC-BY 4.0 | Kyoto Lantern Street Lamp by Polyfork (https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b), CC BY 4.0 | 2026-12-28 |
 | [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | Polyfork | CC-BY 4.0 | Los angeles man in a blue ball cap by Polyfork (https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base), CC BY 4.0 | 2026-12-28 |
