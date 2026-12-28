@@ -1,23 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@07350b172960c9397c6296c11e0fc04994a85cf6`
+> generated from `catalog.csv@37a9fd14181f91b42b922c37242acdc811ddc909`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4745개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4748개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4745개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4748개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arc-de-triomphe-paris/arc-de-triomphe-paris.zip) | 2026-12-28 |
+| [Berliner Dom, Berlin Cathedral](https://polyfork.dev/asset/berliner-dom-berlin-cathedral-5de94d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berliner-dom-berlin-cathedral/berliner-dom-berlin-cathedral.zip) | 2026-12-28 |
 | [Commuter Hover Pod](https://polyfork.dev/asset/commuter-hover-pod-5b6307) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/commuter-hover-pod/commuter-hover-pod.zip) | 2026-12-28 |
 | [Commuter in a light jacket](https://polyfork.dev/asset/commuter-in-a-light-jacket-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/commuter-in-a-light-jacket/commuter-in-a-light-jacket.zip) | 2026-12-28 |
 | [Commuter Train Car](https://polyfork.dev/asset/commuter-train-car-58ad69) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/commuter-train-car/commuter-train-car.zip) | 2026-12-28 |
@@ -94,6 +95,8 @@
 | [Manila Condominium Tower](https://polyfork.dev/asset/manila-condominium-tower-ec7806) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/manila-condominium-tower/manila-condominium-tower.zip) | 2026-12-28 |
 | [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip) | 2026-12-28 |
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip) | 2026-12-28 |
+| [Siegessäule, Berlin Victory Column](https://polyfork.dev/asset/siegess-ule-berlin-victory-cbc5d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/siegess-ule-berlin-victory-column/siegess-ule-berlin-victory-column.zip) | 2026-12-28 |
+| [Spasskaya Tower, Moscow Kremlin](https://polyfork.dev/asset/spasskaya-tower-moscow-kremlin-e9059c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spasskaya-tower-moscow-kremlin/spasskaya-tower-moscow-kremlin.zip) | 2026-12-28 |
 | [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-metro-commuter/s-o-paulo-metro-commuter.zip) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
 | [물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `model-3d` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/every-color-overboard-characters/every-color-overboard-characters.zip) | 2026-12-28 |
@@ -414,6 +417,3 @@
 | [Chain Trencher](https://polyfork.dev/asset/chain-trencher-215857) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-trencher/chain-trencher.zip) | 2026-12-24 |
 | [Chain-Link Fence Run](https://polyfork.dev/asset/chain-link-fence-run-6c3d68) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-link-fence-run/chain-link-fence-run.zip) | 2026-12-24 |
 | [Chained Book Lectern](https://polyfork.dev/asset/chained-book-lectern-381597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chained-book-lectern/chained-book-lectern.zip) | 2026-12-24 |
-| [Chairlift Chair](https://polyfork.dev/asset/chairlift-chair-2beb2b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chairlift-chair/chairlift-chair.zip) | 2026-12-24 |
-| [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
-| [Hipped kawara roof cap](https://polyfork.dev/asset/hipped-kawara-roof-cap-ed832b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hipped-kawara-roof-cap/hipped-kawara-roof-cap.zip) | 2026-12-24 |

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261228-17 자동 수집 등록 (3팩, 2026-12-28 17:00 KST)
+
+- 팩: Berliner Dom, Berlin Cathedral (slug berliner-dom-berlin-cathedral), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berliner-dom-berlin-cathedral-5de94d
+- 저장: assets-3d-polyfork berliner-dom-berlin-cathedral/berliner-dom-berlin-cathedral.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6503→6506, 기존 행 불변 확인
+- 팩: Siegessäule, Berlin Victory Column (slug siegess-ule-berlin-victory-column), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/siegess-ule-berlin-victory-cbc5d4
+- 저장: assets-3d-polyfork siegess-ule-berlin-victory-column/siegess-ule-berlin-victory-column.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6503→6506, 기존 행 불변 확인
+- 팩: Spasskaya Tower, Moscow Kremlin (slug spasskaya-tower-moscow-kremlin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/spasskaya-tower-moscow-kremlin-e9059c
+- 저장: assets-3d-polyfork spasskaya-tower-moscow-kremlin/spasskaya-tower-moscow-kremlin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6503→6506, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261228-12 자동 수집 등록 (1팩, 2026-12-28 12:16 KST)
 
 - 팩: 물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성) (slug every-color-overboard-characters), 라이선스: CC-BY 4.0, 제작자: nearbycoder

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@07350b172960c9397c6296c11e0fc04994a85cf6`
+> generated from `catalog.csv@37a9fd14181f91b42b922c37242acdc811ddc909`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,6 +14,7 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arc-de-triomphe-paris/arc-de-triomphe-paris.zip) | 2026-12-28 |
+| [Berliner Dom, Berlin Cathedral](https://polyfork.dev/asset/berliner-dom-berlin-cathedral-5de94d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berliner-dom-berlin-cathedral/berliner-dom-berlin-cathedral.zip) | 2026-12-28 |
 | [Commuter Hover Pod](https://polyfork.dev/asset/commuter-hover-pod-5b6307) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/commuter-hover-pod/commuter-hover-pod.zip) | 2026-12-28 |
 | [Commuter in a light jacket](https://polyfork.dev/asset/commuter-in-a-light-jacket-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/commuter-in-a-light-jacket/commuter-in-a-light-jacket.zip) | 2026-12-28 |
 | [Commuter Train Car](https://polyfork.dev/asset/commuter-train-car-58ad69) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/commuter-train-car/commuter-train-car.zip) | 2026-12-28 |
@@ -90,6 +91,8 @@
 | [Manila Condominium Tower](https://polyfork.dev/asset/manila-condominium-tower-ec7806) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/manila-condominium-tower/manila-condominium-tower.zip) | 2026-12-28 |
 | [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip) | 2026-12-28 |
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip) | 2026-12-28 |
+| [Siegessäule, Berlin Victory Column](https://polyfork.dev/asset/siegess-ule-berlin-victory-cbc5d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/siegess-ule-berlin-victory-column/siegess-ule-berlin-victory-column.zip) | 2026-12-28 |
+| [Spasskaya Tower, Moscow Kremlin](https://polyfork.dev/asset/spasskaya-tower-moscow-kremlin-e9059c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spasskaya-tower-moscow-kremlin/spasskaya-tower-moscow-kremlin.zip) | 2026-12-28 |
 | [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-metro-commuter/s-o-paulo-metro-commuter.zip) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
 | [물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `model-3d` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/every-color-overboard-characters/every-color-overboard-characters.zip) | 2026-12-28 |
@@ -110,6 +113,3 @@
 | [Bingtanghulu Street Cart](https://polyfork.dev/asset/bingtanghulu-street-cart-38aff6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bingtanghulu-street-cart/bingtanghulu-street-cart.zip) | 2026-12-27 |
 | [Bixiga Italian Cantina House](https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bixiga-italian-cantina-house/bixiga-italian-cantina-house.zip) | 2026-12-27 |
 | [Bund Granite Commercial Block](https://polyfork.dev/asset/bund-granite-commercial-block-42348b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bund-granite-commercial-block/bund-granite-commercial-block.zip) | 2026-12-27 |
-| [Cairo Clipped Ficus Street Tree](https://polyfork.dev/asset/cairo-clipped-ficus-street-c9715f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-clipped-ficus-street-tree/cairo-clipped-ficus-street-tree.zip) | 2026-12-27 |
-| [Cairo man in a galabeya](https://polyfork.dev/asset/cairo-man-in-a-galabeya-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-man-in-a-galabeya/cairo-man-in-a-galabeya.zip) | 2026-12-27 |
-| [Cairo Metro Line 1 Train Car](https://polyfork.dev/asset/cairo-metro-line-1-e362bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-metro-line-1-train-car/cairo-metro-line-1-train-car.zip) | 2026-12-27 |
