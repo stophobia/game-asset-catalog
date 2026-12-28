@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5b1c5974d2d60daf811990dfe6b0d126a7cddda0`
+> generated from `catalog.csv@1eea1ebffa4ebb61b6837bb92407beff70d62dc4`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6464개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6502개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1540 | 1540 | 예 |
+| cc-by | CC-BY | 1578 | 1578 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1393 |
+| CC-BY 4.0 | cc-by | O | 1431 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,10 +59,11 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1683개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1721개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | Polyfork | CC-BY 4.0 | Arc de Triomphe, Paris by Polyfork (https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c), CC BY 4.0 | 2026-12-28 |
 | [Commuter Hover Pod](https://polyfork.dev/asset/commuter-hover-pod-5b6307) | Polyfork | CC-BY 4.0 | Commuter Hover Pod by Polyfork (https://polyfork.dev/asset/commuter-hover-pod-5b6307), CC BY 4.0 | 2026-12-28 |
 | [Commuter in a light jacket](https://polyfork.dev/asset/commuter-in-a-light-jacket-base) | Polyfork | CC-BY 4.0 | Commuter in a light jacket by Polyfork (https://polyfork.dev/asset/commuter-in-a-light-jacket-base), CC BY 4.0 | 2026-12-28 |
 | [Commuter Train Car](https://polyfork.dev/asset/commuter-train-car-58ad69) | Polyfork | CC-BY 4.0 | Commuter Train Car by Polyfork (https://polyfork.dev/asset/commuter-train-car-58ad69), CC BY 4.0 | 2026-12-28 |
@@ -98,11 +99,48 @@
 | [Concrete Mixer Truck](https://polyfork.dev/asset/concrete-mixer-truck-4a8d94) | Polyfork | CC-BY 4.0 | Concrete Mixer Truck by Polyfork (https://polyfork.dev/asset/concrete-mixer-truck-4a8d94), CC BY 4.0 | 2026-12-28 |
 | [Concrete Pillbox](https://polyfork.dev/asset/concrete-pillbox-ea855a) | Polyfork | CC-BY 4.0 | Concrete Pillbox by Polyfork (https://polyfork.dev/asset/concrete-pillbox-ea855a), CC BY 4.0 | 2026-12-28 |
 | [Concrete Pump](https://polyfork.dev/asset/concrete-pump-c073ef) | Polyfork | CC-BY 4.0 | Concrete Pump by Polyfork (https://polyfork.dev/asset/concrete-pump-c073ef), CC BY 4.0 | 2026-12-28 |
+| [Concrete Seat Wall Run](https://polyfork.dev/asset/concrete-seat-wall-run-891d1c) | Polyfork | CC-BY 4.0 | Concrete Seat Wall Run by Polyfork (https://polyfork.dev/asset/concrete-seat-wall-run-891d1c), CC BY 4.0 | 2026-12-28 |
+| [Concrete Skate Bump](https://polyfork.dev/asset/concrete-skate-bump-c47f03) | Polyfork | CC-BY 4.0 | Concrete Skate Bump by Polyfork (https://polyfork.dev/asset/concrete-skate-bump-c47f03), CC BY 4.0 | 2026-12-28 |
+| [Concrete Skate Ledge](https://polyfork.dev/asset/concrete-skate-ledge-8e6e95) | Polyfork | CC-BY 4.0 | Concrete Skate Ledge by Polyfork (https://polyfork.dev/asset/concrete-skate-ledge-8e6e95), CC BY 4.0 | 2026-12-28 |
+| [Concrete Skate Stair Set](https://polyfork.dev/asset/concrete-skate-stair-set-6bc9c8) | Polyfork | CC-BY 4.0 | Concrete Skate Stair Set by Polyfork (https://polyfork.dev/asset/concrete-skate-stair-set-6bc9c8), CC BY 4.0 | 2026-12-28 |
+| [Concrete Sphere Bollard](https://polyfork.dev/asset/concrete-sphere-bollard-d99a57) | Polyfork | CC-BY 4.0 | Concrete Sphere Bollard by Polyfork (https://polyfork.dev/asset/concrete-sphere-bollard-d99a57), CC BY 4.0 | 2026-12-28 |
+| [Concrete Transition Module](https://polyfork.dev/asset/concrete-transition-module-dc0ddf) | Polyfork | CC-BY 4.0 | Concrete Transition Module by Polyfork (https://polyfork.dev/asset/concrete-transition-module-dc0ddf), CC BY 4.0 | 2026-12-28 |
+| [Concrete Utility Pole with Street Light](https://polyfork.dev/asset/concrete-utility-pole-with-c4e748) | Polyfork | CC-BY 4.0 | Concrete Utility Pole with Street Light by Polyfork (https://polyfork.dev/asset/concrete-utility-pole-with-c4e748), CC BY 4.0 | 2026-12-28 |
+| [Condesa Art Deco Corner Apartments](https://polyfork.dev/asset/condesa-art-deco-corner-42a3c3) | Polyfork | CC-BY 4.0 | Condesa Art Deco Corner Apartments by Polyfork (https://polyfork.dev/asset/condesa-art-deco-corner-42a3c3), CC BY 4.0 | 2026-12-28 |
+| [Condiment Caddy](https://polyfork.dev/asset/condiment-caddy-500e44) | Polyfork | CC-BY 4.0 | Condiment Caddy by Polyfork (https://polyfork.dev/asset/condiment-caddy-500e44), CC BY 4.0 | 2026-12-28 |
+| [Condition Ring](https://polyfork.dev/asset/condition-ring-df5a73) | Polyfork | CC-BY 4.0 | Condition Ring by Polyfork (https://polyfork.dev/asset/condition-ring-df5a73), CC BY 4.0 | 2026-12-28 |
+| [Condominium Tower](https://polyfork.dev/asset/condominium-tower-40c515) | Polyfork | CC-BY 4.0 | Condominium Tower by Polyfork (https://polyfork.dev/asset/condominium-tower-40c515), CC BY 4.0 | 2026-12-28 |
+| [Conductor](https://polyfork.dev/asset/conductor-base) | Polyfork | CC-BY 4.0 | Conductor by Polyfork (https://polyfork.dev/asset/conductor-base), CC BY 4.0 | 2026-12-28 |
+| [Conductor's Podium](https://polyfork.dev/asset/conductor-s-podium-e53ba7) | Polyfork | CC-BY 4.0 | Conductor's Podium by Polyfork (https://polyfork.dev/asset/conductor-s-podium-e53ba7), CC BY 4.0 | 2026-12-28 |
+| [Cone](https://polyfork.dev/asset/cone-8138f5) | Polyfork | CC-BY 4.0 | Cone by Polyfork (https://polyfork.dev/asset/cone-8138f5), CC BY 4.0 | 2026-12-28 |
+| [Conference Camera Bar](https://polyfork.dev/asset/conference-camera-bar-419e10) | Polyfork | CC-BY 4.0 | Conference Camera Bar by Polyfork (https://polyfork.dev/asset/conference-camera-bar-419e10), CC BY 4.0 | 2026-12-28 |
+| [Conical Lamellar Helmet](https://polyfork.dev/asset/conical-lamellar-helmet-73231a) | Polyfork | CC-BY 4.0 | Conical Lamellar Helmet by Polyfork (https://polyfork.dev/asset/conical-lamellar-helmet-73231a), CC BY 4.0 | 2026-12-28 |
+| [Construct Cube](https://polyfork.dev/asset/construct-cube-1ea9dd) | Polyfork | CC-BY 4.0 | Construct Cube by Polyfork (https://polyfork.dev/asset/construct-cube-1ea9dd), CC BY 4.0 | 2026-12-28 |
+| [Construction Dumpster](https://polyfork.dev/asset/construction-dumpster-2de7ae) | Polyfork | CC-BY 4.0 | Construction Dumpster by Polyfork (https://polyfork.dev/asset/construction-dumpster-2de7ae), CC BY 4.0 | 2026-12-28 |
+| [Construction Hoarding](https://polyfork.dev/asset/construction-hoarding-c286ac) | Polyfork | CC-BY 4.0 | Construction Hoarding by Polyfork (https://polyfork.dev/asset/construction-hoarding-c286ac), CC BY 4.0 | 2026-12-28 |
+| [Construction Worker](https://polyfork.dev/asset/construction-worker-c1ad8c) | Polyfork | CC-BY 4.0 | Construction Worker by Polyfork (https://polyfork.dev/asset/construction-worker-c1ad8c), CC BY 4.0 | 2026-12-28 |
+| [Container Dolly](https://polyfork.dev/asset/container-dolly-0e4b32) | Polyfork | CC-BY 4.0 | Container Dolly by Polyfork (https://polyfork.dev/asset/container-dolly-0e4b32), CC BY 4.0 | 2026-12-28 |
+| [Container Snack Kiosk](https://polyfork.dev/asset/container-snack-kiosk-7036e5) | Polyfork | CC-BY 4.0 | Container Snack Kiosk by Polyfork (https://polyfork.dev/asset/container-snack-kiosk-7036e5), CC BY 4.0 | 2026-12-28 |
+| [Contemporary Residential Tower](https://polyfork.dev/asset/contemporary-residential-tower-4c1cb6) | Polyfork | CC-BY 4.0 | Contemporary Residential Tower by Polyfork (https://polyfork.dev/asset/contemporary-residential-tower-4c1cb6), CC BY 4.0 | 2026-12-28 |
+| [Contemporary Street Lamp](https://polyfork.dev/asset/contemporary-street-lamp-40e800) | Polyfork | CC-BY 4.0 | Contemporary Street Lamp by Polyfork (https://polyfork.dev/asset/contemporary-street-lamp-40e800), CC BY 4.0 | 2026-12-28 |
+| [Content Card](https://polyfork.dev/asset/content-card-1e37ea) | Polyfork | CC-BY 4.0 | Content Card by Polyfork (https://polyfork.dev/asset/content-card-1e37ea), CC BY 4.0 | 2026-12-28 |
+| [Context Menu List](https://polyfork.dev/asset/context-menu-list-551201) | Polyfork | CC-BY 4.0 | Context Menu List by Polyfork (https://polyfork.dev/asset/context-menu-list-551201), CC BY 4.0 | 2026-12-28 |
+| [Contrabassoon](https://polyfork.dev/asset/contrabassoon-d65a7e) | Polyfork | CC-BY 4.0 | Contrabassoon by Polyfork (https://polyfork.dev/asset/contrabassoon-d65a7e), CC BY 4.0 | 2026-12-28 |
+| [Control Tower](https://polyfork.dev/asset/control-tower-c95a65) | Polyfork | CC-BY 4.0 | Control Tower by Polyfork (https://polyfork.dev/asset/control-tower-c95a65), CC BY 4.0 | 2026-12-28 |
+| [Controllable Food Smoker](https://polyfork.dev/asset/controllable-food-smoker-aac206) | Polyfork | CC-BY 4.0 | Controllable Food Smoker by Polyfork (https://polyfork.dev/asset/controllable-food-smoker-aac206), CC BY 4.0 | 2026-12-28 |
+| [Convenience Store](https://polyfork.dev/asset/convenience-store-c30e1d) | Polyfork | CC-BY 4.0 | Convenience Store by Polyfork (https://polyfork.dev/asset/convenience-store-c30e1d), CC BY 4.0 | 2026-12-28 |
+| [Convertible-60s](https://polyfork.dev/asset/convertible-60s-b76f89) | Polyfork | CC-BY 4.0 | Convertible-60s by Polyfork (https://polyfork.dev/asset/convertible-60s-b76f89), CC BY 4.0 | 2026-12-28 |
+| [Convex Traffic Mirror](https://polyfork.dev/asset/convex-traffic-mirror-a64d15) | Polyfork | CC-BY 4.0 | Convex Traffic Mirror by Polyfork (https://polyfork.dev/asset/convex-traffic-mirror-a64d15), CC BY 4.0 | 2026-12-28 |
+| [Cookie](https://polyfork.dev/asset/cookie-2016bb) | Polyfork | CC-BY 4.0 | Cookie by Polyfork (https://polyfork.dev/asset/cookie-2016bb), CC BY 4.0 | 2026-12-28 |
+| [Coolant Cell Canister](https://polyfork.dev/asset/coolant-cell-canister-0ee57e) | Polyfork | CC-BY 4.0 | Coolant Cell Canister by Polyfork (https://polyfork.dev/asset/coolant-cell-canister-0ee57e), CC BY 4.0 | 2026-12-28 |
+| [Copal Burner](https://polyfork.dev/asset/copal-burner-0b0774) | Polyfork | CC-BY 4.0 | Copal Burner by Polyfork (https://polyfork.dev/asset/copal-burner-0b0774), CC BY 4.0 | 2026-12-28 |
 | [Kyoto Corner Flats over Shops](https://polyfork.dev/asset/kyoto-corner-flats-over-47e3f4) | Polyfork | CC-BY 4.0 | Kyoto Corner Flats over Shops by Polyfork (https://polyfork.dev/asset/kyoto-corner-flats-over-47e3f4), CC BY 4.0 | 2026-12-28 |
+| [Kyoto Lantern Street Lamp](https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b) | Polyfork | CC-BY 4.0 | Kyoto Lantern Street Lamp by Polyfork (https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b), CC BY 4.0 | 2026-12-28 |
 | [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | Polyfork | CC-BY 4.0 | Los angeles man in a blue ball cap by Polyfork (https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base), CC BY 4.0 | 2026-12-28 |
 | [Manila Condominium Tower](https://polyfork.dev/asset/manila-condominium-tower-ec7806) | Polyfork | CC-BY 4.0 | Manila Condominium Tower by Polyfork (https://polyfork.dev/asset/manila-condominium-tower-ec7806), CC BY 4.0 | 2026-12-28 |
 | [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | Polyfork | CC-BY 4.0 | Mumbai Vada Pav Cart by Polyfork (https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef), CC BY 4.0 | 2026-12-28 |
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | Polyfork | CC-BY 4.0 | Osaka Giant Sculpted Shop Sign by Polyfork (https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163), CC BY 4.0 | 2026-12-28 |
+| [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | Polyfork | CC-BY 4.0 | São Paulo Metro Commuter by Polyfork (https://polyfork.dev/asset/s-o-paulo-metro-732959), CC BY 4.0 | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | Polyfork | CC-BY 4.0 | São Paulo Shops with Flats Above by Polyfork (https://polyfork.dev/asset/s-o-paulo-shops-e9f597), CC BY 4.0 | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | Polyfork | CC-BY 4.0 | Aeroexpress Commuter Railcar by Polyfork (https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da), CC BY 4.0 | 2026-12-27 |
