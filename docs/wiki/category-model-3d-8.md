@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d5cd7f18dbcb248eee03b7eefe31cc1f0b51735`
+> generated from `catalog.csv@0b8b8ad36845905ba24bf755069f3a662b7e71fd`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4783개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4786개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4783개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4786개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Moon Track 02 (Texture)](https://polyhaven.com/a/moon_track_02) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-moon_track_02-v1/polyhaven-moon_track_02.zip) | 2026-12-16 |
+| [Poly Haven Moon Track 03 (Texture)](https://polyhaven.com/a/moon_track_03) | `model-3d` | Greg Zaal, Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-moon_track_03-v1/polyhaven-moon_track_03.zip) | 2026-12-16 |
+| [Poly Haven Moon Track 04 (Texture)](https://polyhaven.com/a/moon_track_04) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-moon_track_04-v1/polyhaven-moon_track_04.zip) | 2026-12-16 |
 | [Poly Haven Moss Wood (Texture)](https://polyhaven.com/a/moss_wood) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-moss_wood-v1/polyhaven-moss_wood.zip) | 2026-12-16 |
 | [Poly Haven Mossy Brick (Texture)](https://polyhaven.com/a/mossy_brick) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mossy_brick-v1/polyhaven-mossy_brick.zip) | 2026-12-16 |
 | [Poly Haven Mossy Brick Floor (Texture)](https://polyhaven.com/a/mossy_brick_floor) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-mossy_brick_floor-v1/polyhaven-mossy_brick_floor.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Yellow Flower Mulch (Texture)](https://polyhaven.com/a/yellow_flower_mulch) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-yellow_flower_mulch-v1/polyhaven-yellow_flower_mulch.zip) | 2026-12-16 |
 | [Poly Haven Yellow Plaster (Texture)](https://polyhaven.com/a/yellow_plaster) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-yellow_plaster-v1/polyhaven-yellow_plaster.zip) | 2026-12-16 |
 | [Poly Haven Yellow Plaster 02 (Texture)](https://polyhaven.com/a/yellow_plaster_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-yellow_plaster_02-v1/polyhaven-yellow_plaster_02.zip) | 2026-12-16 |
-| [Poly Haven Yellow Stone Wall (Texture)](https://polyhaven.com/a/yellow_stone_wall) | `model-3d` | Sơn Nguyễn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-yellow_stone_wall-v1/polyhaven-yellow_stone_wall.zip) | 2026-12-16 |
-| [Polygon World](https://opengameart.org/content/polygon-world-0) | `model-3d` | joyfulsquirrel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-polygon-world-0/oga-polygon-world-0.zip) | 2026-12-16 |
-| [PoopWars Hooman](https://opengameart.org/content/poopwars-hooman) | `model-3d` | cottonball | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-poopwars-hooman/oga-poopwars-hooman.zip) | 2026-12-16 |

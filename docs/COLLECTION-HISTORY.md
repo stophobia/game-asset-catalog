@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261229-03 자동 수집 등록 (3팩, 2026-12-29 03:57 KST)
+
+- 팩: Berlin Currywurst Stand (slug berlin-currywurst-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-currywurst-stand-16963d
+- 저장: assets-3d-polyfork berlin-currywurst-stand/berlin-currywurst-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6541→6544, 기존 행 불변 확인
+- 팩: Coral Shell Throne (slug coral-shell-throne), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coral-shell-throne-9fb227
+- 저장: assets-3d-polyfork coral-shell-throne/coral-shell-throne.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6541→6544, 기존 행 불변 확인
+- 팩: Osaka street food stroller (slug osaka-street-food-stroller), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/osaka-street-food-stroller-base
+- 저장: assets-3d-polyfork osaka-street-food-stroller/osaka-street-food-stroller.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6541→6544, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261229-03 자동 수집 등록 (35팩, 2026-12-29 03:08 KST)
 
 - 팩: Avenida Paulista Office Tower (slug avenida-paulista-office-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork

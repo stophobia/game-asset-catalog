@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d5cd7f18dbcb248eee03b7eefe31cc1f0b51735`
+> generated from `catalog.csv@0b8b8ad36845905ba24bf755069f3a662b7e71fd`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Berlin Currywurst Stand](https://polyfork.dev/asset/berlin-currywurst-stand-16963d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-currywurst-stand/berlin-currywurst-stand.zip) | 2026-12-29 |
+| [Coral Shell Throne](https://polyfork.dev/asset/coral-shell-throne-9fb227) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/coral-shell-throne/coral-shell-throne.zip) | 2026-12-29 |
+| [Osaka street food stroller](https://polyfork.dev/asset/osaka-street-food-stroller-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-street-food-stroller/osaka-street-food-stroller.zip) | 2026-12-29 |
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arc-de-triomphe-paris/arc-de-triomphe-paris.zip) | 2026-12-28 |
 | [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avenida-paulista-office-tower/avenida-paulista-office-tower.zip) | 2026-12-28 |
 | [Bay Broadcaster Headquarters with Silver Sphere, Odaiba](https://polyfork.dev/asset/bay-broadcaster-headquarters-with-d926d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bay-broadcaster-headquarters-with-silver-sphere-odaiba/bay-broadcaster-headquarters-with-silver-sphere-odaiba.zip) | 2026-12-28 |
@@ -110,6 +113,3 @@
 | [Contrabassoon](https://polyfork.dev/asset/contrabassoon-d65a7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contrabassoon/contrabassoon.zip) | 2026-12-28 |
 | [Control Tower](https://polyfork.dev/asset/control-tower-c95a65) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/control-tower/control-tower.zip) | 2026-12-28 |
 | [Controllable Food Smoker](https://polyfork.dev/asset/controllable-food-smoker-aac206) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/controllable-food-smoker/controllable-food-smoker.zip) | 2026-12-28 |
-| [Convenience Store](https://polyfork.dev/asset/convenience-store-c30e1d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/convenience-store/convenience-store.zip) | 2026-12-28 |
-| [Convertible-60s](https://polyfork.dev/asset/convertible-60s-b76f89) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/convertible-60s/convertible-60s.zip) | 2026-12-28 |
-| [Convex Traffic Mirror](https://polyfork.dev/asset/convex-traffic-mirror-a64d15) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/convex-traffic-mirror/convex-traffic-mirror.zip) | 2026-12-28 |

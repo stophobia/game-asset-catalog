@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d5cd7f18dbcb248eee03b7eefe31cc1f0b51735`
+> generated from `catalog.csv@0b8b8ad36845905ba24bf755069f3a662b7e71fd`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4783개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4786개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4783개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4786개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Toposcope Sunset (HDRI)](https://polyhaven.com/a/toposcope_sunset) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-toposcope_sunset-v1/polyhaven-toposcope_sunset.zip) | 2026-12-18 |
+| [Poly Haven Tree Lined Driveway (HDRI)](https://polyhaven.com/a/tree_lined_driveway) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-tree_lined_driveway-v1/polyhaven-tree_lined_driveway.zip) | 2026-12-18 |
+| [Poly Haven Treetop Balcony (HDRI)](https://polyhaven.com/a/treetop_balcony) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-treetop_balcony-v1/polyhaven-treetop_balcony.zip) | 2026-12-18 |
 | [Poly Haven Trekker Monument (HDRI)](https://polyhaven.com/a/trekker_monument) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-trekker_monument-v1/polyhaven-trekker_monument.zip) | 2026-12-18 |
 | [Poly Haven Tucker Wreck (HDRI)](https://polyhaven.com/a/tucker_wreck) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-tucker_wreck-v1/polyhaven-tucker_wreck.zip) | 2026-12-18 |
 | [Poly Haven Turning Area (HDRI)](https://polyhaven.com/a/turning_area) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-turning_area-v1/polyhaven-turning_area.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Poly Haven Interior Construction (HDRI)](https://polyhaven.com/a/interior_construction) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-interior_construction-v1/polyhaven-interior_construction.zip) | 2026-12-17 |
 | [Poly Haven Irish Institute (HDRI)](https://polyhaven.com/a/irish_institute) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-irish_institute-v1/polyhaven-irish_institute.zip) | 2026-12-17 |
 | [Poly Haven J&E Gray 02 (HDRI)](https://polyhaven.com/a/je_gray_02) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-je_gray_02-v1/polyhaven-je_gray_02.zip) | 2026-12-17 |
-| [Poly Haven J&E Gray Park (HDRI)](https://polyhaven.com/a/je_gray_park) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-je_gray_park-v1/polyhaven-je_gray_park.zip) | 2026-12-17 |
-| [Poly Haven Kart Club (HDRI)](https://polyhaven.com/a/kart_club) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kart_club-v1/polyhaven-kart_club.zip) | 2026-12-17 |
-| [Poly Haven Kiara 1 Dawn (HDRI)](https://polyhaven.com/a/kiara_1_dawn) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kiara_1_dawn-v1/polyhaven-kiara_1_dawn.zip) | 2026-12-17 |
