@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1eea1ebffa4ebb61b6837bb92407beff70d62dc4`
+> generated from `catalog.csv@07350b172960c9397c6296c11e0fc04994a85cf6`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -92,6 +92,7 @@
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip) | 2026-12-28 |
 | [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-metro-commuter/s-o-paulo-metro-commuter.zip) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
+| [물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `model-3d` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/every-color-overboard-characters/every-color-overboard-characters.zip) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-leading-man/1970s-leading-man.zip) | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip) | 2026-12-27 |
 | [Al-Azhar Mosque, Cairo](https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/al-azhar-mosque-cairo/al-azhar-mosque-cairo.zip) | 2026-12-27 |
@@ -112,4 +113,3 @@
 | [Cairo Clipped Ficus Street Tree](https://polyfork.dev/asset/cairo-clipped-ficus-street-c9715f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-clipped-ficus-street-tree/cairo-clipped-ficus-street-tree.zip) | 2026-12-27 |
 | [Cairo man in a galabeya](https://polyfork.dev/asset/cairo-man-in-a-galabeya-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-man-in-a-galabeya/cairo-man-in-a-galabeya.zip) | 2026-12-27 |
 | [Cairo Metro Line 1 Train Car](https://polyfork.dev/asset/cairo-metro-line-1-e362bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-metro-line-1-train-car/cairo-metro-line-1-train-car.zip) | 2026-12-27 |
-| [Cairo Red-Brick Apartment Block](https://polyfork.dev/asset/cairo-red-brick-apartment-4602b9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-red-brick-apartment-block/cairo-red-brick-apartment-block.zip) | 2026-12-27 |

@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261228-12 자동 수집 등록 (1팩, 2026-12-28 12:16 KST)
+
+- 팩: 물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성) (slug every-color-overboard-characters), 라이선스: CC-BY 4.0, 제작자: nearbycoder
+- 출처: https://github.com/nearbycoder/every-color-overboard
+- 저장: assets-3d-lowpoly-2 every-color-overboard-characters/every-color-overboard-characters.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6502→6503, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261228-09 자동 수집 등록 (38팩, 2026-12-28 09:57 KST)
 
 - 팩: Arc de Triomphe, Paris (slug arc-de-triomphe-paris), 라이선스: CC-BY 4.0, 제작자: Polyfork

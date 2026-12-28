@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1eea1ebffa4ebb61b6837bb92407beff70d62dc4`
+> generated from `catalog.csv@07350b172960c9397c6296c11e0fc04994a85cf6`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6502개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6503개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1578 | 1578 | 예 |
+| cc-by | CC-BY | 1579 | 1579 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1431 |
+| CC-BY 4.0 | cc-by | O | 1432 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1721개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1722개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -142,6 +142,7 @@
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | Polyfork | CC-BY 4.0 | Osaka Giant Sculpted Shop Sign by Polyfork (https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163), CC BY 4.0 | 2026-12-28 |
 | [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | Polyfork | CC-BY 4.0 | São Paulo Metro Commuter by Polyfork (https://polyfork.dev/asset/s-o-paulo-metro-732959), CC BY 4.0 | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | Polyfork | CC-BY 4.0 | São Paulo Shops with Flats Above by Polyfork (https://polyfork.dev/asset/s-o-paulo-shops-e9f597), CC BY 4.0 | 2026-12-28 |
+| [물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | CC-BY 4.0 | required: "Every Color Overboard by nearbycoder" + https://github.com/nearbycoder/every-color-overboard (CC BY 4.0) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | Polyfork | CC-BY 4.0 | Aeroexpress Commuter Railcar by Polyfork (https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da), CC BY 4.0 | 2026-12-27 |
 | [Al-Azhar Mosque, Cairo](https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8) | Polyfork | CC-BY 4.0 | Al-Azhar Mosque, Cairo by Polyfork (https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8), CC BY 4.0 | 2026-12-27 |
@@ -1866,10 +1867,11 @@ license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 44개입니다. 
 
 ## AI 생성 표시 에셋
 
-`ai_generated`가 참인 에셋 58개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
+`ai_generated`가 참인 에셋 59개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
 
 | 이름 | 분류 | 라이선스 계열 | 추가일 |
 |---|---|---|---|
+| [물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `model-3d` | cc-by | 2026-12-28 |
 | [미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels)](https://github.com/boona13/mykonos-island-voxels) | `sprite-2d` | mit | 2026-12-16 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | other | 2026-12-10 |
 | [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | cc0 | 2026-12-08 |
