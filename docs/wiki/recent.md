@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8097dc3c9823702e4e39a827dc20b2acd20537ab`
+> generated from `catalog.csv@a7fe807a0fa80aaa0fd75b3a5d9b55252743faa6`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Amsterdammertje Bollard](https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdammertje-bollard/amsterdammertje-bollard.zip) | 2026-12-30 |
+| [Hanging Pot](https://polyfork.dev/asset/hanging-pot-f73be4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hanging-pot/hanging-pot.zip) | 2026-12-30 |
+| [Hong Kong Bamboo Scaffolding Bay](https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-bamboo-scaffolding-bay/hong-kong-bamboo-scaffolding-bay.zip) | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-leading-lady/1960s-leading-lady.zip) | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip) | 2026-12-29 |
 | [20 Fenchurch Street, the Walkie-Talkie, London](https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/20-fenchurch-street-the-walkie-talkie-london/20-fenchurch-street-the-walkie-talkie-london.zip) | 2026-12-29 |
@@ -110,6 +113,3 @@
 | [Cairo Metro Station Entrance](https://polyfork.dev/asset/cairo-metro-station-entrance-350a2f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-metro-station-entrance/cairo-metro-station-entrance.zip) | 2026-12-28 |
 | [Cairo White Microbus](https://polyfork.dev/asset/cairo-white-microbus-d1fd4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-white-microbus/cairo-white-microbus.zip) | 2026-12-28 |
 | [Cairo White Taxi](https://polyfork.dev/asset/cairo-white-taxi-fd99e2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-white-taxi/cairo-white-taxi.zip) | 2026-12-28 |
-| [Cairo woman in a headscarf](https://polyfork.dev/asset/cairo-woman-in-a-headscarf-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-woman-in-a-headscarf/cairo-woman-in-a-headscarf.zip) | 2026-12-28 |
-| [Cerro Santa Lucia Baroque Entry Arch](https://polyfork.dev/asset/cerro-santa-lucia-baroque-5a3552) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cerro-santa-lucia-baroque-entry-arch/cerro-santa-lucia-baroque-entry-arch.zip) | 2026-12-28 |
-| [Chang'an Avenue Magnolia Lamp](https://polyfork.dev/asset/chang-an-avenue-magnolia-b7b36e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chang-an-avenue-magnolia-lamp/chang-an-avenue-magnolia-lamp.zip) | 2026-12-28 |

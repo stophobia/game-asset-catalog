@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8097dc3c9823702e4e39a827dc20b2acd20537ab`
+> generated from `catalog.csv@a7fe807a0fa80aaa0fd75b3a5d9b55252743faa6`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4862개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4865개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽** · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4862개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4865개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Barista](https://polyfork.dev/asset/barista-505240) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barista/barista.zip) | 2026-12-20 |
+| [Barnacled Ghost Captain](https://polyfork.dev/asset/undead-pirate-608c9b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barnacled-ghost-captain/barnacled-ghost-captain.zip) | 2026-12-20 |
+| [Baroque Panelled Wall](https://polyfork.dev/asset/baroque-panelled-wall-8658ed) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/baroque-panelled-wall/baroque-panelled-wall.zip) | 2026-12-20 |
 | [Barracuda](https://polyfork.dev/asset/barracuda-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barracuda/barracuda.zip) | 2026-12-20 |
 | [Barrage Balloon](https://polyfork.dev/asset/barrage-balloon-2edc43) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrage-balloon/barrage-balloon.zip) | 2026-12-20 |
 | [Barred Cell Door](https://polyfork.dev/asset/barred-cell-door-571e9c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barred-cell-door/barred-cell-door.zip) | 2026-12-20 |
@@ -414,6 +417,3 @@
 | [Poly Haven Japanese Wooden Wall (Texture)](https://polyhaven.com/a/japanese_wooden_wall) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-japanese_wooden_wall-v1/polyhaven-japanese_wooden_wall.zip) | 2026-12-18 |
 | [Poly Haven Joburg Central Sunset (HDRI)](https://polyhaven.com/a/sunset_jhbcentral) | `model-3d` | Greg Zaal, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-sunset_jhbcentral-v1/polyhaven-sunset_jhbcentral.zip) | 2026-12-18 |
 | [Poly Haven Studio Garden (HDRI)](https://polyhaven.com/a/studio_garden) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-studio_garden-v1/polyhaven-studio_garden.zip) | 2026-12-18 |
-| [Poly Haven Studio Kominka 01 (HDRI)](https://polyhaven.com/a/studio_kominka_01) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-studio_kominka_01-v1/polyhaven-studio_kominka_01.zip) | 2026-12-18 |
-| [Poly Haven Studio Kominka 02 (HDRI)](https://polyhaven.com/a/studio_kominka_02) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-studio_kominka_02-v1/polyhaven-studio_kominka_02.zip) | 2026-12-18 |
-| [Poly Haven Studio Kominka 03 (HDRI)](https://polyhaven.com/a/studio_kominka_03) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-studio_kominka_03-v1/polyhaven-studio_kominka_03.zip) | 2026-12-18 |
