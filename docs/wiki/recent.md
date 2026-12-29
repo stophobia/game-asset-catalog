@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ad9b26eb3e0fc04ba17742afb1a44fa285f95a1e`
+> generated from `catalog.csv@8097dc3c9823702e4e39a827dc20b2acd20537ab`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -15,6 +15,7 @@
 |---|---|---|---|---|---|---|---|
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-leading-lady/1960s-leading-lady.zip) | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip) | 2026-12-29 |
+| [20 Fenchurch Street, the Walkie-Talkie, London](https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/20-fenchurch-street-the-walkie-talkie-london/20-fenchurch-street-the-walkie-talkie-london.zip) | 2026-12-29 |
 | [30 St Mary Axe, the Gherkin, London](https://polyfork.dev/asset/30-st-mary-axe-8df9d0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/30-st-mary-axe-the-gherkin-london/30-st-mary-axe-the-gherkin-london.zip) | 2026-12-29 |
 | [Alameda Crown Hotel Tower](https://polyfork.dev/asset/alameda-crown-hotel-tower-bc6874) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alameda-crown-hotel-tower/alameda-crown-hotel-tower.zip) | 2026-12-29 |
 | [Allmende Community Garden Raised Beds, Berlin](https://polyfork.dev/asset/allmende-community-garden-raised-55224d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allmende-community-garden-raised-beds-berlin/allmende-community-garden-raised-beds-berlin.zip) | 2026-12-29 |
@@ -44,6 +45,7 @@
 | [Berlin S-Bahn Train Car](https://polyfork.dev/asset/berlin-s-bahn-train-4a453a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-s-bahn-train-car/berlin-s-bahn-train-car.zip) | 2026-12-29 |
 | [Berlin Wall Segment Run](https://polyfork.dev/asset/berlin-wall-segment-run-7c7c33) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-wall-segment-run/berlin-wall-segment-run.zip) | 2026-12-29 |
 | [Berlin WBS 70 Plattenbau Slab](https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-wbs-70-plattenbau-slab/berlin-wbs-70-plattenbau-slab.zip) | 2026-12-29 |
+| [Berlin Yellow Double-Decker Bus](https://polyfork.dev/asset/berlin-yellow-double-decker-18a2f3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-yellow-double-decker-bus/berlin-yellow-double-decker-bus.zip) | 2026-12-29 |
 | [Berliner Fernsehturm, Berlin TV Tower](https://polyfork.dev/asset/berliner-fernsehturm-berlin-tv-0045ab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berliner-fernsehturm-berlin-tv-tower/berliner-fernsehturm-berlin-tv-tower.zip) | 2026-12-29 |
 | [Berliner Philharmonie Concert Hall](https://polyfork.dev/asset/berliner-philharmonie-concert-hall-2fd989) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berliner-philharmonie-concert-hall/berliner-philharmonie-concert-hall.zip) | 2026-12-29 |
 | [Beurs van Berlage, Amsterdam](https://polyfork.dev/asset/beurs-van-berlage-amsterdam-db9a7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/beurs-van-berlage-amsterdam/beurs-van-berlage-amsterdam.zip) | 2026-12-29 |
@@ -89,6 +91,7 @@
 | [Costume Rack](https://polyfork.dev/asset/costume-rack-fb89ad) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/costume-rack/costume-rack.zip) | 2026-12-29 |
 | [Osaka street food stroller](https://polyfork.dev/asset/osaka-street-food-stroller-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-street-food-stroller/osaka-street-food-stroller.zip) | 2026-12-29 |
 | [Oude Kerk, Amsterdam](https://polyfork.dev/asset/oude-kerk-amsterdam-fc0772) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/oude-kerk-amsterdam/oude-kerk-amsterdam.zip) | 2026-12-29 |
+| [St Pancras Station, London](https://polyfork.dev/asset/st-pancras-station-london-594613) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/st-pancras-station-london/st-pancras-station-london.zip) | 2026-12-29 |
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arc-de-triomphe-paris/arc-de-triomphe-paris.zip) | 2026-12-28 |
 | [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avenida-paulista-office-tower/avenida-paulista-office-tower.zip) | 2026-12-28 |
 | [Bay Broadcaster Headquarters with Silver Sphere, Odaiba](https://polyfork.dev/asset/bay-broadcaster-headquarters-with-d926d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bay-broadcaster-headquarters-with-silver-sphere-odaiba/bay-broadcaster-headquarters-with-silver-sphere-odaiba.zip) | 2026-12-28 |
@@ -110,6 +113,3 @@
 | [Cairo woman in a headscarf](https://polyfork.dev/asset/cairo-woman-in-a-headscarf-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cairo-woman-in-a-headscarf/cairo-woman-in-a-headscarf.zip) | 2026-12-28 |
 | [Cerro Santa Lucia Baroque Entry Arch](https://polyfork.dev/asset/cerro-santa-lucia-baroque-5a3552) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cerro-santa-lucia-baroque-entry-arch/cerro-santa-lucia-baroque-entry-arch.zip) | 2026-12-28 |
 | [Chang'an Avenue Magnolia Lamp](https://polyfork.dev/asset/chang-an-avenue-magnolia-b7b36e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chang-an-avenue-magnolia-lamp/chang-an-avenue-magnolia-lamp.zip) | 2026-12-28 |
-| [Choripán Grill Cart](https://polyfork.dev/asset/chorip-n-grill-cart-c1d3ec) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chorip-n-grill-cart/chorip-n-grill-cart.zip) | 2026-12-28 |
-| [City of Capitals Towers, Moscow City](https://polyfork.dev/asset/city-of-capitals-towers-384f76) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/city-of-capitals-towers-moscow-city/city-of-capitals-towers-moscow-city.zip) | 2026-12-28 |
-| [Civic Monument Statue](https://polyfork.dev/asset/civic-monument-statue-22c7e9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/civic-monument-statue/civic-monument-statue.zip) | 2026-12-28 |

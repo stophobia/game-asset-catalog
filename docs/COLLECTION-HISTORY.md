@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261229-18 자동 수집 등록 (3팩, 2026-12-29 18:59 KST)
+
+- 팩: 20 Fenchurch Street, the Walkie-Talkie, London (slug 20-fenchurch-street-the-walkie-talkie-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01
+- 저장: assets-3d-polyfork 20-fenchurch-street-the-walkie-talkie-london/20-fenchurch-street-the-walkie-talkie-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6617→6620, 기존 행 불변 확인
+- 팩: Berlin Yellow Double-Decker Bus (slug berlin-yellow-double-decker-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-yellow-double-decker-18a2f3
+- 저장: assets-3d-polyfork berlin-yellow-double-decker-bus/berlin-yellow-double-decker-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6617→6620, 기존 행 불변 확인
+- 팩: St Pancras Station, London (slug st-pancras-station-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/st-pancras-station-london-594613
+- 저장: assets-3d-polyfork st-pancras-station-london/st-pancras-station-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6617→6620, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261229-17 자동 수집 등록 (35팩, 2026-12-29 17:52 KST)
 
 - 팩: 1960s leading lady (slug 1960s-leading-lady), 라이선스: CC-BY 4.0, 제작자: Polyfork
