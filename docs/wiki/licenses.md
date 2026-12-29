@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f8fc9cd35a80c0f13568586c7281fc9e84d7f6a9`
+> generated from `catalog.csv@ad9b26eb3e0fc04ba17742afb1a44fa285f95a1e`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6582개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6617개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1658 | 1658 | 예 |
+| cc-by | CC-BY | 1693 | 1693 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1511 |
+| CC-BY 4.0 | cc-by | O | 1546 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,13 +59,48 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1801개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1836개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | Polyfork | CC-BY 4.0 | 1960s leading lady by Polyfork (https://polyfork.dev/asset/1960s-leading-lady-base), CC BY 4.0 | 2026-12-29 |
+| [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | Polyfork | CC-BY 4.0 | 1990s Moscow-Style Business Centre by Polyfork (https://polyfork.dev/asset/1990s-moscow-style-business-84c70b), CC BY 4.0 | 2026-12-29 |
+| [30 St Mary Axe, the Gherkin, London](https://polyfork.dev/asset/30-st-mary-axe-8df9d0) | Polyfork | CC-BY 4.0 | 30 St Mary Axe, the Gherkin, London by Polyfork (https://polyfork.dev/asset/30-st-mary-axe-8df9d0), CC BY 4.0 | 2026-12-29 |
+| [Alameda Crown Hotel Tower](https://polyfork.dev/asset/alameda-crown-hotel-tower-bc6874) | Polyfork | CC-BY 4.0 | Alameda Crown Hotel Tower by Polyfork (https://polyfork.dev/asset/alameda-crown-hotel-tower-bc6874), CC BY 4.0 | 2026-12-29 |
+| [Allmende Community Garden Raised Beds, Berlin](https://polyfork.dev/asset/allmende-community-garden-raised-55224d) | Polyfork | CC-BY 4.0 | Allmende Community Garden Raised Beds, Berlin by Polyfork (https://polyfork.dev/asset/allmende-community-garden-raised-55224d), CC BY 4.0 | 2026-12-29 |
+| [Altes Museum, Berlin Museum Island](https://polyfork.dev/asset/altes-museum-berlin-museum-ee64d1) | Polyfork | CC-BY 4.0 | Altes Museum, Berlin Museum Island by Polyfork (https://polyfork.dev/asset/altes-museum-berlin-museum-ee64d1), CC BY 4.0 | 2026-12-29 |
+| [Amsterdam Centraal Station](https://polyfork.dev/asset/amsterdam-centraal-station-38edd4) | Polyfork | CC-BY 4.0 | Amsterdam Centraal Station by Polyfork (https://polyfork.dev/asset/amsterdam-centraal-station-38edd4), CC BY 4.0 | 2026-12-29 |
+| [Atlantean Archway](https://polyfork.dev/asset/atlantean-archway-2a3864) | Polyfork | CC-BY 4.0 | Atlantean Archway by Polyfork (https://polyfork.dev/asset/atlantean-archway-2a3864), CC BY 4.0 | 2026-12-29 |
+| [Basilica of Saint Nicholas, Amsterdam](https://polyfork.dev/asset/basilica-of-saint-nicholas-b90e83) | Polyfork | CC-BY 4.0 | Basilica of Saint Nicholas, Amsterdam by Polyfork (https://polyfork.dev/asset/basilica-of-saint-nicholas-b90e83), CC BY 4.0 | 2026-12-29 |
+| [Battersea Power Station, London](https://polyfork.dev/asset/battersea-power-station-london-93775f) | Polyfork | CC-BY 4.0 | Battersea Power Station, London by Polyfork (https://polyfork.dev/asset/battersea-power-station-london-93775f), CC BY 4.0 | 2026-12-29 |
+| [Berlin 1920s Modernist Estate Row](https://polyfork.dev/asset/berlin-1920s-modernist-estate-b7bcfc) | Polyfork | CC-BY 4.0 | Berlin 1920s Modernist Estate Row by Polyfork (https://polyfork.dev/asset/berlin-1920s-modernist-estate-b7bcfc), CC BY 4.0 | 2026-12-29 |
+| [Berlin Altbau Corner House](https://polyfork.dev/asset/berlin-altbau-corner-house-65f4a8) | Polyfork | CC-BY 4.0 | Berlin Altbau Corner House by Polyfork (https://polyfork.dev/asset/berlin-altbau-corner-house-65f4a8), CC BY 4.0 | 2026-12-29 |
+| [Berlin Altbau Corner House with Pub](https://polyfork.dev/asset/berlin-altbau-corner-house-343b18) | Polyfork | CC-BY 4.0 | Berlin Altbau Corner House with Pub by Polyfork (https://polyfork.dev/asset/berlin-altbau-corner-house-343b18), CC BY 4.0 | 2026-12-29 |
+| [Berlin Altbau Tenement House](https://polyfork.dev/asset/berlin-altbau-tenement-house-bf1045) | Polyfork | CC-BY 4.0 | Berlin Altbau Tenement House by Polyfork (https://polyfork.dev/asset/berlin-altbau-tenement-house-bf1045), CC BY 4.0 | 2026-12-29 |
+| [Berlin Altbau Tenement, Front House](https://polyfork.dev/asset/berlin-altbau-tenement-front-e78646) | Polyfork | CC-BY 4.0 | Berlin Altbau Tenement, Front House by Polyfork (https://polyfork.dev/asset/berlin-altbau-tenement-front-e78646), CC BY 4.0 | 2026-12-29 |
+| [Berlin Altbau with Shops Below](https://polyfork.dev/asset/berlin-altbau-with-shops-f85863) | Polyfork | CC-BY 4.0 | Berlin Altbau with Shops Below by Polyfork (https://polyfork.dev/asset/berlin-altbau-with-shops-f85863), CC BY 4.0 | 2026-12-29 |
+| [Berlin Ampelmännchen Crossing Signal](https://polyfork.dev/asset/berlin-ampelm-nnchen-crossing-87fec3) | Polyfork | CC-BY 4.0 | Berlin Ampelmännchen Crossing Signal by Polyfork (https://polyfork.dev/asset/berlin-ampelm-nnchen-crossing-87fec3), CC BY 4.0 | 2026-12-29 |
+| [Berlin Brandenburg Airport Terminal](https://polyfork.dev/asset/berlin-brandenburg-airport-terminal-b99ac7) | Polyfork | CC-BY 4.0 | Berlin Brandenburg Airport Terminal by Polyfork (https://polyfork.dev/asset/berlin-brandenburg-airport-terminal-b99ac7), CC BY 4.0 | 2026-12-29 |
+| [Berlin Brick Workshop Block](https://polyfork.dev/asset/berlin-brick-workshop-block-e5c770) | Polyfork | CC-BY 4.0 | Berlin Brick Workshop Block by Polyfork (https://polyfork.dev/asset/berlin-brick-workshop-block-e5c770), CC BY 4.0 | 2026-12-29 |
 | [Berlin Currywurst Stand](https://polyfork.dev/asset/berlin-currywurst-stand-16963d) | Polyfork | CC-BY 4.0 | Berlin Currywurst Stand by Polyfork (https://polyfork.dev/asset/berlin-currywurst-stand-16963d), CC BY 4.0 | 2026-12-29 |
+| [Berlin Gas Street Lamp](https://polyfork.dev/asset/berlin-gas-street-lamp-567651) | Polyfork | CC-BY 4.0 | Berlin Gas Street Lamp by Polyfork (https://polyfork.dev/asset/berlin-gas-street-lamp-567651), CC BY 4.0 | 2026-12-29 |
+| [Berlin Hauptbahnhof, Central Station](https://polyfork.dev/asset/berlin-hauptbahnhof-central-station-4230e6) | Polyfork | CC-BY 4.0 | Berlin Hauptbahnhof, Central Station by Polyfork (https://polyfork.dev/asset/berlin-hauptbahnhof-central-station-4230e6), CC BY 4.0 | 2026-12-29 |
+| [Berlin Ivory Taxi](https://polyfork.dev/asset/berlin-ivory-taxi-8b5577) | Polyfork | CC-BY 4.0 | Berlin Ivory Taxi by Polyfork (https://polyfork.dev/asset/berlin-ivory-taxi-8b5577), CC BY 4.0 | 2026-12-29 |
+| [Berlin Litfaß Advertising Column](https://polyfork.dev/asset/berlin-litfa-advertising-column-647193) | Polyfork | CC-BY 4.0 | Berlin Litfaß Advertising Column by Polyfork (https://polyfork.dev/asset/berlin-litfa-advertising-column-647193), CC BY 4.0 | 2026-12-29 |
 | [Berlin New-Build Apartment House](https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9) | Polyfork | CC-BY 4.0 | Berlin New-Build Apartment House by Polyfork (https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9), CC BY 4.0 | 2026-12-29 |
+| [Berlin Pink Overground Water Pipe Run](https://polyfork.dev/asset/berlin-pink-overground-water-3cabf0) | Polyfork | CC-BY 4.0 | Berlin Pink Overground Water Pipe Run by Polyfork (https://polyfork.dev/asset/berlin-pink-overground-water-3cabf0), CC BY 4.0 | 2026-12-29 |
+| [Berlin Plattenbau Row, eleven storeys](https://polyfork.dev/asset/berlin-plattenbau-row-eleven-38e84d) | Polyfork | CC-BY 4.0 | Berlin Plattenbau Row, eleven storeys by Polyfork (https://polyfork.dev/asset/berlin-plattenbau-row-eleven-38e84d), CC BY 4.0 | 2026-12-29 |
+| [Berlin Postwar Flats over Shops](https://polyfork.dev/asset/berlin-postwar-flats-over-f35e77) | Polyfork | CC-BY 4.0 | Berlin Postwar Flats over Shops by Polyfork (https://polyfork.dev/asset/berlin-postwar-flats-over-f35e77), CC BY 4.0 | 2026-12-29 |
+| [Berlin S-Bahn Train Car](https://polyfork.dev/asset/berlin-s-bahn-train-4a453a) | Polyfork | CC-BY 4.0 | Berlin S-Bahn Train Car by Polyfork (https://polyfork.dev/asset/berlin-s-bahn-train-4a453a), CC BY 4.0 | 2026-12-29 |
+| [Berlin Wall Segment Run](https://polyfork.dev/asset/berlin-wall-segment-run-7c7c33) | Polyfork | CC-BY 4.0 | Berlin Wall Segment Run by Polyfork (https://polyfork.dev/asset/berlin-wall-segment-run-7c7c33), CC BY 4.0 | 2026-12-29 |
 | [Berlin WBS 70 Plattenbau Slab](https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271) | Polyfork | CC-BY 4.0 | Berlin WBS 70 Plattenbau Slab by Polyfork (https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271), CC BY 4.0 | 2026-12-29 |
+| [Berliner Fernsehturm, Berlin TV Tower](https://polyfork.dev/asset/berliner-fernsehturm-berlin-tv-0045ab) | Polyfork | CC-BY 4.0 | Berliner Fernsehturm, Berlin TV Tower by Polyfork (https://polyfork.dev/asset/berliner-fernsehturm-berlin-tv-0045ab), CC BY 4.0 | 2026-12-29 |
+| [Berliner Philharmonie Concert Hall](https://polyfork.dev/asset/berliner-philharmonie-concert-hall-2fd989) | Polyfork | CC-BY 4.0 | Berliner Philharmonie Concert Hall by Polyfork (https://polyfork.dev/asset/berliner-philharmonie-concert-hall-2fd989), CC BY 4.0 | 2026-12-29 |
+| [Beurs van Berlage, Amsterdam](https://polyfork.dev/asset/beurs-van-berlage-amsterdam-db9a7a) | Polyfork | CC-BY 4.0 | Beurs van Berlage, Amsterdam by Polyfork (https://polyfork.dev/asset/beurs-van-berlage-amsterdam-db9a7a), CC BY 4.0 | 2026-12-29 |
+| [Black Rooftop Tinaco](https://polyfork.dev/asset/black-rooftop-tinaco-a1ee03) | Polyfork | CC-BY 4.0 | Black Rooftop Tinaco by Polyfork (https://polyfork.dev/asset/black-rooftop-tinaco-a1ee03), CC BY 4.0 | 2026-12-29 |
+| [Bode Museum, Berlin Museum Island](https://polyfork.dev/asset/bode-museum-berlin-museum-0f0dcf) | Polyfork | CC-BY 4.0 | Bode Museum, Berlin Museum Island by Polyfork (https://polyfork.dev/asset/bode-museum-berlin-museum-0f0dcf), CC BY 4.0 | 2026-12-29 |
+| [Boulevard Ring Cast-Iron Lantern](https://polyfork.dev/asset/boulevard-ring-cast-iron-4eaa8d) | Polyfork | CC-BY 4.0 | Boulevard Ring Cast-Iron Lantern by Polyfork (https://polyfork.dev/asset/boulevard-ring-cast-iron-4eaa8d), CC BY 4.0 | 2026-12-29 |
+| [Branching Coral](https://polyfork.dev/asset/branching-coral-f5089b) | Polyfork | CC-BY 4.0 | Branching Coral by Polyfork (https://polyfork.dev/asset/branching-coral-f5089b), CC BY 4.0 | 2026-12-29 |
 | [Copper Ore Chunk](https://polyfork.dev/asset/copper-ore-chunk-258509) | Polyfork | CC-BY 4.0 | Copper Ore Chunk by Polyfork (https://polyfork.dev/asset/copper-ore-chunk-258509), CC BY 4.0 | 2026-12-29 |
 | [Copper Ore Deposit](https://polyfork.dev/asset/copper-ore-deposit-d5e58b) | Polyfork | CC-BY 4.0 | Copper Ore Deposit by Polyfork (https://polyfork.dev/asset/copper-ore-deposit-d5e58b), CC BY 4.0 | 2026-12-29 |
 | [Coral Bommie](https://polyfork.dev/asset/coral-bommie-772b22) | Polyfork | CC-BY 4.0 | Coral Bommie by Polyfork (https://polyfork.dev/asset/coral-bommie-772b22), CC BY 4.0 | 2026-12-29 |
