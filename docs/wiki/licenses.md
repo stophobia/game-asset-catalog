@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a7fe807a0fa80aaa0fd75b3a5d9b55252743faa6`
+> generated from `catalog.csv@df5967fa4123448eff0fa5276929ae635a5c0c4f`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6623개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6658개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1699 | 1699 | 예 |
+| cc-by | CC-BY | 1734 | 1734 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1552 |
+| CC-BY 4.0 | cc-by | O | 1587 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,11 +59,46 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1842개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1877개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Amsterdammertje Bollard](https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2) | Polyfork | CC-BY 4.0 | Amsterdammertje Bollard by Polyfork (https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2), CC BY 4.0 | 2026-12-30 |
+| [Brandenburg Gate, Berlin](https://polyfork.dev/asset/brandenburg-gate-berlin-bca94a) | Polyfork | CC-BY 4.0 | Brandenburg Gate, Berlin by Polyfork (https://polyfork.dev/asset/brandenburg-gate-berlin-bca94a), CC BY 4.0 | 2026-12-30 |
+| [Canoe paddler](https://polyfork.dev/asset/canoe-paddler-base) | Polyfork | CC-BY 4.0 | Canoe paddler by Polyfork (https://polyfork.dev/asset/canoe-paddler-base), CC BY 4.0 | 2026-12-30 |
+| [Casa Chorizo Row House](https://polyfork.dev/asset/casa-chorizo-row-house-d4f70f) | Polyfork | CC-BY 4.0 | Casa Chorizo Row House by Polyfork (https://polyfork.dev/asset/casa-chorizo-row-house-d4f70f), CC BY 4.0 | 2026-12-30 |
+| [Cast-Net Fisherman](https://polyfork.dev/asset/cast-net-fisherman-84c45c) | Polyfork | CC-BY 4.0 | Cast-Net Fisherman by Polyfork (https://polyfork.dev/asset/cast-net-fisherman-84c45c), CC BY 4.0 | 2026-12-30 |
+| [Cathedral of Christ the Saviour, Moscow](https://polyfork.dev/asset/cathedral-of-christ-the-b9bdb5) | Polyfork | CC-BY 4.0 | Cathedral of Christ the Saviour, Moscow by Polyfork (https://polyfork.dev/asset/cathedral-of-christ-the-b9bdb5), CC BY 4.0 | 2026-12-30 |
+| [Cavalry Horse Groom](https://polyfork.dev/asset/cavalry-horse-groom-7fb0a6) | Polyfork | CC-BY 4.0 | Cavalry Horse Groom by Polyfork (https://polyfork.dev/asset/cavalry-horse-groom-7fb0a6), CC BY 4.0 | 2026-12-30 |
+| [Cavalry Scout](https://polyfork.dev/asset/cavalry-scout-6121c5) | Polyfork | CC-BY 4.0 | Cavalry Scout by Polyfork (https://polyfork.dev/asset/cavalry-scout-6121c5), CC BY 4.0 | 2026-12-30 |
+| [Centre Pompidou, Paris](https://polyfork.dev/asset/centre-pompidou-paris-87471e) | Polyfork | CC-BY 4.0 | Centre Pompidou, Paris by Polyfork (https://polyfork.dev/asset/centre-pompidou-paris-87471e), CC BY 4.0 | 2026-12-30 |
+| [Charlottenburg Palace, Berlin](https://polyfork.dev/asset/charlottenburg-palace-berlin-229b8a) | Polyfork | CC-BY 4.0 | Charlottenburg Palace, Berlin by Polyfork (https://polyfork.dev/asset/charlottenburg-palace-berlin-229b8a), CC BY 4.0 | 2026-12-30 |
+| [Checkpoint Charlie Guardhouse, Berlin 1986](https://polyfork.dev/asset/checkpoint-charlie-guardhouse-berlin-03ee45) | Polyfork | CC-BY 4.0 | Checkpoint Charlie Guardhouse, Berlin 1986 by Polyfork (https://polyfork.dev/asset/checkpoint-charlie-guardhouse-berlin-03ee45), CC BY 4.0 | 2026-12-30 |
+| [Christ the Redeemer, Rio de Janeiro](https://polyfork.dev/asset/christ-the-redeemer-rio-3f4cec) | Polyfork | CC-BY 4.0 | Christ the Redeemer, Rio de Janeiro by Polyfork (https://polyfork.dev/asset/christ-the-redeemer-rio-3f4cec), CC BY 4.0 | 2026-12-30 |
+| [Concertgebouw, Amsterdam](https://polyfork.dev/asset/concertgebouw-amsterdam-7395c8) | Polyfork | CC-BY 4.0 | Concertgebouw, Amsterdam by Polyfork (https://polyfork.dev/asset/concertgebouw-amsterdam-7395c8), CC BY 4.0 | 2026-12-30 |
+| [Contemporary Berlin Terrain](https://polyfork.dev/asset/contemporary-berlin-terrain-bb5518) | Polyfork | CC-BY 4.0 | Contemporary Berlin Terrain by Polyfork (https://polyfork.dev/asset/contemporary-berlin-terrain-bb5518), CC BY 4.0 | 2026-12-30 |
+| [Contemporary Shanghai Terrain](https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72) | Polyfork | CC-BY 4.0 | Contemporary Shanghai Terrain by Polyfork (https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72), CC BY 4.0 | 2026-12-30 |
+| [Copacabana Beachfront Apartment Block](https://polyfork.dev/asset/copacabana-beachfront-apartment-block-222f5e) | Polyfork | CC-BY 4.0 | Copacabana Beachfront Apartment Block by Polyfork (https://polyfork.dev/asset/copacabana-beachfront-apartment-block-222f5e), CC BY 4.0 | 2026-12-30 |
+| [Counter Stool](https://polyfork.dev/asset/counter-stool-73553a) | Polyfork | CC-BY 4.0 | Counter Stool by Polyfork (https://polyfork.dev/asset/counter-stool-73553a), CC BY 4.0 | 2026-12-30 |
+| [Counterweighted Bay Gate](https://polyfork.dev/asset/counterweighted-bay-gate-dcca8f) | Polyfork | CC-BY 4.0 | Counterweighted Bay Gate by Polyfork (https://polyfork.dev/asset/counterweighted-bay-gate-dcca8f), CC BY 4.0 | 2026-12-30 |
+| [Country Lane Tile](https://polyfork.dev/asset/country-lane-tile-65e8ee) | Polyfork | CC-BY 4.0 | Country Lane Tile by Polyfork (https://polyfork.dev/asset/country-lane-tile-65e8ee), CC BY 4.0 | 2026-12-30 |
+| [Country Station Building](https://polyfork.dev/asset/country-station-building-2d8f5e) | Polyfork | CC-BY 4.0 | Country Station Building by Polyfork (https://polyfork.dev/asset/country-station-building-2d8f5e), CC BY 4.0 | 2026-12-30 |
+| [Country Well](https://polyfork.dev/asset/country-well-8feec8) | Polyfork | CC-BY 4.0 | Country Well by Polyfork (https://polyfork.dev/asset/country-well-8feec8), CC BY 4.0 | 2026-12-30 |
+| [Countryside Railway Terrain](https://polyfork.dev/asset/countryside-railway-terrain-421c5b) | Polyfork | CC-BY 4.0 | Countryside Railway Terrain by Polyfork (https://polyfork.dev/asset/countryside-railway-terrain-421c5b), CC BY 4.0 | 2026-12-30 |
+| [Courtyard Residence](https://polyfork.dev/asset/courtyard-residence-342ac2) | Polyfork | CC-BY 4.0 | Courtyard Residence by Polyfork (https://polyfork.dev/asset/courtyard-residence-342ac2), CC BY 4.0 | 2026-12-30 |
+| [Courtyard Restaurant Pergola Pavilion](https://polyfork.dev/asset/courtyard-restaurant-pergola-pavilion-4fa611) | Polyfork | CC-BY 4.0 | Courtyard Restaurant Pergola Pavilion by Polyfork (https://polyfork.dev/asset/courtyard-restaurant-pergola-pavilion-4fa611), CC BY 4.0 | 2026-12-30 |
+| [Cove Tavern](https://polyfork.dev/asset/cove-tavern-5861a6) | Polyfork | CC-BY 4.0 | Cove Tavern by Polyfork (https://polyfork.dev/asset/cove-tavern-5861a6), CC BY 4.0 | 2026-12-30 |
+| [Cove Trader](https://polyfork.dev/asset/cove-trader-0f94a6) | Polyfork | CC-BY 4.0 | Cove Trader by Polyfork (https://polyfork.dev/asset/cove-trader-0f94a6), CC BY 4.0 | 2026-12-30 |
+| [Cove Water Blob](https://polyfork.dev/asset/cove-water-blob-1e44bb) | Polyfork | CC-BY 4.0 | Cove Water Blob by Polyfork (https://polyfork.dev/asset/cove-water-blob-1e44bb), CC BY 4.0 | 2026-12-30 |
+| [Covered Goods Van](https://polyfork.dev/asset/covered-goods-van-34fce3) | Polyfork | CC-BY 4.0 | Covered Goods Van by Polyfork (https://polyfork.dev/asset/covered-goods-van-34fce3), CC BY 4.0 | 2026-12-30 |
+| [Covered Market Hall](https://polyfork.dev/asset/covered-market-hall-171a0a) | Polyfork | CC-BY 4.0 | Covered Market Hall by Polyfork (https://polyfork.dev/asset/covered-market-hall-171a0a), CC BY 4.0 | 2026-12-30 |
+| [Covered River Boat](https://polyfork.dev/asset/covered-river-boat-70ec08) | Polyfork | CC-BY 4.0 | Covered River Boat by Polyfork (https://polyfork.dev/asset/covered-river-boat-70ec08), CC BY 4.0 | 2026-12-30 |
+| [Cow](https://polyfork.dev/asset/cow-base) | Polyfork | CC-BY 4.0 | Cow by Polyfork (https://polyfork.dev/asset/cow-base), CC BY 4.0 | 2026-12-30 |
+| [Cowled chimney stack](https://polyfork.dev/asset/cowled-chimney-stack-de5055) | Polyfork | CC-BY 4.0 | Cowled chimney stack by Polyfork (https://polyfork.dev/asset/cowled-chimney-stack-de5055), CC BY 4.0 | 2026-12-30 |
+| [Crane Banksman](https://polyfork.dev/asset/crane-banksman-3994e0) | Polyfork | CC-BY 4.0 | Crane Banksman by Polyfork (https://polyfork.dev/asset/crane-banksman-3994e0), CC BY 4.0 | 2026-12-30 |
+| [Craps Table](https://polyfork.dev/asset/craps-table-5439ee) | Polyfork | CC-BY 4.0 | Craps Table by Polyfork (https://polyfork.dev/asset/craps-table-5439ee), CC BY 4.0 | 2026-12-30 |
+| [Crash Barrier Run](https://polyfork.dev/asset/crash-barrier-run-b47d1d) | Polyfork | CC-BY 4.0 | Crash Barrier Run by Polyfork (https://polyfork.dev/asset/crash-barrier-run-b47d1d), CC BY 4.0 | 2026-12-30 |
+| [Crash Cart](https://polyfork.dev/asset/crash-cart-201b46) | Polyfork | CC-BY 4.0 | Crash Cart by Polyfork (https://polyfork.dev/asset/crash-cart-201b46), CC BY 4.0 | 2026-12-30 |
 | [Hanging Pot](https://polyfork.dev/asset/hanging-pot-f73be4) | Polyfork | CC-BY 4.0 | Hanging Pot by Polyfork (https://polyfork.dev/asset/hanging-pot-f73be4), CC BY 4.0 | 2026-12-30 |
 | [Hong Kong Bamboo Scaffolding Bay](https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093) | Polyfork | CC-BY 4.0 | Hong Kong Bamboo Scaffolding Bay by Polyfork (https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093), CC BY 4.0 | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | Polyfork | CC-BY 4.0 | 1960s leading lady by Polyfork (https://polyfork.dev/asset/1960s-leading-lady-base), CC BY 4.0 | 2026-12-29 |
