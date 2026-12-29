@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@454de7169d9873c58556eeab2abfecc1d6e89abc`
+> generated from `catalog.csv@f8fc9cd35a80c0f13568586c7281fc9e84d7f6a9`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4821개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4824개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4821개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4824개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Small Empty Room 1 (HDRI)](https://polyhaven.com/a/small_empty_room_1) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_empty_room_1-v1/polyhaven-small_empty_room_1.zip) | 2026-12-17 |
+| [Poly Haven Small Empty Room 2 (HDRI)](https://polyhaven.com/a/small_empty_room_2) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_empty_room_2-v1/polyhaven-small_empty_room_2.zip) | 2026-12-17 |
+| [Poly Haven Small Empty Room 3 (HDRI)](https://polyhaven.com/a/small_empty_room_3) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_empty_room_3-v1/polyhaven-small_empty_room_3.zip) | 2026-12-17 |
 | [Poly Haven Small Empty Room 4 (HDRI)](https://polyhaven.com/a/small_empty_room_4) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_empty_room_4-v1/polyhaven-small_empty_room_4.zip) | 2026-12-17 |
 | [Poly Haven Small Hangar 01 (HDRI)](https://polyhaven.com/a/small_hangar_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_hangar_01-v1/polyhaven-small_hangar_01.zip) | 2026-12-17 |
 | [Poly Haven Small Hangar 02 (HDRI)](https://polyhaven.com/a/small_hangar_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_hangar_02-v1/polyhaven-small_hangar_02.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Brick Wall 13 (Texture)](https://polyhaven.com/a/brick_wall_13) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_wall_13-v1/polyhaven-brick_wall_13.zip) | 2026-12-16 |
 | [Poly Haven Broken Brick Wall (Texture)](https://polyhaven.com/a/broken_brick_wall) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-broken_brick_wall-v1/polyhaven-broken_brick_wall.zip) | 2026-12-16 |
 | [Poly Haven Broken Wall (Texture)](https://polyhaven.com/a/broken_wall) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-broken_wall-v1/polyhaven-broken_wall.zip) | 2026-12-16 |
-| [Poly Haven Brown Brick 02 (Texture)](https://polyhaven.com/a/brown_brick_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brown_brick_02-v1/polyhaven-brown_brick_02.zip) | 2026-12-16 |
-| [Poly Haven Brown Floor Tilles (Texture)](https://polyhaven.com/a/brown_floor_tiles) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brown_floor_tiles-v1/polyhaven-brown_floor_tiles.zip) | 2026-12-16 |
-| [Poly Haven Brown Leather (Texture)](https://polyhaven.com/a/brown_leather) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brown_leather-v1/polyhaven-brown_leather.zip) | 2026-12-16 |

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261229-11 자동 수집 등록 (3팩, 2026-12-29 11:21 KST)
+
+- 팩: Berlin New-Build Apartment House (slug berlin-new-build-apartment-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9
+- 저장: assets-3d-polyfork berlin-new-build-apartment-house/berlin-new-build-apartment-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6579→6582, 기존 행 불변 확인
+- 팩: Berlin WBS 70 Plattenbau Slab (slug berlin-wbs-70-plattenbau-slab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271
+- 저장: assets-3d-polyfork berlin-wbs-70-plattenbau-slab/berlin-wbs-70-plattenbau-slab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6579→6582, 기존 행 불변 확인
+- 팩: Oude Kerk, Amsterdam (slug oude-kerk-amsterdam), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/oude-kerk-amsterdam-fc0772
+- 저장: assets-3d-polyfork oude-kerk-amsterdam/oude-kerk-amsterdam.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6579→6582, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261229-10 자동 수집 등록 (35팩, 2026-12-29 10:47 KST)
 
 - 팩: Copper Ore Chunk (slug copper-ore-chunk), 라이선스: CC-BY 4.0, 제작자: Polyfork

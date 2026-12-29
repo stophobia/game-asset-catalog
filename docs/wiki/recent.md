@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@454de7169d9873c58556eeab2abfecc1d6e89abc`
+> generated from `catalog.csv@f8fc9cd35a80c0f13568586c7281fc9e84d7f6a9`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,6 +14,8 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Berlin Currywurst Stand](https://polyfork.dev/asset/berlin-currywurst-stand-16963d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-currywurst-stand/berlin-currywurst-stand.zip) | 2026-12-29 |
+| [Berlin New-Build Apartment House](https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-new-build-apartment-house/berlin-new-build-apartment-house.zip) | 2026-12-29 |
+| [Berlin WBS 70 Plattenbau Slab](https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-wbs-70-plattenbau-slab/berlin-wbs-70-plattenbau-slab.zip) | 2026-12-29 |
 | [Copper Ore Chunk](https://polyfork.dev/asset/copper-ore-chunk-258509) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/copper-ore-chunk/copper-ore-chunk.zip) | 2026-12-29 |
 | [Copper Ore Deposit](https://polyfork.dev/asset/copper-ore-deposit-d5e58b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/copper-ore-deposit/copper-ore-deposit.zip) | 2026-12-29 |
 | [Coral Bommie](https://polyfork.dev/asset/coral-bommie-772b22) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/coral-bommie/coral-bommie.zip) | 2026-12-29 |
@@ -51,6 +53,7 @@
 | [Costanera Center Retail Mall Podium](https://polyfork.dev/asset/costanera-center-retail-mall-26a1bb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/costanera-center-retail-mall-podium/costanera-center-retail-mall-podium.zip) | 2026-12-29 |
 | [Costume Rack](https://polyfork.dev/asset/costume-rack-fb89ad) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/costume-rack/costume-rack.zip) | 2026-12-29 |
 | [Osaka street food stroller](https://polyfork.dev/asset/osaka-street-food-stroller-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-street-food-stroller/osaka-street-food-stroller.zip) | 2026-12-29 |
+| [Oude Kerk, Amsterdam](https://polyfork.dev/asset/oude-kerk-amsterdam-fc0772) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/oude-kerk-amsterdam/oude-kerk-amsterdam.zip) | 2026-12-29 |
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arc-de-triomphe-paris/arc-de-triomphe-paris.zip) | 2026-12-28 |
 | [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avenida-paulista-office-tower/avenida-paulista-office-tower.zip) | 2026-12-28 |
 | [Bay Broadcaster Headquarters with Silver Sphere, Odaiba](https://polyfork.dev/asset/bay-broadcaster-headquarters-with-d926d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bay-broadcaster-headquarters-with-silver-sphere-odaiba/bay-broadcaster-headquarters-with-silver-sphere-odaiba.zip) | 2026-12-28 |
@@ -110,6 +113,3 @@
 | [Concrete Block Wall](https://polyfork.dev/asset/concrete-block-wall-02c715) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-block-wall/concrete-block-wall.zip) | 2026-12-28 |
 | [Concrete Core Section](https://polyfork.dev/asset/concrete-core-section-39af7c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-core-section/concrete-core-section.zip) | 2026-12-28 |
 | [Concrete Full Pipe Section](https://polyfork.dev/asset/concrete-full-pipe-section-00e1b6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-full-pipe-section/concrete-full-pipe-section.zip) | 2026-12-28 |
-| [Concrete Mixer Truck](https://polyfork.dev/asset/concrete-mixer-truck-4a8d94) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-mixer-truck/concrete-mixer-truck.zip) | 2026-12-28 |
-| [Concrete Pillbox](https://polyfork.dev/asset/concrete-pillbox-ea855a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-pillbox/concrete-pillbox.zip) | 2026-12-28 |
-| [Concrete Pump](https://polyfork.dev/asset/concrete-pump-c073ef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-pump/concrete-pump.zip) | 2026-12-28 |
