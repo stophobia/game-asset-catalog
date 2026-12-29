@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261230-08 자동 수집 등록 (3팩, 2026-12-30 08:29 KST)
+
+- 팩: Hong Kong New Territories Village House (slug hong-kong-new-territories-village-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hong-kong-new-territories-007e72
+- 저장: assets-3d-polyfork hong-kong-new-territories-village-house/hong-kong-new-territories-village-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6658→6661, 기존 행 불변 확인
+- 팩: Hong Kong Numbered Street Lamp (slug hong-kong-numbered-street-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hong-kong-numbered-street-37b479
+- 저장: assets-3d-polyfork hong-kong-numbered-street-lamp/hong-kong-numbered-street-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6658→6661, 기존 행 불변 확인
+- 팩: Hong Kong Pencil Tower (slug hong-kong-pencil-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a
+- 저장: assets-3d-polyfork hong-kong-pencil-tower/hong-kong-pencil-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6658→6661, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261230-07 자동 수집 등록 (35팩, 2026-12-30 07:29 KST)
 
 - 팩: Brandenburg Gate, Berlin (slug brandenburg-gate-berlin), 라이선스: CC-BY 4.0, 제작자: Polyfork

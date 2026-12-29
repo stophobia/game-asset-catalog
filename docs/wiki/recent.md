@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@df5967fa4123448eff0fa5276929ae635a5c0c4f`
+> generated from `catalog.csv@8fa34820cc23343ffc0de58d964a37fcaf177a1c`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -51,6 +51,9 @@
 | [Crash Cart](https://polyfork.dev/asset/crash-cart-201b46) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crash-cart/crash-cart.zip) | 2026-12-30 |
 | [Hanging Pot](https://polyfork.dev/asset/hanging-pot-f73be4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hanging-pot/hanging-pot.zip) | 2026-12-30 |
 | [Hong Kong Bamboo Scaffolding Bay](https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-bamboo-scaffolding-bay/hong-kong-bamboo-scaffolding-bay.zip) | 2026-12-30 |
+| [Hong Kong New Territories Village House](https://polyfork.dev/asset/hong-kong-new-territories-007e72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-new-territories-village-house/hong-kong-new-territories-village-house.zip) | 2026-12-30 |
+| [Hong Kong Numbered Street Lamp](https://polyfork.dev/asset/hong-kong-numbered-street-37b479) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-numbered-street-lamp/hong-kong-numbered-street-lamp.zip) | 2026-12-30 |
+| [Hong Kong Pencil Tower](https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-pencil-tower/hong-kong-pencil-tower.zip) | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-leading-lady/1960s-leading-lady.zip) | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip) | 2026-12-29 |
 | [20 Fenchurch Street, the Walkie-Talkie, London](https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/20-fenchurch-street-the-walkie-talkie-london/20-fenchurch-street-the-walkie-talkie-london.zip) | 2026-12-29 |
@@ -110,6 +113,3 @@
 | [Corn Maze Wall Run](https://polyfork.dev/asset/corn-maze-wall-run-22b0da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corn-maze-wall-run/corn-maze-wall-run.zip) | 2026-12-29 |
 | [Corner Botequim Building](https://polyfork.dev/asset/corner-botequim-building-d9b14f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-botequim-building/corner-botequim-building.zip) | 2026-12-29 |
 | [Corner Flag](https://polyfork.dev/asset/corner-flag-0b43b0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-flag/corner-flag.zip) | 2026-12-29 |
-| [Corner Restaurant Unit](https://polyfork.dev/asset/corner-restaurant-unit-d85304) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-restaurant-unit/corner-restaurant-unit.zip) | 2026-12-29 |
-| [Corner Shop](https://polyfork.dev/asset/corner-shop-5aec8c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shop/corner-shop.zip) | 2026-12-29 |
-| [Corner Shophouse](https://polyfork.dev/asset/corner-shophouse-ad15c2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shophouse/corner-shophouse.zip) | 2026-12-29 |
