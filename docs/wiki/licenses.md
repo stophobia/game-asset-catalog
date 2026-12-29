@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0b8b8ad36845905ba24bf755069f3a662b7e71fd`
+> generated from `catalog.csv@454de7169d9873c58556eeab2abfecc1d6e89abc`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6544개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6579개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1620 | 1620 | 예 |
+| cc-by | CC-BY | 1655 | 1655 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1473 |
+| CC-BY 4.0 | cc-by | O | 1508 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,12 +59,47 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1763개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1798개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Berlin Currywurst Stand](https://polyfork.dev/asset/berlin-currywurst-stand-16963d) | Polyfork | CC-BY 4.0 | Berlin Currywurst Stand by Polyfork (https://polyfork.dev/asset/berlin-currywurst-stand-16963d), CC BY 4.0 | 2026-12-29 |
+| [Copper Ore Chunk](https://polyfork.dev/asset/copper-ore-chunk-258509) | Polyfork | CC-BY 4.0 | Copper Ore Chunk by Polyfork (https://polyfork.dev/asset/copper-ore-chunk-258509), CC BY 4.0 | 2026-12-29 |
+| [Copper Ore Deposit](https://polyfork.dev/asset/copper-ore-deposit-d5e58b) | Polyfork | CC-BY 4.0 | Copper Ore Deposit by Polyfork (https://polyfork.dev/asset/copper-ore-deposit-d5e58b), CC BY 4.0 | 2026-12-29 |
+| [Coral Bommie](https://polyfork.dev/asset/coral-bommie-772b22) | Polyfork | CC-BY 4.0 | Coral Bommie by Polyfork (https://polyfork.dev/asset/coral-bommie-772b22), CC BY 4.0 | 2026-12-29 |
+| [Coral Frag Plug](https://polyfork.dev/asset/coral-frag-plug-700f7d) | Polyfork | CC-BY 4.0 | Coral Frag Plug by Polyfork (https://polyfork.dev/asset/coral-frag-plug-700f7d), CC BY 4.0 | 2026-12-29 |
+| [Coral Frag Rack](https://polyfork.dev/asset/coral-frag-rack-a0e7f9) | Polyfork | CC-BY 4.0 | Coral Frag Rack by Polyfork (https://polyfork.dev/asset/coral-frag-rack-a0e7f9), CC BY 4.0 | 2026-12-29 |
+| [Coral Pinnacle](https://polyfork.dev/asset/coral-pinnacle-0d9756) | Polyfork | CC-BY 4.0 | Coral Pinnacle by Polyfork (https://polyfork.dev/asset/coral-pinnacle-0d9756), CC BY 4.0 | 2026-12-29 |
+| [Coral Reef Terrain](https://polyfork.dev/asset/coral-reef-terrain-282969) | Polyfork | CC-BY 4.0 | Coral Reef Terrain by Polyfork (https://polyfork.dev/asset/coral-reef-terrain-282969), CC BY 4.0 | 2026-12-29 |
+| [Coral Rubble Seabed Tile](https://polyfork.dev/asset/coral-rubble-seabed-tile-772a1f) | Polyfork | CC-BY 4.0 | Coral Rubble Seabed Tile by Polyfork (https://polyfork.dev/asset/coral-rubble-seabed-tile-772a1f), CC BY 4.0 | 2026-12-29 |
 | [Coral Shell Throne](https://polyfork.dev/asset/coral-shell-throne-9fb227) | Polyfork | CC-BY 4.0 | Coral Shell Throne by Polyfork (https://polyfork.dev/asset/coral-shell-throne-9fb227), CC BY 4.0 | 2026-12-29 |
+| [Coralline Encrusting Patch](https://polyfork.dev/asset/coralline-encrusting-patch-9c403a) | Polyfork | CC-BY 4.0 | Coralline Encrusting Patch by Polyfork (https://polyfork.dev/asset/coralline-encrusting-patch-9c403a), CC BY 4.0 | 2026-12-29 |
+| [Cordwood Pile](https://polyfork.dev/asset/cordwood-pile-b5229b) | Polyfork | CC-BY 4.0 | Cordwood Pile by Polyfork (https://polyfork.dev/asset/cordwood-pile-b5229b), CC BY 4.0 | 2026-12-29 |
+| [Core Drill Rig](https://polyfork.dev/asset/core-drill-rig-3b355e) | Polyfork | CC-BY 4.0 | Core Drill Rig by Polyfork (https://polyfork.dev/asset/core-drill-rig-3b355e), CC BY 4.0 | 2026-12-29 |
+| [Core Rulebook](https://polyfork.dev/asset/core-rulebook-4aedc7) | Polyfork | CC-BY 4.0 | Core Rulebook by Polyfork (https://polyfork.dev/asset/core-rulebook-4aedc7), CC BY 4.0 | 2026-12-29 |
+| [Corked Potion Vial](https://polyfork.dev/asset/corked-potion-vial-a6e7e9) | Polyfork | CC-BY 4.0 | Corked Potion Vial by Polyfork (https://polyfork.dev/asset/corked-potion-vial-a6e7e9), CC BY 4.0 | 2026-12-29 |
+| [Corn Cob](https://polyfork.dev/asset/corn-cob-769fd8) | Polyfork | CC-BY 4.0 | Corn Cob by Polyfork (https://polyfork.dev/asset/corn-cob-769fd8), CC BY 4.0 | 2026-12-29 |
+| [Corn Crop](https://polyfork.dev/asset/corn-crop-b71f2f) | Polyfork | CC-BY 4.0 | Corn Crop by Polyfork (https://polyfork.dev/asset/corn-crop-b71f2f), CC BY 4.0 | 2026-12-29 |
+| [Corn Maze Wall Run](https://polyfork.dev/asset/corn-maze-wall-run-22b0da) | Polyfork | CC-BY 4.0 | Corn Maze Wall Run by Polyfork (https://polyfork.dev/asset/corn-maze-wall-run-22b0da), CC BY 4.0 | 2026-12-29 |
+| [Corner Botequim Building](https://polyfork.dev/asset/corner-botequim-building-d9b14f) | Polyfork | CC-BY 4.0 | Corner Botequim Building by Polyfork (https://polyfork.dev/asset/corner-botequim-building-d9b14f), CC BY 4.0 | 2026-12-29 |
+| [Corner Flag](https://polyfork.dev/asset/corner-flag-0b43b0) | Polyfork | CC-BY 4.0 | Corner Flag by Polyfork (https://polyfork.dev/asset/corner-flag-0b43b0), CC BY 4.0 | 2026-12-29 |
+| [Corner Restaurant Unit](https://polyfork.dev/asset/corner-restaurant-unit-d85304) | Polyfork | CC-BY 4.0 | Corner Restaurant Unit by Polyfork (https://polyfork.dev/asset/corner-restaurant-unit-d85304), CC BY 4.0 | 2026-12-29 |
+| [Corner Shop](https://polyfork.dev/asset/corner-shop-5aec8c) | Polyfork | CC-BY 4.0 | Corner Shop by Polyfork (https://polyfork.dev/asset/corner-shop-5aec8c), CC BY 4.0 | 2026-12-29 |
+| [Corner Shophouse](https://polyfork.dev/asset/corner-shophouse-ad15c2) | Polyfork | CC-BY 4.0 | Corner Shophouse by Polyfork (https://polyfork.dev/asset/corner-shophouse-ad15c2), CC BY 4.0 | 2026-12-29 |
+| [Corner Tenement](https://polyfork.dev/asset/corner-tenement-92fb62) | Polyfork | CC-BY 4.0 | Corner Tenement by Polyfork (https://polyfork.dev/asset/corner-tenement-92fb62), CC BY 4.0 | 2026-12-29 |
+| [Corner Yagura Turret](https://polyfork.dev/asset/corner-yagura-turret-950468) | Polyfork | CC-BY 4.0 | Corner Yagura Turret by Polyfork (https://polyfork.dev/asset/corner-yagura-turret-950468), CC BY 4.0 | 2026-12-29 |
+| [Corral Fence Run](https://polyfork.dev/asset/corral-fence-run-163ad7) | Polyfork | CC-BY 4.0 | Corral Fence Run by Polyfork (https://polyfork.dev/asset/corral-fence-run-163ad7), CC BY 4.0 | 2026-12-29 |
+| [Corralero Horse](https://polyfork.dev/asset/corralero-horse-313f1a) | Polyfork | CC-BY 4.0 | Corralero Horse by Polyfork (https://polyfork.dev/asset/corralero-horse-313f1a), CC BY 4.0 | 2026-12-29 |
+| [Correo Central, Santiago](https://polyfork.dev/asset/correo-central-santiago-68f172) | Polyfork | CC-BY 4.0 | Correo Central, Santiago by Polyfork (https://polyfork.dev/asset/correo-central-santiago-68f172), CC BY 4.0 | 2026-12-29 |
+| [Corridor Corner](https://polyfork.dev/asset/corridor-corner-8661f8) | Polyfork | CC-BY 4.0 | Corridor Corner by Polyfork (https://polyfork.dev/asset/corridor-corner-8661f8), CC BY 4.0 | 2026-12-29 |
+| [Corridor Handrail Run](https://polyfork.dev/asset/corridor-handrail-run-cc6555) | Polyfork | CC-BY 4.0 | Corridor Handrail Run by Polyfork (https://polyfork.dev/asset/corridor-handrail-run-cc6555), CC BY 4.0 | 2026-12-29 |
+| [Corridor Section](https://polyfork.dev/asset/corridor-section-ca3da4) | Polyfork | CC-BY 4.0 | Corridor Section by Polyfork (https://polyfork.dev/asset/corridor-section-ca3da4), CC BY 4.0 | 2026-12-29 |
+| [Corridor T Junction](https://polyfork.dev/asset/corridor-t-junction-237109) | Polyfork | CC-BY 4.0 | Corridor T Junction by Polyfork (https://polyfork.dev/asset/corridor-t-junction-237109), CC BY 4.0 | 2026-12-29 |
+| [Corroded Drum](https://polyfork.dev/asset/corroded-drum-fc75cf) | Polyfork | CC-BY 4.0 | Corroded Drum by Polyfork (https://polyfork.dev/asset/corroded-drum-fc75cf), CC BY 4.0 | 2026-12-29 |
+| [Corrugated awning](https://polyfork.dev/asset/corrugated-awning-e758eb) | Polyfork | CC-BY 4.0 | Corrugated awning by Polyfork (https://polyfork.dev/asset/corrugated-awning-e758eb), CC BY 4.0 | 2026-12-29 |
+| [Corrugated Grain Bin](https://polyfork.dev/asset/corrugated-grain-bin-5a86d5) | Polyfork | CC-BY 4.0 | Corrugated Grain Bin by Polyfork (https://polyfork.dev/asset/corrugated-grain-bin-5a86d5), CC BY 4.0 | 2026-12-29 |
+| [Costanera Center Retail Mall Podium](https://polyfork.dev/asset/costanera-center-retail-mall-26a1bb) | Polyfork | CC-BY 4.0 | Costanera Center Retail Mall Podium by Polyfork (https://polyfork.dev/asset/costanera-center-retail-mall-26a1bb), CC BY 4.0 | 2026-12-29 |
+| [Costume Rack](https://polyfork.dev/asset/costume-rack-fb89ad) | Polyfork | CC-BY 4.0 | Costume Rack by Polyfork (https://polyfork.dev/asset/costume-rack-fb89ad), CC BY 4.0 | 2026-12-29 |
 | [Osaka street food stroller](https://polyfork.dev/asset/osaka-street-food-stroller-base) | Polyfork | CC-BY 4.0 | Osaka street food stroller by Polyfork (https://polyfork.dev/asset/osaka-street-food-stroller-base), CC BY 4.0 | 2026-12-29 |
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | Polyfork | CC-BY 4.0 | Arc de Triomphe, Paris by Polyfork (https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c), CC BY 4.0 | 2026-12-28 |
 | [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | Polyfork | CC-BY 4.0 | Avenida Paulista Office Tower by Polyfork (https://polyfork.dev/asset/avenida-paulista-office-tower-41edda), CC BY 4.0 | 2026-12-28 |
