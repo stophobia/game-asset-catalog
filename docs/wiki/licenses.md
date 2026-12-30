@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fb0797c1a03fdb87a3715bbc81c8ae7c9a6bc055`
+> generated from `catalog.csv@0a5129b582c3422f877099dfd8b4829dd74fe5c8`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6699개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6702개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1775 | 1775 | 예 |
+| cc-by | CC-BY | 1778 | 1778 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1628 |
+| CC-BY 4.0 | cc-by | O | 1631 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1918개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1921개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -140,7 +140,10 @@
 | [Hong Kong New Territories Village House](https://polyfork.dev/asset/hong-kong-new-territories-007e72) | Polyfork | CC-BY 4.0 | Hong Kong New Territories Village House by Polyfork (https://polyfork.dev/asset/hong-kong-new-territories-007e72), CC BY 4.0 | 2026-12-30 |
 | [Hong Kong Numbered Street Lamp](https://polyfork.dev/asset/hong-kong-numbered-street-37b479) | Polyfork | CC-BY 4.0 | Hong Kong Numbered Street Lamp by Polyfork (https://polyfork.dev/asset/hong-kong-numbered-street-37b479), CC BY 4.0 | 2026-12-30 |
 | [Hong Kong Pencil Tower](https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a) | Polyfork | CC-BY 4.0 | Hong Kong Pencil Tower by Polyfork (https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a), CC BY 4.0 | 2026-12-30 |
+| [Istanbul tea carrier](https://polyfork.dev/asset/istanbul-tea-carrier-base) | Polyfork | CC-BY 4.0 | Istanbul tea carrier by Polyfork (https://polyfork.dev/asset/istanbul-tea-carrier-base), CC BY 4.0 | 2026-12-30 |
+| [Korean Red Pine Street Tree](https://polyfork.dev/asset/korean-red-pine-street-8644b1) | Polyfork | CC-BY 4.0 | Korean Red Pine Street Tree by Polyfork (https://polyfork.dev/asset/korean-red-pine-street-8644b1), CC BY 4.0 | 2026-12-30 |
 | [London White Stucco Portico Townhouse](https://polyfork.dev/asset/london-white-stucco-portico-a06a7a) | Polyfork | CC-BY 4.0 | London White Stucco Portico Townhouse by Polyfork (https://polyfork.dev/asset/london-white-stucco-portico-a06a7a), CC BY 4.0 | 2026-12-30 |
+| [N Seoul Tower, Seoul](https://polyfork.dev/asset/n-seoul-tower-seoul-0e6724) | Polyfork | CC-BY 4.0 | N Seoul Tower, Seoul by Polyfork (https://polyfork.dev/asset/n-seoul-tower-seoul-0e6724), CC BY 4.0 | 2026-12-30 |
 | [San Francisco Muni Stop Shelter](https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4) | Polyfork | CC-BY 4.0 | San Francisco Muni Stop Shelter by Polyfork (https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4), CC BY 4.0 | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | Polyfork | CC-BY 4.0 | 1960s leading lady by Polyfork (https://polyfork.dev/asset/1960s-leading-lady-base), CC BY 4.0 | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | Polyfork | CC-BY 4.0 | 1990s Moscow-Style Business Centre by Polyfork (https://polyfork.dev/asset/1990s-moscow-style-business-84c70b), CC BY 4.0 | 2026-12-29 |

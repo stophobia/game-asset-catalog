@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fb0797c1a03fdb87a3715bbc81c8ae7c9a6bc055`
+> generated from `catalog.csv@0a5129b582c3422f877099dfd8b4829dd74fe5c8`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -90,7 +90,10 @@
 | [Hong Kong New Territories Village House](https://polyfork.dev/asset/hong-kong-new-territories-007e72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-new-territories-village-house/hong-kong-new-territories-village-house.zip) | 2026-12-30 |
 | [Hong Kong Numbered Street Lamp](https://polyfork.dev/asset/hong-kong-numbered-street-37b479) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-numbered-street-lamp/hong-kong-numbered-street-lamp.zip) | 2026-12-30 |
 | [Hong Kong Pencil Tower](https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-pencil-tower/hong-kong-pencil-tower.zip) | 2026-12-30 |
+| [Istanbul tea carrier](https://polyfork.dev/asset/istanbul-tea-carrier-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/istanbul-tea-carrier/istanbul-tea-carrier.zip) | 2026-12-30 |
+| [Korean Red Pine Street Tree](https://polyfork.dev/asset/korean-red-pine-street-8644b1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/korean-red-pine-street-tree/korean-red-pine-street-tree.zip) | 2026-12-30 |
 | [London White Stucco Portico Townhouse](https://polyfork.dev/asset/london-white-stucco-portico-a06a7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/london-white-stucco-portico-townhouse/london-white-stucco-portico-townhouse.zip) | 2026-12-30 |
+| [N Seoul Tower, Seoul](https://polyfork.dev/asset/n-seoul-tower-seoul-0e6724) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/n-seoul-tower-seoul/n-seoul-tower-seoul.zip) | 2026-12-30 |
 | [San Francisco Muni Stop Shelter](https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/san-francisco-muni-stop-shelter/san-francisco-muni-stop-shelter.zip) | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-leading-lady/1960s-leading-lady.zip) | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip) | 2026-12-29 |
@@ -110,6 +113,3 @@
 | [Berlin Altbau Tenement, Front House](https://polyfork.dev/asset/berlin-altbau-tenement-front-e78646) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-tenement-front-house/berlin-altbau-tenement-front-house.zip) | 2026-12-29 |
 | [Berlin Altbau with Shops Below](https://polyfork.dev/asset/berlin-altbau-with-shops-f85863) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-with-shops-below/berlin-altbau-with-shops-below.zip) | 2026-12-29 |
 | [Berlin Ampelmännchen Crossing Signal](https://polyfork.dev/asset/berlin-ampelm-nnchen-crossing-87fec3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-ampelm-nnchen-crossing-signal/berlin-ampelm-nnchen-crossing-signal.zip) | 2026-12-29 |
-| [Berlin Brandenburg Airport Terminal](https://polyfork.dev/asset/berlin-brandenburg-airport-terminal-b99ac7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-brandenburg-airport-terminal/berlin-brandenburg-airport-terminal.zip) | 2026-12-29 |
-| [Berlin Brick Workshop Block](https://polyfork.dev/asset/berlin-brick-workshop-block-e5c770) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-brick-workshop-block/berlin-brick-workshop-block.zip) | 2026-12-29 |
-| [Berlin Currywurst Stand](https://polyfork.dev/asset/berlin-currywurst-stand-16963d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-currywurst-stand/berlin-currywurst-stand.zip) | 2026-12-29 |
