@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@97dc204bd98c2fdd7ac94f9106d437b409a4d192`
+> generated from `catalog.csv@de40f4288331c532ba37af1299c09dfa9e87f604`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -16,6 +16,7 @@
 | [Chambered nautilus](https://polyfork.dev/asset/chambered-nautilus-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chambered-nautilus/chambered-nautilus.zip) | 2026-12-31 |
 | [Sydney White City Taxi](https://polyfork.dev/asset/sydney-white-city-taxi-aead8d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sydney-white-city-taxi/sydney-white-city-taxi.zip) | 2026-12-31 |
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/three-toed-sloth/three-toed-sloth.zip) | 2026-12-31 |
+| [주차 게임 도시 환경음·차량 소리 14종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `sfx` | Daniel Vasiliev (Parking game) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-city-sounds/parking-game-city-sounds.zip) | 2026-12-31 |
 | [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acai-palm/acai-palm.zip) | 2026-12-30 |
 | [African Violet](https://polyfork.dev/asset/african-violet-a01c73) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/african-violet/african-violet.zip) | 2026-12-30 |
 | [Aloe Vera](https://polyfork.dev/asset/aloe-vera-b6b561) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aloe-vera/aloe-vera.zip) | 2026-12-30 |
@@ -112,4 +113,3 @@
 | [Berlin 1920s Modernist Estate Row](https://polyfork.dev/asset/berlin-1920s-modernist-estate-b7bcfc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-1920s-modernist-estate-row/berlin-1920s-modernist-estate-row.zip) | 2026-12-29 |
 | [Berlin Altbau Corner House](https://polyfork.dev/asset/berlin-altbau-corner-house-65f4a8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-corner-house/berlin-altbau-corner-house.zip) | 2026-12-29 |
 | [Berlin Altbau Corner House with Pub](https://polyfork.dev/asset/berlin-altbau-corner-house-343b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-corner-house-with-pub/berlin-altbau-corner-house-with-pub.zip) | 2026-12-29 |
-| [Berlin Altbau Tenement House](https://polyfork.dev/asset/berlin-altbau-tenement-house-bf1045) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-tenement-house/berlin-altbau-tenement-house.zip) | 2026-12-29 |

@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261231-07 자동 수집 등록 (1팩, 2026-12-31 07:54 KST)
+
+- 팩: 주차 게임 도시 환경음·차량 소리 14종 (CC0) (slug parking-game-city-sounds), 라이선스: CC0, 제작자: Daniel Vasiliev (Parking game)
+- 출처: https://github.com/DanielVasiliev/Parking-Game-v0
+- 저장: assets-3d-lowpoly-2 parking-game-city-sounds/parking-game-city-sounds.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6705→6706, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261231-04 자동 수집 등록 (3팩, 2026-12-31 04:26 KST)
 
 - 팩: Chambered nautilus (slug chambered-nautilus), 라이선스: CC-BY 4.0, 제작자: Polyfork
