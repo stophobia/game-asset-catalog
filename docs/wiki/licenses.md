@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@de40f4288331c532ba37af1299c09dfa9e87f604`
+> generated from `catalog.csv@f43353bf739653616fd5900ad8dc68d3c44d0227`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6706개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6741개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 1781 | 1781 | 예 |
+| cc-by | CC-BY | 1816 | 1816 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 1634 |
+| CC-BY 4.0 | cc-by | O | 1669 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,11 +59,46 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1924개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1959개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Cassava Plant](https://polyfork.dev/asset/cassava-plant-21f0b6) | Polyfork | CC-BY 4.0 | Cassava Plant by Polyfork (https://polyfork.dev/asset/cassava-plant-21f0b6), CC BY 4.0 | 2026-12-31 |
+| [Cassava Press](https://polyfork.dev/asset/cassava-press-b9b297) | Polyfork | CC-BY 4.0 | Cassava Press by Polyfork (https://polyfork.dev/asset/cassava-press-b9b297), CC BY 4.0 | 2026-12-31 |
+| [Cassava Roasting Oven](https://polyfork.dev/asset/cassava-roasting-oven-6787dc) | Polyfork | CC-BY 4.0 | Cassava Roasting Oven by Polyfork (https://polyfork.dev/asset/cassava-roasting-oven-6787dc), CC BY 4.0 | 2026-12-31 |
+| [Cast Net](https://polyfork.dev/asset/cast-net-97e865) | Polyfork | CC-BY 4.0 | Cast Net by Polyfork (https://polyfork.dev/asset/cast-net-97e865), CC BY 4.0 | 2026-12-31 |
+| [Central Plaza, Wan Chai, Hong Kong](https://polyfork.dev/asset/central-plaza-wan-chai-d231ae) | Polyfork | CC-BY 4.0 | Central Plaza, Wan Chai, Hong Kong by Polyfork (https://polyfork.dev/asset/central-plaza-wan-chai-d231ae), CC BY 4.0 | 2026-12-31 |
 | [Chambered nautilus](https://polyfork.dev/asset/chambered-nautilus-base) | Polyfork | CC-BY 4.0 | Chambered nautilus by Polyfork (https://polyfork.dev/asset/chambered-nautilus-base), CC BY 4.0 | 2026-12-31 |
+| [Chaparral Shrub](https://polyfork.dev/asset/chaparral-shrub-bd48b0) | Polyfork | CC-BY 4.0 | Chaparral Shrub by Polyfork (https://polyfork.dev/asset/chaparral-shrub-bd48b0), CC BY 4.0 | 2026-12-31 |
+| [Christmas Cactus](https://polyfork.dev/asset/christmas-cactus-bb1752) | Polyfork | CC-BY 4.0 | Christmas Cactus by Polyfork (https://polyfork.dev/asset/christmas-cactus-bb1752), CC BY 4.0 | 2026-12-31 |
+| [Clay Cooking Pot](https://polyfork.dev/asset/clay-cooking-pot-8c20b2) | Polyfork | CC-BY 4.0 | Clay Cooking Pot by Polyfork (https://polyfork.dev/asset/clay-cooking-pot-8c20b2), CC BY 4.0 | 2026-12-31 |
+| [Coconut](https://polyfork.dev/asset/coconut-658b1c) | Polyfork | CC-BY 4.0 | Coconut by Polyfork (https://polyfork.dev/asset/coconut-658b1c), CC BY 4.0 | 2026-12-31 |
+| [Coconut Palm](https://polyfork.dev/asset/coconut-palm-e0c3fb) | Polyfork | CC-BY 4.0 | Coconut Palm by Polyfork (https://polyfork.dev/asset/coconut-palm-e0c3fb), CC BY 4.0 | 2026-12-31 |
+| [Coit Tower, San Francisco](https://polyfork.dev/asset/coit-tower-san-francisco-e6bcc5) | Polyfork | CC-BY 4.0 | Coit Tower, San Francisco by Polyfork (https://polyfork.dev/asset/coit-tower-san-francisco-e6bcc5), CC BY 4.0 | 2026-12-31 |
+| [Colonnade Run (8e2293)](https://polyfork.dev/asset/colonnade-run-8e2293) | Polyfork | CC-BY 4.0 | Colonnade Run by Polyfork (https://polyfork.dev/asset/colonnade-run-8e2293), CC BY 4.0 | 2026-12-31 |
+| [Communal Longhouse](https://polyfork.dev/asset/communal-longhouse-17f5e9) | Polyfork | CC-BY 4.0 | Communal Longhouse by Polyfork (https://polyfork.dev/asset/communal-longhouse-17f5e9), CC BY 4.0 | 2026-12-31 |
+| [Contemporary Amsterdam Terrain](https://polyfork.dev/asset/contemporary-amsterdam-terrain-2b9d28) | Polyfork | CC-BY 4.0 | Contemporary Amsterdam Terrain by Polyfork (https://polyfork.dev/asset/contemporary-amsterdam-terrain-2b9d28), CC BY 4.0 | 2026-12-31 |
+| [Contemporary Hong Kong Terrain](https://polyfork.dev/asset/contemporary-hong-kong-terrain-b1a883) | Polyfork | CC-BY 4.0 | Contemporary Hong Kong Terrain by Polyfork (https://polyfork.dev/asset/contemporary-hong-kong-terrain-b1a883), CC BY 4.0 | 2026-12-31 |
+| [Contemporary Istanbul Terrain](https://polyfork.dev/asset/contemporary-istanbul-terrain-860b58) | Polyfork | CC-BY 4.0 | Contemporary Istanbul Terrain by Polyfork (https://polyfork.dev/asset/contemporary-istanbul-terrain-860b58), CC BY 4.0 | 2026-12-31 |
+| [Contemporary Santiago de Chile Terrain](https://polyfork.dev/asset/contemporary-santiago-de-chile-c79bab) | Polyfork | CC-BY 4.0 | Contemporary Santiago de Chile Terrain by Polyfork (https://polyfork.dev/asset/contemporary-santiago-de-chile-c79bab), CC BY 4.0 | 2026-12-31 |
+| [Crater Terrain Blob](https://polyfork.dev/asset/crater-terrain-blob-bd6af6) | Polyfork | CC-BY 4.0 | Crater Terrain Blob by Polyfork (https://polyfork.dev/asset/crater-terrain-blob-bd6af6), CC BY 4.0 | 2026-12-31 |
+| [Crawler Bulldozer](https://polyfork.dev/asset/crawler-bulldozer-b851fb) | Polyfork | CC-BY 4.0 | Crawler Bulldozer by Polyfork (https://polyfork.dev/asset/crawler-bulldozer-b851fb), CC BY 4.0 | 2026-12-31 |
+| [Creek Footbridge](https://polyfork.dev/asset/creek-footbridge-d35cf7) | Polyfork | CC-BY 4.0 | Creek Footbridge by Polyfork (https://polyfork.dev/asset/creek-footbridge-d35cf7), CC BY 4.0 | 2026-12-31 |
+| [Creosote Bush](https://polyfork.dev/asset/creosote-bush-5b17d5) | Polyfork | CC-BY 4.0 | Creosote Bush by Polyfork (https://polyfork.dev/asset/creosote-bush-5b17d5), CC BY 4.0 | 2026-12-31 |
+| [Crescent Velvet Booth](https://polyfork.dev/asset/crescent-velvet-booth-c97ac6) | Polyfork | CC-BY 4.0 | Crescent Velvet Booth by Polyfork (https://polyfork.dev/asset/crescent-velvet-booth-c97ac6), CC BY 4.0 | 2026-12-31 |
+| [Crew Minivan](https://polyfork.dev/asset/crew-minivan-2ed5f1) | Polyfork | CC-BY 4.0 | Crew Minivan by Polyfork (https://polyfork.dev/asset/crew-minivan-2ed5f1), CC BY 4.0 | 2026-12-31 |
+| [Crew Station Wagon](https://polyfork.dev/asset/crew-station-wagon-02961d) | Polyfork | CC-BY 4.0 | Crew Station Wagon by Polyfork (https://polyfork.dev/asset/crew-station-wagon-02961d), CC BY 4.0 | 2026-12-31 |
+| [Crimson Saddle Cloth](https://polyfork.dev/asset/crimson-saddle-cloth-c1b48e) | Polyfork | CC-BY 4.0 | Crimson Saddle Cloth by Polyfork (https://polyfork.dev/asset/crimson-saddle-cloth-c1b48e), CC BY 4.0 | 2026-12-31 |
+| [Crockery Set](https://polyfork.dev/asset/crockery-set-43bd4b) | Polyfork | CC-BY 4.0 | Crockery Set by Polyfork (https://polyfork.dev/asset/crockery-set-43bd4b), CC BY 4.0 | 2026-12-31 |
+| [Crocodile](https://polyfork.dev/asset/crocodile-base) | Polyfork | CC-BY 4.0 | Crocodile by Polyfork (https://polyfork.dev/asset/crocodile-base), CC BY 4.0 | 2026-12-31 |
+| [Croissant](https://polyfork.dev/asset/croissant-758d69) | Polyfork | CC-BY 4.0 | Croissant by Polyfork (https://polyfork.dev/asset/croissant-758d69), CC BY 4.0 | 2026-12-31 |
+| [Crossbow](https://polyfork.dev/asset/crossbow-59750a) | Polyfork | CC-BY 4.0 | Crossbow by Polyfork (https://polyfork.dev/asset/crossbow-59750a), CC BY 4.0 | 2026-12-31 |
+| [Crossbowman](https://polyfork.dev/asset/crossbowman-base) | Polyfork | CC-BY 4.0 | Crossbowman by Polyfork (https://polyfork.dev/asset/crossbowman-base), CC BY 4.0 | 2026-12-31 |
+| [Crossing And Pad Decal](https://polyfork.dev/asset/crossing-and-pad-decal-0bab8c) | Polyfork | CC-BY 4.0 | Crossing And Pad Decal by Polyfork (https://polyfork.dev/asset/crossing-and-pad-decal-0bab8c), CC BY 4.0 | 2026-12-31 |
+| [Crossing Gate](https://polyfork.dev/asset/crossing-gate-50bcee) | Polyfork | CC-BY 4.0 | Crossing Gate by Polyfork (https://polyfork.dev/asset/crossing-gate-50bcee), CC BY 4.0 | 2026-12-31 |
+| [Crossing Keeper](https://polyfork.dev/asset/crossing-keeper-e13207) | Polyfork | CC-BY 4.0 | Crossing Keeper by Polyfork (https://polyfork.dev/asset/crossing-keeper-e13207), CC BY 4.0 | 2026-12-31 |
+| [Crossing Keeper's Cottage](https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4) | Polyfork | CC-BY 4.0 | Crossing Keeper's Cottage by Polyfork (https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4), CC BY 4.0 | 2026-12-31 |
+| [Crossroads Herm Pillar](https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6) | Polyfork | CC-BY 4.0 | Crossroads Herm Pillar by Polyfork (https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6), CC BY 4.0 | 2026-12-31 |
 | [Sydney White City Taxi](https://polyfork.dev/asset/sydney-white-city-taxi-aead8d) | Polyfork | CC-BY 4.0 | Sydney White City Taxi by Polyfork (https://polyfork.dev/asset/sydney-white-city-taxi-aead8d), CC BY 4.0 | 2026-12-31 |
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | Polyfork | CC-BY 4.0 | Three-Toed Sloth by Polyfork (https://polyfork.dev/asset/three-toed-sloth-875c9f), CC BY 4.0 | 2026-12-31 |
 | [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | Polyfork | CC-BY 4.0 | Acai Palm by Polyfork (https://polyfork.dev/asset/acai-palm-1c62db), CC BY 4.0 | 2026-12-30 |
