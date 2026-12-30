@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261231-04 자동 수집 등록 (3팩, 2026-12-31 04:26 KST)
+
+- 팩: Chambered nautilus (slug chambered-nautilus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chambered-nautilus-base
+- 저장: assets-3d-polyfork chambered-nautilus/chambered-nautilus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6702→6705, 기존 행 불변 확인
+- 팩: Sydney White City Taxi (slug sydney-white-city-taxi), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sydney-white-city-taxi-aead8d
+- 저장: assets-3d-polyfork sydney-white-city-taxi/sydney-white-city-taxi.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6702→6705, 기존 행 불변 확인
+- 팩: Three-Toed Sloth (slug three-toed-sloth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/three-toed-sloth-875c9f
+- 저장: assets-3d-polyfork three-toed-sloth/three-toed-sloth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6702→6705, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261230-20 자동 수집 등록 (3팩, 2026-12-30 20:47 KST)
 
 - 팩: Istanbul tea carrier (slug istanbul-tea-carrier), 라이선스: CC-BY 4.0, 제작자: Polyfork

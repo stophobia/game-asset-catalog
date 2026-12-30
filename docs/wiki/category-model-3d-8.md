@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0a5129b582c3422f877099dfd8b4829dd74fe5c8`
+> generated from `catalog.csv@97dc204bd98c2fdd7ac94f9106d437b409a4d192`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4944개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4947개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4944개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4947개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Floor Tiles 06 (Texture)](https://polyhaven.com/a/floor_tiles_06) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-floor_tiles_06-v1/polyhaven-floor_tiles_06.zip) | 2026-12-16 |
+| [Poly Haven Floor Tiles 08 (Texture)](https://polyhaven.com/a/floor_tiles_08) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-floor_tiles_08-v1/polyhaven-floor_tiles_08.zip) | 2026-12-16 |
+| [Poly Haven Floor Tiles 09 (Texture)](https://polyhaven.com/a/floor_tiles_09) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-floor_tiles_09-v1/polyhaven-floor_tiles_09.zip) | 2026-12-16 |
 | [Poly Haven Floral Jacquard (Texture)](https://polyhaven.com/a/floral_jacquard) | `model-3d` | colormass, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-floral_jacquard-v1/polyhaven-floral_jacquard.zip) | 2026-12-16 |
 | [Poly Haven Flour (Texture)](https://polyhaven.com/a/flour) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-flour-v1/polyhaven-flour.zip) | 2026-12-16 |
 | [Poly Haven Flower Scattered Asphalt (Texture)](https://polyhaven.com/a/flower_scattered_asphalt) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-flower_scattered_asphalt-v1/polyhaven-flower_scattered_asphalt.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Rusty Metal Sheet (Texture)](https://polyhaven.com/a/rusty_metal_sheet) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rusty_metal_sheet-v1/polyhaven-rusty_metal_sheet.zip) | 2026-12-16 |
 | [Poly Haven Rusty Metal Shutter (Texture)](https://polyhaven.com/a/rusty_metal_shutter) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rusty_metal_shutter-v1/polyhaven-rusty_metal_shutter.zip) | 2026-12-16 |
 | [Poly Haven Rusty Painted Metal (Texture)](https://polyhaven.com/a/rusty_painted_metal) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rusty_painted_metal-v1/polyhaven-rusty_painted_metal.zip) | 2026-12-16 |
-| [Poly Haven Sakura Bark (Texture)](https://polyhaven.com/a/sakura_bark) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-sakura_bark-v1/polyhaven-sakura_bark.zip) | 2026-12-16 |
-| [Poly Haven Sand 01 (Texture)](https://polyhaven.com/a/sand_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-sand_01-v1/polyhaven-sand_01.zip) | 2026-12-16 |
-| [Poly Haven Sand 02 (Texture)](https://polyhaven.com/a/sand_02) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-sand_02-v1/polyhaven-sand_02.zip) | 2026-12-16 |

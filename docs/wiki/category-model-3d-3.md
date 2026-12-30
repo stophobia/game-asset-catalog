@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0a5129b582c3422f877099dfd8b4829dd74fe5c8`
+> generated from `catalog.csv@97dc204bd98c2fdd7ac94f9106d437b409a4d192`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4944개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4947개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽** · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4944개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4947개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Boxy Delivery Van](https://polyfork.dev/asset/boxy-delivery-van-a3ceae) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boxy-delivery-van/boxy-delivery-van.zip) | 2026-12-21 |
+| [Boxy-sedan-70s](https://polyfork.dev/asset/boxy-sedan-70s-7d55f7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boxy-sedan-70s/boxy-sedan-70s.zip) | 2026-12-21 |
+| [Brachiosaurus](https://polyfork.dev/asset/brachiosaurus-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brachiosaurus/brachiosaurus.zip) | 2026-12-21 |
 | [Bracket Fungus Log](https://polyfork.dev/asset/bracket-fungus-log-2deef4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bracket-fungus-log/bracket-fungus-log.zip) | 2026-12-21 |
 | [Brain Coral Head](https://polyfork.dev/asset/brain-coral-head-7db21a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brain-coral-head/brain-coral-head.zip) | 2026-12-21 |
 | [Brake Coach](https://polyfork.dev/asset/brake-coach-f83456) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brake-coach/brake-coach.zip) | 2026-12-21 |
@@ -414,6 +417,3 @@
 | [Alpine ibex](https://polyfork.dev/asset/alpine-ibex-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alpine-ibex/alpine-ibex.zip) | 2026-12-18 |
 | [Altar Figurine](https://polyfork.dev/asset/altar-figurine-908964) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/altar-figurine/altar-figurine.zip) | 2026-12-18 |
 | [Aluminium Telephone Booth](https://polyfork.dev/asset/aluminium-telephone-booth-13d41c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aluminium-telephone-booth/aluminium-telephone-booth.zip) | 2026-12-18 |
-| [Amber Lump](https://polyfork.dev/asset/amber-lump-f3a85d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amber-lump/amber-lump.zip) | 2026-12-18 |
-| [Amber-Eyed Root Colossus](https://polyfork.dev/asset/root-colossus-2b995e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amber-eyed-root-colossus/amber-eyed-root-colossus.zip) | 2026-12-18 |
-| [Ambulance Bay Hatching Decal](https://polyfork.dev/asset/ambulance-bay-hatching-decal-106ff2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ambulance-bay-hatching-decal/ambulance-bay-hatching-decal.zip) | 2026-12-18 |
