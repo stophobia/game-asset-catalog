@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b02b6a576b9ac36f05200f23bff363b23fac45ac`
+> generated from `catalog.csv@fb0797c1a03fdb87a3715bbc81c8ae7c9a6bc055`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6664개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6699개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 1740 | 1740 | 예 |
+| cc-by | CC-BY | 1775 | 1775 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 1593 |
+| CC-BY 4.0 | cc-by | O | 1628 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,14 +59,49 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1883개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1918개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | Polyfork | CC-BY 4.0 | Acai Palm by Polyfork (https://polyfork.dev/asset/acai-palm-1c62db), CC BY 4.0 | 2026-12-30 |
+| [African Violet](https://polyfork.dev/asset/african-violet-a01c73) | Polyfork | CC-BY 4.0 | African Violet by Polyfork (https://polyfork.dev/asset/african-violet-a01c73), CC BY 4.0 | 2026-12-30 |
+| [Aloe Vera](https://polyfork.dev/asset/aloe-vera-b6b561) | Polyfork | CC-BY 4.0 | Aloe Vera by Polyfork (https://polyfork.dev/asset/aloe-vera-b6b561), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam Bakfiets Cargo Bike](https://polyfork.dev/asset/amsterdam-bakfiets-cargo-bike-2e7a88) | Polyfork | CC-BY 4.0 | Amsterdam Bakfiets Cargo Bike by Polyfork (https://polyfork.dev/asset/amsterdam-bakfiets-cargo-bike-2e7a88), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam Canal Tour Boat](https://polyfork.dev/asset/amsterdam-canal-tour-boat-96612d) | Polyfork | CC-BY 4.0 | Amsterdam Canal Tour Boat by Polyfork (https://polyfork.dev/asset/amsterdam-canal-tour-boat-96612d), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam Crown Canal Lamp](https://polyfork.dev/asset/amsterdam-crown-canal-lamp-ba4787) | Polyfork | CC-BY 4.0 | Amsterdam Crown Canal Lamp by Polyfork (https://polyfork.dev/asset/amsterdam-crown-canal-lamp-ba4787), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam House-Front Bench](https://polyfork.dev/asset/amsterdam-house-front-bench-fe0cbc) | Polyfork | CC-BY 4.0 | Amsterdam House-Front Bench by Polyfork (https://polyfork.dev/asset/amsterdam-house-front-bench-fe0cbc), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam man in a canvas jacket](https://polyfork.dev/asset/amsterdam-man-in-a-canvas-jacket-base) | Polyfork | CC-BY 4.0 | Amsterdam man in a canvas jacket by Polyfork (https://polyfork.dev/asset/amsterdam-man-in-a-canvas-jacket-base), CC BY 4.0 | 2026-12-30 |
 | [Amsterdam New-Build Waterfront Flats](https://polyfork.dev/asset/amsterdam-new-build-waterfront-1a1f7a) | Polyfork | CC-BY 4.0 | Amsterdam New-Build Waterfront Flats by Polyfork (https://polyfork.dev/asset/amsterdam-new-build-waterfront-1a1f7a), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam School Housing Block](https://polyfork.dev/asset/amsterdam-school-housing-block-035c83) | Polyfork | CC-BY 4.0 | Amsterdam School Housing Block by Polyfork (https://polyfork.dev/asset/amsterdam-school-housing-block-035c83), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam Street Name Sign](https://polyfork.dev/asset/amsterdam-street-name-sign-49ae49) | Polyfork | CC-BY 4.0 | Amsterdam Street Name Sign by Polyfork (https://polyfork.dev/asset/amsterdam-street-name-sign-49ae49), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam Tram and Bus Stop Shelter](https://polyfork.dev/asset/amsterdam-tram-and-bus-a84b9d) | Polyfork | CC-BY 4.0 | Amsterdam Tram and Bus Stop Shelter by Polyfork (https://polyfork.dev/asset/amsterdam-tram-and-bus-a84b9d), CC BY 4.0 | 2026-12-30 |
+| [Amsterdam woman in a raincoat](https://polyfork.dev/asset/amsterdam-woman-in-a-raincoat-base) | Polyfork | CC-BY 4.0 | Amsterdam woman in a raincoat by Polyfork (https://polyfork.dev/asset/amsterdam-woman-in-a-raincoat-base), CC BY 4.0 | 2026-12-30 |
 | [Amsterdammertje Bollard](https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2) | Polyfork | CC-BY 4.0 | Amsterdammertje Bollard by Polyfork (https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2), CC BY 4.0 | 2026-12-30 |
+| [Atlantean Dwelling](https://polyfork.dev/asset/atlantean-dwelling-28f0ad) | Polyfork | CC-BY 4.0 | Atlantean Dwelling by Polyfork (https://polyfork.dev/asset/atlantean-dwelling-28f0ad), CC BY 4.0 | 2026-12-30 |
+| [Atlantean Galley Wreck](https://polyfork.dev/asset/atlantean-galley-wreck-126f07) | Polyfork | CC-BY 4.0 | Atlantean Galley Wreck by Polyfork (https://polyfork.dev/asset/atlantean-galley-wreck-126f07), CC BY 4.0 | 2026-12-30 |
+| [Bamboo Lookout Tower](https://polyfork.dev/asset/bamboo-lookout-tower-338596) | Polyfork | CC-BY 4.0 | Bamboo Lookout Tower by Polyfork (https://polyfork.dev/asset/bamboo-lookout-tower-338596), CC BY 4.0 | 2026-12-30 |
+| [Bamboo Raft](https://polyfork.dev/asset/bamboo-raft-d9b748) | Polyfork | CC-BY 4.0 | Bamboo Raft by Polyfork (https://polyfork.dev/asset/bamboo-raft-d9b748), CC BY 4.0 | 2026-12-30 |
+| [Bank of China Tower, Hong Kong](https://polyfork.dev/asset/bank-of-china-tower-b581e9) | Polyfork | CC-BY 4.0 | Bank of China Tower, Hong Kong by Polyfork (https://polyfork.dev/asset/bank-of-china-tower-b581e9), CC BY 4.0 | 2026-12-30 |
+| [Berlin Bus and Tram Stop Sign](https://polyfork.dev/asset/berlin-bus-and-tram-aa261c) | Polyfork | CC-BY 4.0 | Berlin Bus and Tram Stop Sign by Polyfork (https://polyfork.dev/asset/berlin-bus-and-tram-aa261c), CC BY 4.0 | 2026-12-30 |
+| [Berlin Norway Maple Street Tree](https://polyfork.dev/asset/berlin-norway-maple-street-dccd72) | Polyfork | CC-BY 4.0 | Berlin Norway Maple Street Tree by Polyfork (https://polyfork.dev/asset/berlin-norway-maple-street-dccd72), CC BY 4.0 | 2026-12-30 |
+| [Berlin Street Name Sign](https://polyfork.dev/asset/berlin-street-name-sign-6da322) | Polyfork | CC-BY 4.0 | Berlin Street Name Sign by Polyfork (https://polyfork.dev/asset/berlin-street-name-sign-6da322), CC BY 4.0 | 2026-12-30 |
+| [Berlin U-Bahn Stair Entrance](https://polyfork.dev/asset/berlin-u-bahn-stair-078311) | Polyfork | CC-BY 4.0 | Berlin U-Bahn Stair Entrance by Polyfork (https://polyfork.dev/asset/berlin-u-bahn-stair-078311), CC BY 4.0 | 2026-12-30 |
+| [Berlin woman in black with tote bag](https://polyfork.dev/asset/berlin-woman-in-black-with-tote-bag-base) | Polyfork | CC-BY 4.0 | Berlin woman in black with tote bag by Polyfork (https://polyfork.dev/asset/berlin-woman-in-black-with-tote-bag-base), CC BY 4.0 | 2026-12-30 |
+| [Berlin Yellow U-Bahn Train Car](https://polyfork.dev/asset/berlin-yellow-u-bahn-d258c8) | Polyfork | CC-BY 4.0 | Berlin Yellow U-Bahn Train Car by Polyfork (https://polyfork.dev/asset/berlin-yellow-u-bahn-d258c8), CC BY 4.0 | 2026-12-30 |
+| [Black Aeonium](https://polyfork.dev/asset/black-aeonium-266114) | Polyfork | CC-BY 4.0 | Black Aeonium by Polyfork (https://polyfork.dev/asset/black-aeonium-266114), CC BY 4.0 | 2026-12-30 |
 | [Brandenburg Gate, Berlin](https://polyfork.dev/asset/brandenburg-gate-berlin-bca94a) | Polyfork | CC-BY 4.0 | Brandenburg Gate, Berlin by Polyfork (https://polyfork.dev/asset/brandenburg-gate-berlin-bca94a), CC BY 4.0 | 2026-12-30 |
+| [Bromeliad](https://polyfork.dev/asset/bromeliad-1779cb) | Polyfork | CC-BY 4.0 | Bromeliad by Polyfork (https://polyfork.dev/asset/bromeliad-1779cb), CC BY 4.0 | 2026-12-30 |
+| [BT Tower, London](https://polyfork.dev/asset/bt-tower-london-83d00b) | Polyfork | CC-BY 4.0 | BT Tower, London by Polyfork (https://polyfork.dev/asset/bt-tower-london-83d00b), CC BY 4.0 | 2026-12-30 |
+| [Buckingham Palace, London](https://polyfork.dev/asset/buckingham-palace-london-970535) | Polyfork | CC-BY 4.0 | Buckingham Palace, London by Polyfork (https://polyfork.dev/asset/buckingham-palace-london-970535), CC BY 4.0 | 2026-12-30 |
+| [Bunny Ear Cactus](https://polyfork.dev/asset/bunny-ear-cactus-1aa9cf) | Polyfork | CC-BY 4.0 | Bunny Ear Cactus by Polyfork (https://polyfork.dev/asset/bunny-ear-cactus-1aa9cf), CC BY 4.0 | 2026-12-30 |
+| [Cacao Tree](https://polyfork.dev/asset/cacao-tree-064401) | Polyfork | CC-BY 4.0 | Cacao Tree by Polyfork (https://polyfork.dev/asset/cacao-tree-064401), CC BY 4.0 | 2026-12-30 |
+| [Calabash Bailer](https://polyfork.dev/asset/calabash-bailer-893554) | Polyfork | CC-BY 4.0 | Calabash Bailer by Polyfork (https://polyfork.dev/asset/calabash-bailer-893554), CC BY 4.0 | 2026-12-30 |
+| [Calathea](https://polyfork.dev/asset/calathea-73e615) | Polyfork | CC-BY 4.0 | Calathea by Polyfork (https://polyfork.dev/asset/calathea-73e615), CC BY 4.0 | 2026-12-30 |
+| [Canoe Boat Shelter](https://polyfork.dev/asset/canoe-boat-shelter-0c6395) | Polyfork | CC-BY 4.0 | Canoe Boat Shelter by Polyfork (https://polyfork.dev/asset/canoe-boat-shelter-0c6395), CC BY 4.0 | 2026-12-30 |
+| [Canoe Paddle](https://polyfork.dev/asset/canoe-paddle-4c34c1) | Polyfork | CC-BY 4.0 | Canoe Paddle by Polyfork (https://polyfork.dev/asset/canoe-paddle-4c34c1), CC BY 4.0 | 2026-12-30 |
 | [Canoe paddler](https://polyfork.dev/asset/canoe-paddler-base) | Polyfork | CC-BY 4.0 | Canoe paddler by Polyfork (https://polyfork.dev/asset/canoe-paddler-base), CC BY 4.0 | 2026-12-30 |
+| [Canopy Rope Bridge](https://polyfork.dev/asset/canopy-rope-bridge-1c5144) | Polyfork | CC-BY 4.0 | Canopy Rope Bridge by Polyfork (https://polyfork.dev/asset/canopy-rope-bridge-1c5144), CC BY 4.0 | 2026-12-30 |
+| [Carved Log Stool](https://polyfork.dev/asset/carved-log-stool-95f6dc) | Polyfork | CC-BY 4.0 | Carved Log Stool by Polyfork (https://polyfork.dev/asset/carved-log-stool-95f6dc), CC BY 4.0 | 2026-12-30 |
 | [Casa Chorizo Row House](https://polyfork.dev/asset/casa-chorizo-row-house-d4f70f) | Polyfork | CC-BY 4.0 | Casa Chorizo Row House by Polyfork (https://polyfork.dev/asset/casa-chorizo-row-house-d4f70f), CC BY 4.0 | 2026-12-30 |
 | [Cast-Net Fisherman](https://polyfork.dev/asset/cast-net-fisherman-84c45c) | Polyfork | CC-BY 4.0 | Cast-Net Fisherman by Polyfork (https://polyfork.dev/asset/cast-net-fisherman-84c45c), CC BY 4.0 | 2026-12-30 |
 | [Cathedral of Christ the Saviour, Moscow](https://polyfork.dev/asset/cathedral-of-christ-the-b9bdb5) | Polyfork | CC-BY 4.0 | Cathedral of Christ the Saviour, Moscow by Polyfork (https://polyfork.dev/asset/cathedral-of-christ-the-b9bdb5), CC BY 4.0 | 2026-12-30 |
