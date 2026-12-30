@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261230-12 자동 수집 등록 (3팩, 2026-12-30 12:43 KST)
+
+- 팩: Amsterdam New-Build Waterfront Flats (slug amsterdam-new-build-waterfront-flats), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-new-build-waterfront-1a1f7a
+- 저장: assets-3d-polyfork amsterdam-new-build-waterfront-flats/amsterdam-new-build-waterfront-flats.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6661→6664, 기존 행 불변 확인
+- 팩: London White Stucco Portico Townhouse (slug london-white-stucco-portico-townhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/london-white-stucco-portico-a06a7a
+- 저장: assets-3d-polyfork london-white-stucco-portico-townhouse/london-white-stucco-portico-townhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6661→6664, 기존 행 불변 확인
+- 팩: San Francisco Muni Stop Shelter (slug san-francisco-muni-stop-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4
+- 저장: assets-3d-polyfork san-francisco-muni-stop-shelter/san-francisco-muni-stop-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6661→6664, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261230-08 자동 수집 등록 (3팩, 2026-12-30 08:29 KST)
 
 - 팩: Hong Kong New Territories Village House (slug hong-kong-new-territories-village-house), 라이선스: CC-BY 4.0, 제작자: Polyfork

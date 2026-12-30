@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8fa34820cc23343ffc0de58d964a37fcaf177a1c`
+> generated from `catalog.csv@b02b6a576b9ac36f05200f23bff363b23fac45ac`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Amsterdam New-Build Waterfront Flats](https://polyfork.dev/asset/amsterdam-new-build-waterfront-1a1f7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-new-build-waterfront-flats/amsterdam-new-build-waterfront-flats.zip) | 2026-12-30 |
 | [Amsterdammertje Bollard](https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdammertje-bollard/amsterdammertje-bollard.zip) | 2026-12-30 |
 | [Brandenburg Gate, Berlin](https://polyfork.dev/asset/brandenburg-gate-berlin-bca94a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brandenburg-gate-berlin/brandenburg-gate-berlin.zip) | 2026-12-30 |
 | [Canoe paddler](https://polyfork.dev/asset/canoe-paddler-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/canoe-paddler/canoe-paddler.zip) | 2026-12-30 |
@@ -54,6 +55,8 @@
 | [Hong Kong New Territories Village House](https://polyfork.dev/asset/hong-kong-new-territories-007e72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-new-territories-village-house/hong-kong-new-territories-village-house.zip) | 2026-12-30 |
 | [Hong Kong Numbered Street Lamp](https://polyfork.dev/asset/hong-kong-numbered-street-37b479) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-numbered-street-lamp/hong-kong-numbered-street-lamp.zip) | 2026-12-30 |
 | [Hong Kong Pencil Tower](https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-pencil-tower/hong-kong-pencil-tower.zip) | 2026-12-30 |
+| [London White Stucco Portico Townhouse](https://polyfork.dev/asset/london-white-stucco-portico-a06a7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/london-white-stucco-portico-townhouse/london-white-stucco-portico-townhouse.zip) | 2026-12-30 |
+| [San Francisco Muni Stop Shelter](https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/san-francisco-muni-stop-shelter/san-francisco-muni-stop-shelter.zip) | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-leading-lady/1960s-leading-lady.zip) | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip) | 2026-12-29 |
 | [20 Fenchurch Street, the Walkie-Talkie, London](https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/20-fenchurch-street-the-walkie-talkie-london/20-fenchurch-street-the-walkie-talkie-london.zip) | 2026-12-29 |
@@ -110,6 +113,3 @@
 | [Corked Potion Vial](https://polyfork.dev/asset/corked-potion-vial-a6e7e9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corked-potion-vial/corked-potion-vial.zip) | 2026-12-29 |
 | [Corn Cob](https://polyfork.dev/asset/corn-cob-769fd8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corn-cob/corn-cob.zip) | 2026-12-29 |
 | [Corn Crop](https://polyfork.dev/asset/corn-crop-b71f2f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corn-crop/corn-crop.zip) | 2026-12-29 |
-| [Corn Maze Wall Run](https://polyfork.dev/asset/corn-maze-wall-run-22b0da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corn-maze-wall-run/corn-maze-wall-run.zip) | 2026-12-29 |
-| [Corner Botequim Building](https://polyfork.dev/asset/corner-botequim-building-d9b14f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-botequim-building/corner-botequim-building.zip) | 2026-12-29 |
-| [Corner Flag](https://polyfork.dev/asset/corner-flag-0b43b0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-flag/corner-flag.zip) | 2026-12-29 |

@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8fa34820cc23343ffc0de58d964a37fcaf177a1c`
+> generated from `catalog.csv@b02b6a576b9ac36f05200f23bff363b23fac45ac`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4903개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4906개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4903개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4906개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Batak Style House (Textured) - 3DsMax](https://opengameart.org/content/batak-style-house-textured-3dsmax) | `model-3d` | Keiffer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-batak-style-house-textured-3dsmax-v1/oga-batak-style-house-textured-3dsmax.zip) | 2026-12-18 |
+| [Bathroom](https://opengameart.org/content/bathroom) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-bathroom/oga-bathroom.zip) | 2026-12-18 |
+| [Blender](https://opengameart.org/content/blender-1) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-blender-1/oga-blender-1.zip) | 2026-12-18 |
 | [bomb](https://opengameart.org/content/bomb-5) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-bomb-5/oga-bomb-5.zip) | 2026-12-18 |
 | [Breakwater Run](https://polyfork.dev/asset/breakwater-run-cc4a7c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/breakwater-run/breakwater-run.zip) | 2026-12-18 |
 | [Brick Harbour Warehouse](https://polyfork.dev/asset/brick-harbour-warehouse-ff7929) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brick-harbour-warehouse/brick-harbour-warehouse.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Poly Haven Entrance Hall (HDRI)](https://polyhaven.com/a/entrance_hall) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-entrance_hall-v1/polyhaven-entrance_hall.zip) | 2026-12-17 |
 | [Poly Haven Epping Forest 01 (HDRI)](https://polyhaven.com/a/epping_forest_01) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-epping_forest_01-v1/polyhaven-epping_forest_01.zip) | 2026-12-17 |
 | [Poly Haven Epping Forest 02 (HDRI)](https://polyhaven.com/a/epping_forest_02) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-epping_forest_02-v1/polyhaven-epping_forest_02.zip) | 2026-12-17 |
-| [Poly Haven Etzwihl (HDRI)](https://polyhaven.com/a/etzwihl) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-etzwihl-v1/polyhaven-etzwihl.zip) | 2026-12-17 |
-| [Poly Haven Evening Field (HDRI)](https://polyhaven.com/a/evening_field) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-evening_field-v1/polyhaven-evening_field.zip) | 2026-12-17 |
-| [Poly Haven Evening Meadow (HDRI)](https://polyhaven.com/a/evening_meadow) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-evening_meadow-v1/polyhaven-evening_meadow.zip) | 2026-12-17 |
