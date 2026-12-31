@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4b225304a33afeaacb96853ac59756c7b8fca651`
+> generated from `catalog.csv@11a68c169855772b67701709bbdd126d81474f82`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6744개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6747개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 1819 | 1819 | 예 |
+| cc-by | CC-BY | 1822 | 1822 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 1672 |
+| CC-BY 4.0 | cc-by | O | 1675 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1962개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1965개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -99,10 +99,13 @@
 | [Crossing Keeper](https://polyfork.dev/asset/crossing-keeper-e13207) | Polyfork | CC-BY 4.0 | Crossing Keeper by Polyfork (https://polyfork.dev/asset/crossing-keeper-e13207), CC BY 4.0 | 2026-12-31 |
 | [Crossing Keeper's Cottage](https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4) | Polyfork | CC-BY 4.0 | Crossing Keeper's Cottage by Polyfork (https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4), CC BY 4.0 | 2026-12-31 |
 | [Crossroads Herm Pillar](https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6) | Polyfork | CC-BY 4.0 | Crossroads Herm Pillar by Polyfork (https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6), CC BY 4.0 | 2026-12-31 |
+| [Geunjeongjeon, Gyeongbokgung Palace, Seoul](https://polyfork.dev/asset/geunjeongjeon-gyeongbokgung-palace-seoul-227101) | Polyfork | CC-BY 4.0 | Geunjeongjeon, Gyeongbokgung Palace, Seoul by Polyfork (https://polyfork.dev/asset/geunjeongjeon-gyeongbokgung-palace-seoul-227101), CC BY 4.0 | 2026-12-31 |
 | [International Commerce Centre, Hong Kong](https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0) | Polyfork | CC-BY 4.0 | International Commerce Centre, Hong Kong by Polyfork (https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0), CC BY 4.0 | 2026-12-31 |
 | [Istanbul Yellow Taxi](https://polyfork.dev/asset/istanbul-yellow-taxi-775152) | Polyfork | CC-BY 4.0 | Istanbul Yellow Taxi by Polyfork (https://polyfork.dev/asset/istanbul-yellow-taxi-775152), CC BY 4.0 | 2026-12-31 |
 | [One Canada Square, Canary Wharf, London](https://polyfork.dev/asset/one-canada-square-canary-49b75f) | Polyfork | CC-BY 4.0 | One Canada Square, Canary Wharf, London by Polyfork (https://polyfork.dev/asset/one-canada-square-canary-49b75f), CC BY 4.0 | 2026-12-31 |
+| [Seoul Urban Hanok House](https://polyfork.dev/asset/seoul-urban-hanok-house-f0be09) | Polyfork | CC-BY 4.0 | Seoul Urban Hanok House by Polyfork (https://polyfork.dev/asset/seoul-urban-hanok-house-f0be09), CC BY 4.0 | 2026-12-31 |
 | [Sydney White City Taxi](https://polyfork.dev/asset/sydney-white-city-taxi-aead8d) | Polyfork | CC-BY 4.0 | Sydney White City Taxi by Polyfork (https://polyfork.dev/asset/sydney-white-city-taxi-aead8d), CC BY 4.0 | 2026-12-31 |
+| [The Big Buddha of Lantau, Hong Kong](https://polyfork.dev/asset/the-big-buddha-of-dc049e) | Polyfork | CC-BY 4.0 | The Big Buddha of Lantau, Hong Kong by Polyfork (https://polyfork.dev/asset/the-big-buddha-of-dc049e), CC BY 4.0 | 2026-12-31 |
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | Polyfork | CC-BY 4.0 | Three-Toed Sloth by Polyfork (https://polyfork.dev/asset/three-toed-sloth-875c9f), CC BY 4.0 | 2026-12-31 |
 | [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | Polyfork | CC-BY 4.0 | Acai Palm by Polyfork (https://polyfork.dev/asset/acai-palm-1c62db), CC BY 4.0 | 2026-12-30 |
 | [African Violet](https://polyfork.dev/asset/african-violet-a01c73) | Polyfork | CC-BY 4.0 | African Violet by Polyfork (https://polyfork.dev/asset/african-violet-a01c73), CC BY 4.0 | 2026-12-30 |

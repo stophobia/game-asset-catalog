@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4b225304a33afeaacb96853ac59756c7b8fca651`
+> generated from `catalog.csv@11a68c169855772b67701709bbdd126d81474f82`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4985개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4988개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽** · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4985개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4988개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Campfire](https://polyfork.dev/asset/campfire-4390aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire/campfire.zip) | 2026-12-22 |
+| [Campfire Cook Tripod](https://polyfork.dev/asset/campfire-cook-tripod-d95a1e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire-cook-tripod/campfire-cook-tripod.zip) | 2026-12-22 |
+| [Campfire Cooking Grate](https://polyfork.dev/asset/campfire-cooking-grate-884d56) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire-cooking-grate/campfire-cooking-grate.zip) | 2026-12-22 |
 | [Campfire Parent](https://polyfork.dev/asset/campfire-parent-b1c0d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campfire-parent/campfire-parent.zip) | 2026-12-22 |
 | [Campground & Lake Terrain](https://polyfork.dev/asset/campground-lake-terrain-b5f899) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-lake-terrain/campground-lake-terrain.zip) | 2026-12-22 |
 | [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | `model-3d` | Zelkami | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cryptoclidus/sketchfab-cryptoclidus.zip) | 2026-12-22 |
@@ -414,6 +417,3 @@
 | [Adobe Tapia Wall Run](https://polyfork.dev/asset/adobe-tapia-wall-run-074dd5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-tapia-wall-run/adobe-tapia-wall-run.zip) | 2026-12-18 |
 | [Adventurer's Backpack](https://polyfork.dev/asset/adventurer-s-backpack-b1365c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adventurer-s-backpack/adventurer-s-backpack.zip) | 2026-12-18 |
 | [Advertising Hoarding Run](https://polyfork.dev/asset/advertising-hoarding-run-efe4bc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/advertising-hoarding-run/advertising-hoarding-run.zip) | 2026-12-18 |
-| [Agave](https://polyfork.dev/asset/agave-faf53a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agave/agave.zip) | 2026-12-18 |
-| [Agile Starfighter](https://polyfork.dev/asset/agile-starfighter-89805f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agile-starfighter/agile-starfighter.zip) | 2026-12-18 |
-| [Agility Bag Set](https://polyfork.dev/asset/agility-bag-set-e25fcd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agility-bag-set/agility-bag-set.zip) | 2026-12-18 |

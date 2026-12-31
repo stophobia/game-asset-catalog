@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261231-16 자동 수집 등록 (3팩, 2026-12-31 16:22 KST)
+
+- 팩: Geunjeongjeon, Gyeongbokgung Palace, Seoul (slug geunjeongjeon-gyeongbokgung-palace-seoul), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/geunjeongjeon-gyeongbokgung-palace-seoul-227101
+- 저장: assets-3d-polyfork geunjeongjeon-gyeongbokgung-palace-seoul/geunjeongjeon-gyeongbokgung-palace-seoul.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6744→6747, 기존 행 불변 확인
+- 팩: Seoul Urban Hanok House (slug seoul-urban-hanok-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/seoul-urban-hanok-house-f0be09
+- 저장: assets-3d-polyfork seoul-urban-hanok-house/seoul-urban-hanok-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6744→6747, 기존 행 불변 확인
+- 팩: The Big Buddha of Lantau, Hong Kong (slug the-big-buddha-of-lantau-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/the-big-buddha-of-dc049e
+- 저장: assets-3d-polyfork the-big-buddha-of-lantau-hong-kong/the-big-buddha-of-lantau-hong-kong.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6744→6747, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261231-09 자동 수집 등록 (3팩, 2026-12-31 09:39 KST)
 
 - 팩: International Commerce Centre, Hong Kong (slug international-commerce-centre-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
