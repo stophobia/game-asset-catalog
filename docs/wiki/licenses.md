@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5695615d179ae0b5f96f747e6b8c02bd391270b9`
+> generated from `catalog.csv@a0eb05aec0926a662d4b618ecce0649b77a4ca1e`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6785개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6823개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 1860 | 1860 | 예 |
+| cc-by | CC-BY | 1898 | 1898 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 1713 |
+| CC-BY 4.0 | cc-by | O | 1751 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,13 +59,51 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 2003개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 2041개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Barcelona man with a market bag](https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base) | Polyfork | CC-BY 4.0 | Barcelona man with a market bag by Polyfork (https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Old Town Narrow House with Shop](https://polyfork.dev/asset/barcelona-old-town-narrow-176f84) | Polyfork | CC-BY 4.0 | Barcelona Old Town Narrow House with Shop by Polyfork (https://polyfork.dev/asset/barcelona-old-town-narrow-176f84), CC BY 4.0 | 2027-01-01 |
 | [Barcelona Romantic Slatted Bench](https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe) | Polyfork | CC-BY 4.0 | Barcelona Romantic Slatted Bench by Polyfork (https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe), CC BY 4.0 | 2027-01-01 |
+| [Crown (a4a427)](https://polyfork.dev/asset/crown-a4a427) | Polyfork | CC-BY 4.0 | Crown by Polyfork (https://polyfork.dev/asset/crown-a4a427), CC BY 4.0 | 2027-01-01 |
+| [Cruiser and Longboard](https://polyfork.dev/asset/cruiser-and-longboard-b3d081) | Polyfork | CC-BY 4.0 | Cruiser and Longboard by Polyfork (https://polyfork.dev/asset/cruiser-and-longboard-b3d081), CC BY 4.0 | 2027-01-01 |
+| [Crying Mask](https://polyfork.dev/asset/crying-mask-a47fcb) | Polyfork | CC-BY 4.0 | Crying Mask by Polyfork (https://polyfork.dev/asset/crying-mask-a47fcb), CC BY 4.0 | 2027-01-01 |
+| [Crypt Flagstone Floor](https://polyfork.dev/asset/crypt-flagstone-floor-b86b1a) | Polyfork | CC-BY 4.0 | Crypt Flagstone Floor by Polyfork (https://polyfork.dev/asset/crypt-flagstone-floor-b86b1a), CC BY 4.0 | 2027-01-01 |
+| [Crypt Grave Markers](https://polyfork.dev/asset/crypt-grave-markers-8fd1ef) | Polyfork | CC-BY 4.0 | Crypt Grave Markers by Polyfork (https://polyfork.dev/asset/crypt-grave-markers-8fd1ef), CC BY 4.0 | 2027-01-01 |
+| [Crypt Well Head](https://polyfork.dev/asset/crypt-well-head-d368f3) | Polyfork | CC-BY 4.0 | Crypt Well Head by Polyfork (https://polyfork.dev/asset/crypt-well-head-d368f3), CC BY 4.0 | 2027-01-01 |
+| [Crystal Chandelier](https://polyfork.dev/asset/crystal-chandelier-55d279) | Polyfork | CC-BY 4.0 | Crystal Chandelier by Polyfork (https://polyfork.dev/asset/crystal-chandelier-55d279), CC BY 4.0 | 2027-01-01 |
+| [Crystal Cluster](https://polyfork.dev/asset/crystal-cluster-624138) | Polyfork | CC-BY 4.0 | Crystal Cluster by Polyfork (https://polyfork.dev/asset/crystal-cluster-624138), CC BY 4.0 | 2027-01-01 |
+| [Crystal Cluster (78f2d7)](https://polyfork.dev/asset/crystal-cluster-78f2d7) | Polyfork | CC-BY 4.0 | Crystal Cluster by Polyfork (https://polyfork.dev/asset/crystal-cluster-78f2d7), CC BY 4.0 | 2027-01-01 |
+| [Crystal dragon](https://polyfork.dev/asset/crystal-dragon-base) | Polyfork | CC-BY 4.0 | Crystal dragon by Polyfork (https://polyfork.dev/asset/crystal-dragon-base), CC BY 4.0 | 2027-01-01 |
+| [Crystal dragonling](https://polyfork.dev/asset/crystal-dragonling-base) | Polyfork | CC-BY 4.0 | Crystal dragonling by Polyfork (https://polyfork.dev/asset/crystal-dragonling-base), CC BY 4.0 | 2027-01-01 |
+| [Crystal Sceptre](https://polyfork.dev/asset/crystal-sceptre-3cd2c1) | Polyfork | CC-BY 4.0 | Crystal Sceptre by Polyfork (https://polyfork.dev/asset/crystal-sceptre-3cd2c1), CC BY 4.0 | 2027-01-01 |
+| [Crystal Shard](https://polyfork.dev/asset/crystal-shard-9e0a83) | Polyfork | CC-BY 4.0 | Crystal Shard by Polyfork (https://polyfork.dev/asset/crystal-shard-9e0a83), CC BY 4.0 | 2027-01-01 |
+| [Crystal Spire Tower](https://polyfork.dev/asset/crystal-spire-tower-5da467) | Polyfork | CC-BY 4.0 | Crystal Spire Tower by Polyfork (https://polyfork.dev/asset/crystal-spire-tower-5da467), CC BY 4.0 | 2027-01-01 |
+| [Crystal Wall Sconce](https://polyfork.dev/asset/crystal-wall-sconce-f2e5d1) | Polyfork | CC-BY 4.0 | Crystal Wall Sconce by Polyfork (https://polyfork.dev/asset/crystal-wall-sconce-f2e5d1), CC BY 4.0 | 2027-01-01 |
+| [Crystal-Antlered Spectral Stag](https://polyfork.dev/asset/spectral-stag-d19dc1) | Polyfork | CC-BY 4.0 | Crystal-Antlered Spectral Stag by Polyfork (https://polyfork.dev/asset/spectral-stag-d19dc1), CC BY 4.0 | 2027-01-01 |
+| [Crystal-Veined Slab](https://polyfork.dev/asset/crystal-veined-slab-375a56) | Polyfork | CC-BY 4.0 | Crystal-Veined Slab by Polyfork (https://polyfork.dev/asset/crystal-veined-slab-375a56), CC BY 4.0 | 2027-01-01 |
+| [CT Scanner Gantry](https://polyfork.dev/asset/ct-scanner-gantry-2032b8) | Polyfork | CC-BY 4.0 | CT Scanner Gantry by Polyfork (https://polyfork.dev/asset/ct-scanner-gantry-2032b8), CC BY 4.0 | 2027-01-01 |
+| [Cube](https://polyfork.dev/asset/cube-1565ea) | Polyfork | CC-BY 4.0 | Cube by Polyfork (https://polyfork.dev/asset/cube-1565ea), CC BY 4.0 | 2027-01-01 |
+| [Cube House Module](https://polyfork.dev/asset/cube-house-module-a9b8e8) | Polyfork | CC-BY 4.0 | Cube House Module by Polyfork (https://polyfork.dev/asset/cube-house-module-a9b8e8), CC BY 4.0 | 2027-01-01 |
+| [Cueca Handkerchief](https://polyfork.dev/asset/cueca-handkerchief-8a9e28) | Polyfork | CC-BY 4.0 | Cueca Handkerchief by Polyfork (https://polyfork.dev/asset/cueca-handkerchief-8a9e28), CC BY 4.0 | 2027-01-01 |
+| [Cueca Musician](https://polyfork.dev/asset/cueca-musician-d71a2e) | Polyfork | CC-BY 4.0 | Cueca Musician by Polyfork (https://polyfork.dev/asset/cueca-musician-d71a2e), CC BY 4.0 | 2027-01-01 |
+| [Cult Statue of the Goddess of Wisdom](https://polyfork.dev/asset/cult-statue-of-the-e6dab1) | Polyfork | CC-BY 4.0 | Cult Statue of the Goddess of Wisdom by Polyfork (https://polyfork.dev/asset/cult-statue-of-the-e6dab1), CC BY 4.0 | 2027-01-01 |
+| [Cupcake](https://polyfork.dev/asset/cupcake-827a79) | Polyfork | CC-BY 4.0 | Cupcake by Polyfork (https://polyfork.dev/asset/cupcake-827a79), CC BY 4.0 | 2027-01-01 |
+| [Curb Strip](https://polyfork.dev/asset/curb-strip-28e992) | Polyfork | CC-BY 4.0 | Curb Strip by Polyfork (https://polyfork.dev/asset/curb-strip-28e992), CC BY 4.0 | 2027-01-01 |
+| [Curbside Dining Shed](https://polyfork.dev/asset/curbside-dining-shed-606329) | Polyfork | CC-BY 4.0 | Curbside Dining Shed by Polyfork (https://polyfork.dev/asset/curbside-dining-shed-606329), CC BY 4.0 | 2027-01-01 |
+| [Curbside Mailbox](https://polyfork.dev/asset/curbside-mailbox-0e0736) | Polyfork | CC-BY 4.0 | Curbside Mailbox by Polyfork (https://polyfork.dev/asset/curbside-mailbox-0e0736), CC BY 4.0 | 2027-01-01 |
+| [Curtain Panel](https://polyfork.dev/asset/curtain-panel-ee2ed9) | Polyfork | CC-BY 4.0 | Curtain Panel by Polyfork (https://polyfork.dev/asset/curtain-panel-ee2ed9), CC BY 4.0 | 2027-01-01 |
+| [Curtain Wall Facade Bay](https://polyfork.dev/asset/curtain-wall-facade-bay-37ca55) | Polyfork | CC-BY 4.0 | Curtain Wall Facade Bay by Polyfork (https://polyfork.dev/asset/curtain-wall-facade-bay-37ca55), CC BY 4.0 | 2027-01-01 |
+| [Curved Panel](https://polyfork.dev/asset/curved-panel-97d28a) | Polyfork | CC-BY 4.0 | Curved Panel by Polyfork (https://polyfork.dev/asset/curved-panel-97d28a), CC BY 4.0 | 2027-01-01 |
+| [Curved Track](https://polyfork.dev/asset/curved-track-819ec6) | Polyfork | CC-BY 4.0 | Curved Track by Polyfork (https://polyfork.dev/asset/curved-track-819ec6), CC BY 4.0 | 2027-01-01 |
+| [Cushion](https://polyfork.dev/asset/cushion-121479) | Polyfork | CC-BY 4.0 | Cushion by Polyfork (https://polyfork.dev/asset/cushion-121479), CC BY 4.0 | 2027-01-01 |
+| [Cut Amethyst](https://polyfork.dev/asset/cut-amethyst-494337) | Polyfork | CC-BY 4.0 | Cut Amethyst by Polyfork (https://polyfork.dev/asset/cut-amethyst-494337), CC BY 4.0 | 2027-01-01 |
+| [Cut Diamond](https://polyfork.dev/asset/cut-diamond-1fd38b) | Polyfork | CC-BY 4.0 | Cut Diamond by Polyfork (https://polyfork.dev/asset/cut-diamond-1fd38b), CC BY 4.0 | 2027-01-01 |
+| [Cut Emerald](https://polyfork.dev/asset/cut-emerald-74d180) | Polyfork | CC-BY 4.0 | Cut Emerald by Polyfork (https://polyfork.dev/asset/cut-emerald-74d180), CC BY 4.0 | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | Polyfork | CC-BY 4.0 | Postwar Intensivo Flats over Shops, Rome by Polyfork (https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60), CC BY 4.0 | 2027-01-01 |
+| [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | Polyfork | CC-BY 4.0 | Singapore HDB Shops with Flats Above by Polyfork (https://polyfork.dev/asset/singapore-hdb-shops-with-018d07), CC BY 4.0 | 2027-01-01 |
+| [Trastevere House with Trattoria, Rome](https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9) | Polyfork | CC-BY 4.0 | Trastevere House with Trattoria, Rome by Polyfork (https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9), CC BY 4.0 | 2027-01-01 |
 | [Alcatraz Prison and Lighthouse, San Francisco](https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5) | Polyfork | CC-BY 4.0 | Alcatraz Prison and Lighthouse, San Francisco by Polyfork (https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5), CC BY 4.0 | 2026-12-31 |
 | [Alocasia Polly](https://polyfork.dev/asset/alocasia-polly-98dfec) | Polyfork | CC-BY 4.0 | Alocasia Polly by Polyfork (https://polyfork.dev/asset/alocasia-polly-98dfec), CC BY 4.0 | 2026-12-31 |
 | [Amaryllis](https://polyfork.dev/asset/amaryllis-ef3934) | Polyfork | CC-BY 4.0 | Amaryllis by Polyfork (https://polyfork.dev/asset/amaryllis-ef3934), CC BY 4.0 | 2026-12-31 |
