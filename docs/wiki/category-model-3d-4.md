@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cdb198d9b3bbce3234ab68e90ef2b1d27f58d00e`
+> generated from `catalog.csv@5695615d179ae0b5f96f747e6b8c02bd391270b9`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5023개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5026개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5023개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5026개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Chapultepec Castle, Mexico City](https://polyfork.dev/asset/hilltop-neoclassical-palace-with-e10ca4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chapultepec-castle-mexico-city/chapultepec-castle-mexico-city.zip) | 2026-12-19 |
+| [Custom House, The Bund, Shanghai](https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/custom-house-the-bund-shanghai/custom-house-the-bund-shanghai.zip) | 2026-12-19 |
+| [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fear-light-cluster/fear-light-cluster.zip) | 2026-12-19 |
 | [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fragmented-face-sculpture/fragmented-face-sculpture.zip) | 2026-12-19 |
 | [Metropolitan Cathedral, Mexico City](https://polyfork.dev/asset/baroque-twin-tower-stone-1f2098) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/metropolitan-cathedral-mexico-city/metropolitan-cathedral-mexico-city.zip) | 2026-12-19 |
 | [Metropolitan Cathedral, Santiago](https://polyfork.dev/asset/neoclassical-grey-ashlar-twin-9dbb79) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/metropolitan-cathedral-santiago/metropolitan-cathedral-santiago.zip) | 2026-12-19 |
@@ -414,6 +417,3 @@
 | [Basket](https://opengameart.org/content/basket) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-basket-v1/oga-basket.zip) | 2026-12-17 |
 | [Bee](https://opengameart.org/content/bee-0) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-bee-0/oga-bee-0.zip) | 2026-12-17 |
 | [bowl with meat](https://opengameart.org/content/bowl-with-meat) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-bowl-with-meat/oga-bowl-with-meat.zip) | 2026-12-17 |
-| [Buildings pack 2](https://opengameart.org/content/buildings-pack-2) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-2-v1/oga-buildings-pack-2.zip) | 2026-12-17 |
-| [Buildings pack 3](https://opengameart.org/content/buildings-pack-3) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-3-v1/oga-buildings-pack-3.zip) | 2026-12-17 |
-| [Buildings pack 4](https://opengameart.org/content/buildings-pack-4) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-4-v1/oga-buildings-pack-4.zip) | 2026-12-17 |

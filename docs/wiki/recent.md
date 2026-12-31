@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cdb198d9b3bbce3234ab68e90ef2b1d27f58d00e`
+> generated from `catalog.csv@5695615d179ae0b5f96f747e6b8c02bd391270b9`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Barcelona man with a market bag](https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-man-with-a-market-bag/barcelona-man-with-a-market-bag.zip) | 2027-01-01 |
+| [Barcelona Romantic Slatted Bench](https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-romantic-slatted-bench/barcelona-romantic-slatted-bench.zip) | 2027-01-01 |
+| [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip) | 2027-01-01 |
 | [Alcatraz Prison and Lighthouse, San Francisco](https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alcatraz-prison-and-lighthouse-san-francisco/alcatraz-prison-and-lighthouse-san-francisco.zip) | 2026-12-31 |
 | [Alocasia Polly](https://polyfork.dev/asset/alocasia-polly-98dfec) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alocasia-polly/alocasia-polly.zip) | 2026-12-31 |
 | [Amaryllis](https://polyfork.dev/asset/amaryllis-ef3934) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amaryllis/amaryllis.zip) | 2026-12-31 |
@@ -110,6 +113,3 @@
 | [Atlantean Dwelling](https://polyfork.dev/asset/atlantean-dwelling-28f0ad) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-dwelling/atlantean-dwelling.zip) | 2026-12-30 |
 | [Atlantean Galley Wreck](https://polyfork.dev/asset/atlantean-galley-wreck-126f07) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-galley-wreck/atlantean-galley-wreck.zip) | 2026-12-30 |
 | [Bamboo Lookout Tower](https://polyfork.dev/asset/bamboo-lookout-tower-338596) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bamboo-lookout-tower/bamboo-lookout-tower.zip) | 2026-12-30 |
-| [Bamboo Raft](https://polyfork.dev/asset/bamboo-raft-d9b748) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bamboo-raft/bamboo-raft.zip) | 2026-12-30 |
-| [Bank of China Tower, Hong Kong](https://polyfork.dev/asset/bank-of-china-tower-b581e9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bank-of-china-tower-hong-kong/bank-of-china-tower-hong-kong.zip) | 2026-12-30 |
-| [Berlin Bus and Tram Stop Sign](https://polyfork.dev/asset/berlin-bus-and-tram-aa261c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-bus-and-tram-stop-sign/berlin-bus-and-tram-stop-sign.zip) | 2026-12-30 |
