@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@11a68c169855772b67701709bbdd126d81474f82`
+> generated from `catalog.csv@cdb198d9b3bbce3234ab68e90ef2b1d27f58d00e`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6747개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6782개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 1822 | 1822 | 예 |
+| cc-by | CC-BY | 1857 | 1857 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 1675 |
+| CC-BY 4.0 | cc-by | O | 1710 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,10 +59,30 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1965개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 2000개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Alcatraz Prison and Lighthouse, San Francisco](https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5) | Polyfork | CC-BY 4.0 | Alcatraz Prison and Lighthouse, San Francisco by Polyfork (https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5), CC BY 4.0 | 2026-12-31 |
+| [Alocasia Polly](https://polyfork.dev/asset/alocasia-polly-98dfec) | Polyfork | CC-BY 4.0 | Alocasia Polly by Polyfork (https://polyfork.dev/asset/alocasia-polly-98dfec), CC BY 4.0 | 2026-12-31 |
+| [Amaryllis](https://polyfork.dev/asset/amaryllis-ef3934) | Polyfork | CC-BY 4.0 | Amaryllis by Polyfork (https://polyfork.dev/asset/amaryllis-ef3934), CC BY 4.0 | 2026-12-31 |
+| [Amsterdam Black Taxi](https://polyfork.dev/asset/amsterdam-black-taxi-4483ef) | Polyfork | CC-BY 4.0 | Amsterdam Black Taxi by Polyfork (https://polyfork.dev/asset/amsterdam-black-taxi-4483ef), CC BY 4.0 | 2026-12-31 |
+| [Amsterdam Blue-and-White City Tram](https://polyfork.dev/asset/amsterdam-blue-and-white-009659) | Polyfork | CC-BY 4.0 | Amsterdam Blue-and-White City Tram by Polyfork (https://polyfork.dev/asset/amsterdam-blue-and-white-009659), CC BY 4.0 | 2026-12-31 |
+| [Amsterdam Brown Café Corner House](https://polyfork.dev/asset/amsterdam-brown-caf-corner-5ee5c3) | Polyfork | CC-BY 4.0 | Amsterdam Brown Café Corner House by Polyfork (https://polyfork.dev/asset/amsterdam-brown-caf-corner-5ee5c3), CC BY 4.0 | 2026-12-31 |
+| [Amsterdam Canal Elm](https://polyfork.dev/asset/amsterdam-canal-elm-1f8405) | Polyfork | CC-BY 4.0 | Amsterdam Canal Elm by Polyfork (https://polyfork.dev/asset/amsterdam-canal-elm-1f8405), CC BY 4.0 | 2026-12-31 |
+| [Amsterdam Electric City Bus](https://polyfork.dev/asset/amsterdam-electric-city-bus-d3fa94) | Polyfork | CC-BY 4.0 | Amsterdam Electric City Bus by Polyfork (https://polyfork.dev/asset/amsterdam-electric-city-bus-d3fa94), CC BY 4.0 | 2026-12-31 |
+| [Amsterdam Herring Stand](https://polyfork.dev/asset/amsterdam-herring-stand-854abe) | Polyfork | CC-BY 4.0 | Amsterdam Herring Stand by Polyfork (https://polyfork.dev/asset/amsterdam-herring-stand-854abe), CC BY 4.0 | 2026-12-31 |
+| [Areca Palm](https://polyfork.dev/asset/areca-palm-f863da) | Polyfork | CC-BY 4.0 | Areca Palm by Polyfork (https://polyfork.dev/asset/areca-palm-f863da), CC BY 4.0 | 2026-12-31 |
+| [Atlantean Wall](https://polyfork.dev/asset/atlantean-wall-8adab3) | Polyfork | CC-BY 4.0 | Atlantean Wall by Polyfork (https://polyfork.dev/asset/atlantean-wall-8adab3), CC BY 4.0 | 2026-12-31 |
+| [Berlin Stone-Grid Office Block](https://polyfork.dev/asset/berlin-stone-grid-office-bd8331) | Polyfork | CC-BY 4.0 | Berlin Stone-Grid Office Block by Polyfork (https://polyfork.dev/asset/berlin-stone-grid-office-bd8331), CC BY 4.0 | 2026-12-31 |
+| [Berlin Yellow Low-Floor Tram](https://polyfork.dev/asset/berlin-yellow-low-floor-128363) | Polyfork | CC-BY 4.0 | Berlin Yellow Low-Floor Tram by Polyfork (https://polyfork.dev/asset/berlin-yellow-low-floor-128363), CC BY 4.0 | 2026-12-31 |
+| [Bird of Paradise](https://polyfork.dev/asset/bird-of-paradise-76fccd) | Polyfork | CC-BY 4.0 | Bird of Paradise by Polyfork (https://polyfork.dev/asset/bird-of-paradise-76fccd), CC BY 4.0 | 2026-12-31 |
+| [Bird's Nest Fern](https://polyfork.dev/asset/bird-s-nest-fern-43044e) | Polyfork | CC-BY 4.0 | Bird's Nest Fern by Polyfork (https://polyfork.dev/asset/bird-s-nest-fern-43044e), CC BY 4.0 | 2026-12-31 |
+| [Blue Mosque, Istanbul](https://polyfork.dev/asset/blue-mosque-istanbul-e886af) | Polyfork | CC-BY 4.0 | Blue Mosque, Istanbul by Polyfork (https://polyfork.dev/asset/blue-mosque-istanbul-e886af), CC BY 4.0 | 2026-12-31 |
+| [Braided Money Tree](https://polyfork.dev/asset/braided-money-tree-4708e2) | Polyfork | CC-BY 4.0 | Braided Money Tree by Polyfork (https://polyfork.dev/asset/braided-money-tree-4708e2), CC BY 4.0 | 2026-12-31 |
+| [British Museum, London](https://polyfork.dev/asset/british-museum-london-3c690c) | Polyfork | CC-BY 4.0 | British Museum, London by Polyfork (https://polyfork.dev/asset/british-museum-london-3c690c), CC BY 4.0 | 2026-12-31 |
+| [Bromeliad (37a1ef)](https://polyfork.dev/asset/bromeliad-37a1ef) | Polyfork | CC-BY 4.0 | Bromeliad by Polyfork (https://polyfork.dev/asset/bromeliad-37a1ef), CC BY 4.0 | 2026-12-31 |
+| [Calamondin Orange Tree](https://polyfork.dev/asset/calamondin-orange-tree-43b8cc) | Polyfork | CC-BY 4.0 | Calamondin Orange Tree by Polyfork (https://polyfork.dev/asset/calamondin-orange-tree-43b8cc), CC BY 4.0 | 2026-12-31 |
 | [Cassava Plant](https://polyfork.dev/asset/cassava-plant-21f0b6) | Polyfork | CC-BY 4.0 | Cassava Plant by Polyfork (https://polyfork.dev/asset/cassava-plant-21f0b6), CC BY 4.0 | 2026-12-31 |
 | [Cassava Press](https://polyfork.dev/asset/cassava-press-b9b297) | Polyfork | CC-BY 4.0 | Cassava Press by Polyfork (https://polyfork.dev/asset/cassava-press-b9b297), CC BY 4.0 | 2026-12-31 |
 | [Cassava Roasting Oven](https://polyfork.dev/asset/cassava-roasting-oven-6787dc) | Polyfork | CC-BY 4.0 | Cassava Roasting Oven by Polyfork (https://polyfork.dev/asset/cassava-roasting-oven-6787dc), CC BY 4.0 | 2026-12-31 |
@@ -70,17 +90,28 @@
 | [Central Plaza, Wan Chai, Hong Kong](https://polyfork.dev/asset/central-plaza-wan-chai-d231ae) | Polyfork | CC-BY 4.0 | Central Plaza, Wan Chai, Hong Kong by Polyfork (https://polyfork.dev/asset/central-plaza-wan-chai-d231ae), CC BY 4.0 | 2026-12-31 |
 | [Chambered nautilus](https://polyfork.dev/asset/chambered-nautilus-base) | Polyfork | CC-BY 4.0 | Chambered nautilus by Polyfork (https://polyfork.dev/asset/chambered-nautilus-base), CC BY 4.0 | 2026-12-31 |
 | [Chaparral Shrub](https://polyfork.dev/asset/chaparral-shrub-bd48b0) | Polyfork | CC-BY 4.0 | Chaparral Shrub by Polyfork (https://polyfork.dev/asset/chaparral-shrub-bd48b0), CC BY 4.0 | 2026-12-31 |
+| [Chinese Fan Palm](https://polyfork.dev/asset/chinese-fan-palm-3a5c9b) | Polyfork | CC-BY 4.0 | Chinese Fan Palm by Polyfork (https://polyfork.dev/asset/chinese-fan-palm-3a5c9b), CC BY 4.0 | 2026-12-31 |
+| [Chinese Money Plant](https://polyfork.dev/asset/chinese-money-plant-88cc69) | Polyfork | CC-BY 4.0 | Chinese Money Plant by Polyfork (https://polyfork.dev/asset/chinese-money-plant-88cc69), CC BY 4.0 | 2026-12-31 |
 | [Christmas Cactus](https://polyfork.dev/asset/christmas-cactus-bb1752) | Polyfork | CC-BY 4.0 | Christmas Cactus by Polyfork (https://polyfork.dev/asset/christmas-cactus-bb1752), CC BY 4.0 | 2026-12-31 |
+| [City Hall at More London, Southwark](https://polyfork.dev/asset/city-hall-at-more-f61090) | Polyfork | CC-BY 4.0 | City Hall at More London, Southwark by Polyfork (https://polyfork.dev/asset/city-hall-at-more-f61090), CC BY 4.0 | 2026-12-31 |
+| [City of London Stone and Glass Office Block](https://polyfork.dev/asset/city-of-london-stone-1af3d3) | Polyfork | CC-BY 4.0 | City of London Stone and Glass Office Block by Polyfork (https://polyfork.dev/asset/city-of-london-stone-1af3d3), CC BY 4.0 | 2026-12-31 |
 | [Clay Cooking Pot](https://polyfork.dev/asset/clay-cooking-pot-8c20b2) | Polyfork | CC-BY 4.0 | Clay Cooking Pot by Polyfork (https://polyfork.dev/asset/clay-cooking-pot-8c20b2), CC BY 4.0 | 2026-12-31 |
 | [Coconut](https://polyfork.dev/asset/coconut-658b1c) | Polyfork | CC-BY 4.0 | Coconut by Polyfork (https://polyfork.dev/asset/coconut-658b1c), CC BY 4.0 | 2026-12-31 |
 | [Coconut Palm](https://polyfork.dev/asset/coconut-palm-e0c3fb) | Polyfork | CC-BY 4.0 | Coconut Palm by Polyfork (https://polyfork.dev/asset/coconut-palm-e0c3fb), CC BY 4.0 | 2026-12-31 |
 | [Coit Tower, San Francisco](https://polyfork.dev/asset/coit-tower-san-francisco-e6bcc5) | Polyfork | CC-BY 4.0 | Coit Tower, San Francisco by Polyfork (https://polyfork.dev/asset/coit-tower-san-francisco-e6bcc5), CC BY 4.0 | 2026-12-31 |
+| [Coleus](https://polyfork.dev/asset/coleus-85b825) | Polyfork | CC-BY 4.0 | Coleus by Polyfork (https://polyfork.dev/asset/coleus-85b825), CC BY 4.0 | 2026-12-31 |
 | [Colonnade Run (8e2293)](https://polyfork.dev/asset/colonnade-run-8e2293) | Polyfork | CC-BY 4.0 | Colonnade Run by Polyfork (https://polyfork.dev/asset/colonnade-run-8e2293), CC BY 4.0 | 2026-12-31 |
 | [Communal Longhouse](https://polyfork.dev/asset/communal-longhouse-17f5e9) | Polyfork | CC-BY 4.0 | Communal Longhouse by Polyfork (https://polyfork.dev/asset/communal-longhouse-17f5e9), CC BY 4.0 | 2026-12-31 |
+| [Compact Agave Houseplant](https://polyfork.dev/asset/compact-agave-houseplant-af5f74) | Polyfork | CC-BY 4.0 | Compact Agave Houseplant by Polyfork (https://polyfork.dev/asset/compact-agave-houseplant-af5f74), CC BY 4.0 | 2026-12-31 |
+| [Concrete Pot](https://polyfork.dev/asset/concrete-pot-842a9a) | Polyfork | CC-BY 4.0 | Concrete Pot by Polyfork (https://polyfork.dev/asset/concrete-pot-842a9a), CC BY 4.0 | 2026-12-31 |
 | [Contemporary Amsterdam Terrain](https://polyfork.dev/asset/contemporary-amsterdam-terrain-2b9d28) | Polyfork | CC-BY 4.0 | Contemporary Amsterdam Terrain by Polyfork (https://polyfork.dev/asset/contemporary-amsterdam-terrain-2b9d28), CC BY 4.0 | 2026-12-31 |
 | [Contemporary Hong Kong Terrain](https://polyfork.dev/asset/contemporary-hong-kong-terrain-b1a883) | Polyfork | CC-BY 4.0 | Contemporary Hong Kong Terrain by Polyfork (https://polyfork.dev/asset/contemporary-hong-kong-terrain-b1a883), CC BY 4.0 | 2026-12-31 |
 | [Contemporary Istanbul Terrain](https://polyfork.dev/asset/contemporary-istanbul-terrain-860b58) | Polyfork | CC-BY 4.0 | Contemporary Istanbul Terrain by Polyfork (https://polyfork.dev/asset/contemporary-istanbul-terrain-860b58), CC BY 4.0 | 2026-12-31 |
+| [Contemporary Kyoto Terrain](https://polyfork.dev/asset/contemporary-kyoto-terrain-6ce8b1) | Polyfork | CC-BY 4.0 | Contemporary Kyoto Terrain by Polyfork (https://polyfork.dev/asset/contemporary-kyoto-terrain-6ce8b1), CC BY 4.0 | 2026-12-31 |
+| [Contemporary San Francisco Terrain](https://polyfork.dev/asset/contemporary-san-francisco-terrain-e74e82) | Polyfork | CC-BY 4.0 | Contemporary San Francisco Terrain by Polyfork (https://polyfork.dev/asset/contemporary-san-francisco-terrain-e74e82), CC BY 4.0 | 2026-12-31 |
 | [Contemporary Santiago de Chile Terrain](https://polyfork.dev/asset/contemporary-santiago-de-chile-c79bab) | Polyfork | CC-BY 4.0 | Contemporary Santiago de Chile Terrain by Polyfork (https://polyfork.dev/asset/contemporary-santiago-de-chile-c79bab), CC BY 4.0 | 2026-12-31 |
+| [Contemporary Seoul Terrain](https://polyfork.dev/asset/contemporary-seoul-terrain-bc8de7) | Polyfork | CC-BY 4.0 | Contemporary Seoul Terrain by Polyfork (https://polyfork.dev/asset/contemporary-seoul-terrain-bc8de7), CC BY 4.0 | 2026-12-31 |
+| [Contemporary Sydney Terrain](https://polyfork.dev/asset/contemporary-sydney-terrain-07e411) | Polyfork | CC-BY 4.0 | Contemporary Sydney Terrain by Polyfork (https://polyfork.dev/asset/contemporary-sydney-terrain-07e411), CC BY 4.0 | 2026-12-31 |
 | [Crater Terrain Blob](https://polyfork.dev/asset/crater-terrain-blob-bd6af6) | Polyfork | CC-BY 4.0 | Crater Terrain Blob by Polyfork (https://polyfork.dev/asset/crater-terrain-blob-bd6af6), CC BY 4.0 | 2026-12-31 |
 | [Crawler Bulldozer](https://polyfork.dev/asset/crawler-bulldozer-b851fb) | Polyfork | CC-BY 4.0 | Crawler Bulldozer by Polyfork (https://polyfork.dev/asset/crawler-bulldozer-b851fb), CC BY 4.0 | 2026-12-31 |
 | [Creek Footbridge](https://polyfork.dev/asset/creek-footbridge-d35cf7) | Polyfork | CC-BY 4.0 | Creek Footbridge by Polyfork (https://polyfork.dev/asset/creek-footbridge-d35cf7), CC BY 4.0 | 2026-12-31 |
@@ -99,6 +130,10 @@
 | [Crossing Keeper](https://polyfork.dev/asset/crossing-keeper-e13207) | Polyfork | CC-BY 4.0 | Crossing Keeper by Polyfork (https://polyfork.dev/asset/crossing-keeper-e13207), CC BY 4.0 | 2026-12-31 |
 | [Crossing Keeper's Cottage](https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4) | Polyfork | CC-BY 4.0 | Crossing Keeper's Cottage by Polyfork (https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4), CC BY 4.0 | 2026-12-31 |
 | [Crossroads Herm Pillar](https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6) | Polyfork | CC-BY 4.0 | Crossroads Herm Pillar by Polyfork (https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6), CC BY 4.0 | 2026-12-31 |
+| [Croton](https://polyfork.dev/asset/croton-31b7de) | Polyfork | CC-BY 4.0 | Croton by Polyfork (https://polyfork.dev/asset/croton-31b7de), CC BY 4.0 | 2026-12-31 |
+| [Crow](https://polyfork.dev/asset/crow-base) | Polyfork | CC-BY 4.0 | Crow by Polyfork (https://polyfork.dev/asset/crow-base), CC BY 4.0 | 2026-12-31 |
+| [Crow-Skull Priest](https://polyfork.dev/asset/beak-priest-base) | Polyfork | CC-BY 4.0 | Crow-Skull Priest by Polyfork (https://polyfork.dev/asset/beak-priest-base), CC BY 4.0 | 2026-12-31 |
+| [Crown](https://polyfork.dev/asset/crown-a294ce) | Polyfork | CC-BY 4.0 | Crown by Polyfork (https://polyfork.dev/asset/crown-a294ce), CC BY 4.0 | 2026-12-31 |
 | [Geunjeongjeon, Gyeongbokgung Palace, Seoul](https://polyfork.dev/asset/geunjeongjeon-gyeongbokgung-palace-seoul-227101) | Polyfork | CC-BY 4.0 | Geunjeongjeon, Gyeongbokgung Palace, Seoul by Polyfork (https://polyfork.dev/asset/geunjeongjeon-gyeongbokgung-palace-seoul-227101), CC BY 4.0 | 2026-12-31 |
 | [International Commerce Centre, Hong Kong](https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0) | Polyfork | CC-BY 4.0 | International Commerce Centre, Hong Kong by Polyfork (https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0), CC BY 4.0 | 2026-12-31 |
 | [Istanbul Yellow Taxi](https://polyfork.dev/asset/istanbul-yellow-taxi-775152) | Polyfork | CC-BY 4.0 | Istanbul Yellow Taxi by Polyfork (https://polyfork.dev/asset/istanbul-yellow-taxi-775152), CC BY 4.0 | 2026-12-31 |
