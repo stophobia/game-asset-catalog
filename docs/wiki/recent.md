@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f43353bf739653616fd5900ad8dc68d3c44d0227`
+> generated from `catalog.csv@4b225304a33afeaacb96853ac59756c7b8fca651`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -49,6 +49,9 @@
 | [Crossing Keeper](https://polyfork.dev/asset/crossing-keeper-e13207) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crossing-keeper/crossing-keeper.zip) | 2026-12-31 |
 | [Crossing Keeper's Cottage](https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crossing-keeper-s-cottage/crossing-keeper-s-cottage.zip) | 2026-12-31 |
 | [Crossroads Herm Pillar](https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crossroads-herm-pillar/crossroads-herm-pillar.zip) | 2026-12-31 |
+| [International Commerce Centre, Hong Kong](https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/international-commerce-centre-hong-kong/international-commerce-centre-hong-kong.zip) | 2026-12-31 |
+| [Istanbul Yellow Taxi](https://polyfork.dev/asset/istanbul-yellow-taxi-775152) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/istanbul-yellow-taxi/istanbul-yellow-taxi.zip) | 2026-12-31 |
+| [One Canada Square, Canary Wharf, London](https://polyfork.dev/asset/one-canada-square-canary-49b75f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/one-canada-square-canary-wharf-london/one-canada-square-canary-wharf-london.zip) | 2026-12-31 |
 | [Sydney White City Taxi](https://polyfork.dev/asset/sydney-white-city-taxi-aead8d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sydney-white-city-taxi/sydney-white-city-taxi.zip) | 2026-12-31 |
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/three-toed-sloth/three-toed-sloth.zip) | 2026-12-31 |
 | [주차 게임 도시 환경음·차량 소리 14종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `sfx` | Daniel Vasiliev (Parking game) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-city-sounds/parking-game-city-sounds.zip) | 2026-12-31 |
@@ -110,6 +113,3 @@
 | [Country Station Building](https://polyfork.dev/asset/country-station-building-2d8f5e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/country-station-building/country-station-building.zip) | 2026-12-30 |
 | [Country Well](https://polyfork.dev/asset/country-well-8feec8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/country-well/country-well.zip) | 2026-12-30 |
 | [Countryside Railway Terrain](https://polyfork.dev/asset/countryside-railway-terrain-421c5b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/countryside-railway-terrain/countryside-railway-terrain.zip) | 2026-12-30 |
-| [Courtyard Residence](https://polyfork.dev/asset/courtyard-residence-342ac2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/courtyard-residence/courtyard-residence.zip) | 2026-12-30 |
-| [Courtyard Restaurant Pergola Pavilion](https://polyfork.dev/asset/courtyard-restaurant-pergola-pavilion-4fa611) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/courtyard-restaurant-pergola-pavilion/courtyard-restaurant-pergola-pavilion.zip) | 2026-12-30 |
-| [Cove Tavern](https://polyfork.dev/asset/cove-tavern-5861a6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cove-tavern/cove-tavern.zip) | 2026-12-30 |
