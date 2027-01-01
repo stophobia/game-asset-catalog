@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a0eb05aec0926a662d4b618ecce0649b77a4ca1e`
+> generated from `catalog.csv@cd429b6d7d3f0b74bb93422aeaf295707b672775`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5064개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5067개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5064개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5067개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -55,6 +55,9 @@
 | [Cut Amethyst](https://polyfork.dev/asset/cut-amethyst-494337) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-amethyst/cut-amethyst.zip) | 2027-01-01 |
 | [Cut Diamond](https://polyfork.dev/asset/cut-diamond-1fd38b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-diamond/cut-diamond.zip) | 2027-01-01 |
 | [Cut Emerald](https://polyfork.dev/asset/cut-emerald-74d180) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-emerald/cut-emerald.zip) | 2027-01-01 |
+| [Dubai Ghaf Tree](https://polyfork.dev/asset/dubai-ghaf-tree-9b1582) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-ghaf-tree/dubai-ghaf-tree.zip) | 2027-01-01 |
+| [Dubai Jumeirah Villa](https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-jumeirah-villa/dubai-jumeirah-villa.zip) | 2027-01-01 |
+| [Dubai Karama Low-Rise Flats with Shops](https://polyfork.dev/asset/dubai-karama-low-rise-6325ce) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-karama-low-rise-flats-with-shops/dubai-karama-low-rise-flats-with-shops.zip) | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip) | 2027-01-01 |
 | [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/singapore-hdb-shops-with-flats-above/singapore-hdb-shops-with-flats-above.zip) | 2027-01-01 |
 | [Trastevere House with Trattoria, Rome](https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trastevere-house-with-trattoria-rome/trastevere-house-with-trattoria-rome.zip) | 2027-01-01 |
@@ -414,6 +417,3 @@
 | [Siegessäule, Berlin Victory Column](https://polyfork.dev/asset/siegess-ule-berlin-victory-cbc5d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/siegess-ule-berlin-victory-column/siegess-ule-berlin-victory-column.zip) | 2026-12-28 |
 | [Spasskaya Tower, Moscow Kremlin](https://polyfork.dev/asset/spasskaya-tower-moscow-kremlin-e9059c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spasskaya-tower-moscow-kremlin/spasskaya-tower-moscow-kremlin.zip) | 2026-12-28 |
 | [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-metro-commuter/s-o-paulo-metro-commuter.zip) | 2026-12-28 |
-| [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
-| [물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `model-3d` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/every-color-overboard-characters/every-color-overboard-characters.zip) | 2026-12-28 |
-| [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-leading-man/1970s-leading-man.zip) | 2026-12-27 |

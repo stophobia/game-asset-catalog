@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a0eb05aec0926a662d4b618ecce0649b77a4ca1e`
+> generated from `catalog.csv@cd429b6d7d3f0b74bb93422aeaf295707b672775`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -51,6 +51,9 @@
 | [Cut Amethyst](https://polyfork.dev/asset/cut-amethyst-494337) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-amethyst/cut-amethyst.zip) | 2027-01-01 |
 | [Cut Diamond](https://polyfork.dev/asset/cut-diamond-1fd38b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-diamond/cut-diamond.zip) | 2027-01-01 |
 | [Cut Emerald](https://polyfork.dev/asset/cut-emerald-74d180) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-emerald/cut-emerald.zip) | 2027-01-01 |
+| [Dubai Ghaf Tree](https://polyfork.dev/asset/dubai-ghaf-tree-9b1582) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-ghaf-tree/dubai-ghaf-tree.zip) | 2027-01-01 |
+| [Dubai Jumeirah Villa](https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-jumeirah-villa/dubai-jumeirah-villa.zip) | 2027-01-01 |
+| [Dubai Karama Low-Rise Flats with Shops](https://polyfork.dev/asset/dubai-karama-low-rise-6325ce) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-karama-low-rise-flats-with-shops/dubai-karama-low-rise-flats-with-shops.zip) | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip) | 2027-01-01 |
 | [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/singapore-hdb-shops-with-flats-above/singapore-hdb-shops-with-flats-above.zip) | 2027-01-01 |
 | [Trastevere House with Trattoria, Rome](https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trastevere-house-with-trattoria-rome/trastevere-house-with-trattoria-rome.zip) | 2027-01-01 |
@@ -110,6 +113,3 @@
 | [Crescent Velvet Booth](https://polyfork.dev/asset/crescent-velvet-booth-c97ac6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crescent-velvet-booth/crescent-velvet-booth.zip) | 2026-12-31 |
 | [Crew Minivan](https://polyfork.dev/asset/crew-minivan-2ed5f1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crew-minivan/crew-minivan.zip) | 2026-12-31 |
 | [Crew Station Wagon](https://polyfork.dev/asset/crew-station-wagon-02961d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crew-station-wagon/crew-station-wagon.zip) | 2026-12-31 |
-| [Crimson Saddle Cloth](https://polyfork.dev/asset/crimson-saddle-cloth-c1b48e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crimson-saddle-cloth/crimson-saddle-cloth.zip) | 2026-12-31 |
-| [Crockery Set](https://polyfork.dev/asset/crockery-set-43bd4b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crockery-set/crockery-set.zip) | 2026-12-31 |
-| [Crocodile](https://polyfork.dev/asset/crocodile-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crocodile/crocodile.zip) | 2026-12-31 |
