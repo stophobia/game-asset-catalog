@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cd429b6d7d3f0b74bb93422aeaf295707b672775`
+> generated from `catalog.csv@25278f7c25c160e92b642bbc2f291abbb64c4616`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6826개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6864개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 1901 | 1901 | 예 |
+| cc-by | CC-BY | 1939 | 1939 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 1754 |
+| CC-BY 4.0 | cc-by | O | 1792 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,13 +59,49 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 2044개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 2082개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | Polyfork | CC-BY 4.0 | 1 Queen's Road Central, Hong Kong by Polyfork (https://polyfork.dev/asset/1-queen-s-road-aab609), CC BY 4.0 | 2027-01-01 |
+| [63 Building, Seoul](https://polyfork.dev/asset/63-building-seoul-4497cd) | Polyfork | CC-BY 4.0 | 63 Building, Seoul by Polyfork (https://polyfork.dev/asset/63-building-seoul-4497cd), CC BY 4.0 | 2027-01-01 |
+| [Air Plant](https://polyfork.dev/asset/air-plant-1d5814) | Polyfork | CC-BY 4.0 | Air Plant by Polyfork (https://polyfork.dev/asset/air-plant-1d5814), CC BY 4.0 | 2027-01-01 |
+| [Amsterdam Canal Bridge](https://polyfork.dev/asset/amsterdam-canal-bridge-d2420b) | Polyfork | CC-BY 4.0 | Amsterdam Canal Bridge by Polyfork (https://polyfork.dev/asset/amsterdam-canal-bridge-d2420b), CC BY 4.0 | 2027-01-01 |
+| [Amsterdam Canal House](https://polyfork.dev/asset/amsterdam-canal-house-13522b) | Polyfork | CC-BY 4.0 | Amsterdam Canal House by Polyfork (https://polyfork.dev/asset/amsterdam-canal-house-13522b), CC BY 4.0 | 2027-01-01 |
+| [Amsterdam Houseboat](https://polyfork.dev/asset/amsterdam-houseboat-da7e4f) | Polyfork | CC-BY 4.0 | Amsterdam Houseboat by Polyfork (https://polyfork.dev/asset/amsterdam-houseboat-da7e4f), CC BY 4.0 | 2027-01-01 |
+| [Anthurium](https://polyfork.dev/asset/anthurium-22c586) | Polyfork | CC-BY 4.0 | Anthurium by Polyfork (https://polyfork.dev/asset/anthurium-22c586), CC BY 4.0 | 2027-01-01 |
+| [Arc de Triomf, Barcelona](https://polyfork.dev/asset/arc-de-triomf-barcelona-d763f3) | Polyfork | CC-BY 4.0 | Arc de Triomf, Barcelona by Polyfork (https://polyfork.dev/asset/arc-de-triomf-barcelona-d763f3), CC BY 4.0 | 2027-01-01 |
+| [Army cook](https://polyfork.dev/asset/army-cook-base) | Polyfork | CC-BY 4.0 | Army cook by Polyfork (https://polyfork.dev/asset/army-cook-base), CC BY 4.0 | 2027-01-01 |
+| [Barcelona 1970s Chamfered Corner Flats over Supermarket](https://polyfork.dev/asset/barcelona-1970s-chamfered-corner-5b6150) | Polyfork | CC-BY 4.0 | Barcelona 1970s Chamfered Corner Flats over Supermarket by Polyfork (https://polyfork.dev/asset/barcelona-1970s-chamfered-corner-5b6150), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Bus Stop Shelter](https://polyfork.dev/asset/barcelona-bus-stop-shelter-8e5eef) | Polyfork | CC-BY 4.0 | Barcelona Bus Stop Shelter by Polyfork (https://polyfork.dev/asset/barcelona-bus-stop-shelter-8e5eef), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Corner House with Bodega](https://polyfork.dev/asset/barcelona-corner-house-with-bad1b6) | Polyfork | CC-BY 4.0 | Barcelona Corner House with Bodega by Polyfork (https://polyfork.dev/asset/barcelona-corner-house-with-bad1b6), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Eixample House with Shops and Added Storeys](https://polyfork.dev/asset/barcelona-eixample-house-with-972d93) | Polyfork | CC-BY 4.0 | Barcelona Eixample House with Shops and Added Storeys by Polyfork (https://polyfork.dev/asset/barcelona-eixample-house-with-972d93), CC BY 4.0 | 2027-01-01 |
 | [Barcelona man with a market bag](https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base) | Polyfork | CC-BY 4.0 | Barcelona man with a market bag by Polyfork (https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Marble Street Name Plaque](https://polyfork.dev/asset/barcelona-marble-street-name-60160d) | Polyfork | CC-BY 4.0 | Barcelona Marble Street Name Plaque by Polyfork (https://polyfork.dev/asset/barcelona-marble-street-name-60160d), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Metro Entrance](https://polyfork.dev/asset/barcelona-metro-entrance-eb30f2) | Polyfork | CC-BY 4.0 | Barcelona Metro Entrance by Polyfork (https://polyfork.dev/asset/barcelona-metro-entrance-eb30f2), CC BY 4.0 | 2027-01-01 |
 | [Barcelona Old Town Narrow House with Shop](https://polyfork.dev/asset/barcelona-old-town-narrow-176f84) | Polyfork | CC-BY 4.0 | Barcelona Old Town Narrow House with Shop by Polyfork (https://polyfork.dev/asset/barcelona-old-town-narrow-176f84), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Poblenou Innovation District Office](https://polyfork.dev/asset/barcelona-poblenou-innovation-district-aadbe8) | Polyfork | CC-BY 4.0 | Barcelona Poblenou Innovation District Office by Polyfork (https://polyfork.dev/asset/barcelona-poblenou-innovation-district-aadbe8), CC BY 4.0 | 2027-01-01 |
 | [Barcelona Romantic Slatted Bench](https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe) | Polyfork | CC-BY 4.0 | Barcelona Romantic Slatted Bench by Polyfork (https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Street Recycling Container](https://polyfork.dev/asset/barcelona-street-recycling-container-07bcbc) | Polyfork | CC-BY 4.0 | Barcelona Street Recycling Container by Polyfork (https://polyfork.dev/asset/barcelona-street-recycling-container-07bcbc), CC BY 4.0 | 2027-01-01 |
+| [Bomb disposal technician](https://polyfork.dev/asset/bomb-disposal-technician-base) | Polyfork | CC-BY 4.0 | Bomb disposal technician by Polyfork (https://polyfork.dev/asset/bomb-disposal-technician-base), CC BY 4.0 | 2027-01-01 |
+| [Bondi Icebergs Pool and Club, Sydney](https://polyfork.dev/asset/bondi-icebergs-pool-and-a75d44) | Polyfork | CC-BY 4.0 | Bondi Icebergs Pool and Club, Sydney by Polyfork (https://polyfork.dev/asset/bondi-icebergs-pool-and-a75d44), CC BY 4.0 | 2027-01-01 |
+| [Boston Fern](https://polyfork.dev/asset/boston-fern-25a4ac) | Polyfork | CC-BY 4.0 | Boston Fern by Polyfork (https://polyfork.dev/asset/boston-fern-25a4ac), CC BY 4.0 | 2027-01-01 |
+| [Caladium](https://polyfork.dev/asset/caladium-2807d1) | Polyfork | CC-BY 4.0 | Caladium by Polyfork (https://polyfork.dev/asset/caladium-2807d1), CC BY 4.0 | 2027-01-01 |
+| [Cape Sundew](https://polyfork.dev/asset/cape-sundew-db08b1) | Polyfork | CC-BY 4.0 | Cape Sundew by Polyfork (https://polyfork.dev/asset/cape-sundew-db08b1), CC BY 4.0 | 2027-01-01 |
+| [Cast net fisherman](https://polyfork.dev/asset/cast-net-fisherman-base) | Polyfork | CC-BY 4.0 | Cast net fisherman by Polyfork (https://polyfork.dev/asset/cast-net-fisherman-base), CC BY 4.0 | 2027-01-01 |
+| [Chicago Black Steel and Glass Tower](https://polyfork.dev/asset/chicago-black-steel-and-fbd499) | Polyfork | CC-BY 4.0 | Chicago Black Steel and Glass Tower by Polyfork (https://polyfork.dev/asset/chicago-black-steel-and-fbd499), CC BY 4.0 | 2027-01-01 |
+| [Chicago Brick Two-Flat](https://polyfork.dev/asset/chicago-brick-two-flat-fbd83a) | Polyfork | CC-BY 4.0 | Chicago Brick Two-Flat by Polyfork (https://polyfork.dev/asset/chicago-brick-two-flat-fbd83a), CC BY 4.0 | 2027-01-01 |
+| [Chicago Bungalow](https://polyfork.dev/asset/chicago-bungalow-da853e) | Polyfork | CC-BY 4.0 | Chicago Bungalow by Polyfork (https://polyfork.dev/asset/chicago-bungalow-da853e), CC BY 4.0 | 2027-01-01 |
+| [Chicago Corner Tavern with Turret Bay](https://polyfork.dev/asset/chicago-corner-tavern-with-c7e5ad) | Polyfork | CC-BY 4.0 | Chicago Corner Tavern with Turret Bay by Polyfork (https://polyfork.dev/asset/chicago-corner-tavern-with-c7e5ad), CC BY 4.0 | 2027-01-01 |
+| [Chicago Courtyard Apartment Building](https://polyfork.dev/asset/chicago-courtyard-apartment-building-22943f) | Polyfork | CC-BY 4.0 | Chicago Courtyard Apartment Building by Polyfork (https://polyfork.dev/asset/chicago-courtyard-apartment-building-22943f), CC BY 4.0 | 2027-01-01 |
+| [Chicago CTA Bus Stop Shelter](https://polyfork.dev/asset/chicago-cta-bus-stop-e23a5f) | Polyfork | CC-BY 4.0 | Chicago CTA Bus Stop Shelter by Polyfork (https://polyfork.dev/asset/chicago-cta-bus-stop-e23a5f), CC BY 4.0 | 2027-01-01 |
+| [Chicago Greystone](https://polyfork.dev/asset/chicago-greystone-7d9a91) | Polyfork | CC-BY 4.0 | Chicago Greystone by Polyfork (https://polyfork.dev/asset/chicago-greystone-7d9a91), CC BY 4.0 | 2027-01-01 |
+| [Chicago Hot Dog Stand](https://polyfork.dev/asset/chicago-hot-dog-stand-e7740e) | Polyfork | CC-BY 4.0 | Chicago Hot Dog Stand by Polyfork (https://polyfork.dev/asset/chicago-hot-dog-stand-e7740e), CC BY 4.0 | 2027-01-01 |
+| [Chicago New-Build Three-Flat Condos](https://polyfork.dev/asset/chicago-new-build-three-883256) | Polyfork | CC-BY 4.0 | Chicago New-Build Three-Flat Condos by Polyfork (https://polyfork.dev/asset/chicago-new-build-three-883256), CC BY 4.0 | 2027-01-01 |
+| [Chicago School Loop Office Building](https://polyfork.dev/asset/chicago-school-loop-office-918af4) | Polyfork | CC-BY 4.0 | Chicago School Loop Office Building by Polyfork (https://polyfork.dev/asset/chicago-school-loop-office-918af4), CC BY 4.0 | 2027-01-01 |
+| [Circus Maximus of Imperial Rome](https://polyfork.dev/asset/circus-maximus-of-imperial-c9ce2c) | Polyfork | CC-BY 4.0 | Circus Maximus of Imperial Rome by Polyfork (https://polyfork.dev/asset/circus-maximus-of-imperial-c9ce2c), CC BY 4.0 | 2027-01-01 |
+| [Classic Italian Scooter, 1960s](https://polyfork.dev/asset/classic-italian-scooter-1960s-f41fe3) | Polyfork | CC-BY 4.0 | Classic Italian Scooter, 1960s by Polyfork (https://polyfork.dev/asset/classic-italian-scooter-1960s-f41fe3), CC BY 4.0 | 2027-01-01 |
+| [Collserola Communications Tower, Barcelona](https://polyfork.dev/asset/collserola-communications-tower-barcelona-d0dd09) | Polyfork | CC-BY 4.0 | Collserola Communications Tower, Barcelona by Polyfork (https://polyfork.dev/asset/collserola-communications-tower-barcelona-d0dd09), CC BY 4.0 | 2027-01-01 |
 | [Crown (a4a427)](https://polyfork.dev/asset/crown-a4a427) | Polyfork | CC-BY 4.0 | Crown by Polyfork (https://polyfork.dev/asset/crown-a4a427), CC BY 4.0 | 2027-01-01 |
 | [Cruiser and Longboard](https://polyfork.dev/asset/cruiser-and-longboard-b3d081) | Polyfork | CC-BY 4.0 | Cruiser and Longboard by Polyfork (https://polyfork.dev/asset/cruiser-and-longboard-b3d081), CC BY 4.0 | 2027-01-01 |
 | [Crying Mask](https://polyfork.dev/asset/crying-mask-a47fcb) | Polyfork | CC-BY 4.0 | Crying Mask by Polyfork (https://polyfork.dev/asset/crying-mask-a47fcb), CC BY 4.0 | 2027-01-01 |
@@ -104,6 +140,8 @@
 | [Dubai Ghaf Tree](https://polyfork.dev/asset/dubai-ghaf-tree-9b1582) | Polyfork | CC-BY 4.0 | Dubai Ghaf Tree by Polyfork (https://polyfork.dev/asset/dubai-ghaf-tree-9b1582), CC BY 4.0 | 2027-01-01 |
 | [Dubai Jumeirah Villa](https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59) | Polyfork | CC-BY 4.0 | Dubai Jumeirah Villa by Polyfork (https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59), CC BY 4.0 | 2027-01-01 |
 | [Dubai Karama Low-Rise Flats with Shops](https://polyfork.dev/asset/dubai-karama-low-rise-6325ce) | Polyfork | CC-BY 4.0 | Dubai Karama Low-Rise Flats with Shops by Polyfork (https://polyfork.dev/asset/dubai-karama-low-rise-6325ce), CC BY 4.0 | 2027-01-01 |
+| [Ghillie suit sniper](https://polyfork.dev/asset/ghillie-suit-sniper-base) | Polyfork | CC-BY 4.0 | Ghillie suit sniper by Polyfork (https://polyfork.dev/asset/ghillie-suit-sniper-base), CC BY 4.0 | 2027-01-01 |
+| [Montjuic Castle, Barcelona](https://polyfork.dev/asset/montjuic-castle-barcelona-fbd421) | Polyfork | CC-BY 4.0 | Montjuic Castle, Barcelona by Polyfork (https://polyfork.dev/asset/montjuic-castle-barcelona-fbd421), CC BY 4.0 | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | Polyfork | CC-BY 4.0 | Postwar Intensivo Flats over Shops, Rome by Polyfork (https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60), CC BY 4.0 | 2027-01-01 |
 | [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | Polyfork | CC-BY 4.0 | Singapore HDB Shops with Flats Above by Polyfork (https://polyfork.dev/asset/singapore-hdb-shops-with-018d07), CC BY 4.0 | 2027-01-01 |
 | [Trastevere House with Trattoria, Rome](https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9) | Polyfork | CC-BY 4.0 | Trastevere House with Trattoria, Rome by Polyfork (https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9), CC BY 4.0 | 2027-01-01 |
