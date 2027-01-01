@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20270102-03 자동 수집 등록 (3팩, 2027-01-02 03:30 KST)
+
+- 팩: Columbus Monument, Barcelona (slug columbus-monument-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/columbus-monument-barcelona-f59245
+- 저장: assets-3d-polyfork columbus-monument-barcelona/columbus-monument-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6864→6867, 기존 행 불변 확인
+- 팩: Hong Kong Harbour Ferry Pier (slug hong-kong-harbour-ferry-pier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2
+- 저장: assets-3d-polyfork hong-kong-harbour-ferry-pier/hong-kong-harbour-ferry-pier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6864→6867, 기존 행 불변 확인
+- 팩: Venetian Brick Tower, Montjuic, Barcelona (slug venetian-brick-tower-montjuic-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81
+- 저장: assets-3d-polyfork venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6864→6867, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270101-19 자동 수집 등록 (38팩, 2027-01-01 19:15 KST)
 
 - 팩: 1 Queen's Road Central, Hong Kong (slug 1-queen-s-road-central-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@25278f7c25c160e92b642bbc2f291abbb64c4616`
+> generated from `catalog.csv@6d255cd99e81fab1a8927a46206b5e7a74f7a896`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Columbus Monument, Barcelona](https://polyfork.dev/asset/columbus-monument-barcelona-f59245) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/columbus-monument-barcelona/columbus-monument-barcelona.zip) | 2027-01-02 |
+| [Hong Kong Harbour Ferry Pier](https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-harbour-ferry-pier/hong-kong-harbour-ferry-pier.zip) | 2027-01-02 |
+| [Venetian Brick Tower, Montjuic, Barcelona](https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip) | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip) | 2027-01-01 |
 | [63 Building, Seoul](https://polyfork.dev/asset/63-building-seoul-4497cd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/63-building-seoul/63-building-seoul.zip) | 2027-01-01 |
 | [Air Plant](https://polyfork.dev/asset/air-plant-1d5814) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/air-plant/air-plant.zip) | 2027-01-01 |
@@ -110,6 +113,3 @@
 | [Berlin Yellow Low-Floor Tram](https://polyfork.dev/asset/berlin-yellow-low-floor-128363) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-yellow-low-floor-tram/berlin-yellow-low-floor-tram.zip) | 2026-12-31 |
 | [Bird of Paradise](https://polyfork.dev/asset/bird-of-paradise-76fccd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bird-of-paradise/bird-of-paradise.zip) | 2026-12-31 |
 | [Bird's Nest Fern](https://polyfork.dev/asset/bird-s-nest-fern-43044e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bird-s-nest-fern/bird-s-nest-fern.zip) | 2026-12-31 |
-| [Blue Mosque, Istanbul](https://polyfork.dev/asset/blue-mosque-istanbul-e886af) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/blue-mosque-istanbul/blue-mosque-istanbul.zip) | 2026-12-31 |
-| [Braided Money Tree](https://polyfork.dev/asset/braided-money-tree-4708e2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/braided-money-tree/braided-money-tree.zip) | 2026-12-31 |
-| [British Museum, London](https://polyfork.dev/asset/british-museum-london-3c690c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/british-museum-london/british-museum-london.zip) | 2026-12-31 |
