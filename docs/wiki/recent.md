@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d7cee941e57763c92a7d9c93869c34bc84fb98b`
+> generated from `catalog.csv@ef9ea3e8a477f4aa0f0d8cc148b7e65923798343`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -53,6 +53,9 @@
 | [Data Tablet (de5ac6)](https://polyfork.dev/asset/data-tablet-de5ac6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/data-tablet-de5ac6/data-tablet-de5ac6.zip) | 2027-01-02 |
 | [Dawn Redwood](https://polyfork.dev/asset/dawn-redwood-001c29) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dawn-redwood/dawn-redwood.zip) | 2027-01-02 |
 | [Hong Kong Harbour Ferry Pier](https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-harbour-ferry-pier/hong-kong-harbour-ferry-pier.zip) | 2027-01-02 |
+| [Palace of Justice, Rome](https://polyfork.dev/asset/palace-of-justice-rome-cb1f19) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/palace-of-justice-rome/palace-of-justice-rome.zip) | 2027-01-02 |
+| [Pyramid of Cestius and Porta San Paolo, Rome](https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pyramid-of-cestius-and-porta-san-paolo-rome/pyramid-of-cestius-and-porta-san-paolo-rome.zip) | 2027-01-02 |
+| [Trajan's Column, Rome](https://polyfork.dev/asset/trajan-s-column-rome-e811f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trajan-s-column-rome/trajan-s-column-rome.zip) | 2027-01-02 |
 | [Venetian Brick Tower, Montjuic, Barcelona](https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip) | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip) | 2027-01-01 |
 | [63 Building, Seoul](https://polyfork.dev/asset/63-building-seoul-4497cd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/63-building-seoul/63-building-seoul.zip) | 2027-01-01 |
@@ -110,6 +113,3 @@
 | [Crystal Wall Sconce](https://polyfork.dev/asset/crystal-wall-sconce-f2e5d1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-wall-sconce/crystal-wall-sconce.zip) | 2027-01-01 |
 | [Crystal-Antlered Spectral Stag](https://polyfork.dev/asset/spectral-stag-d19dc1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-antlered-spectral-stag/crystal-antlered-spectral-stag.zip) | 2027-01-01 |
 | [Crystal-Veined Slab](https://polyfork.dev/asset/crystal-veined-slab-375a56) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-veined-slab/crystal-veined-slab.zip) | 2027-01-01 |
-| [CT Scanner Gantry](https://polyfork.dev/asset/ct-scanner-gantry-2032b8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ct-scanner-gantry/ct-scanner-gantry.zip) | 2027-01-01 |
-| [Cube](https://polyfork.dev/asset/cube-1565ea) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cube/cube.zip) | 2027-01-01 |
-| [Cube House Module](https://polyfork.dev/asset/cube-house-module-a9b8e8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cube-house-module/cube-house-module.zip) | 2027-01-01 |

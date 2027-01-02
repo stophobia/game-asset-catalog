@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d7cee941e57763c92a7d9c93869c34bc84fb98b`
+> generated from `catalog.csv@ef9ea3e8a477f4aa0f0d8cc148b7e65923798343`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5146개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5149개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5146개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5149개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -57,6 +57,9 @@
 | [Data Tablet (de5ac6)](https://polyfork.dev/asset/data-tablet-de5ac6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/data-tablet-de5ac6/data-tablet-de5ac6.zip) | 2027-01-02 |
 | [Dawn Redwood](https://polyfork.dev/asset/dawn-redwood-001c29) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dawn-redwood/dawn-redwood.zip) | 2027-01-02 |
 | [Hong Kong Harbour Ferry Pier](https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-harbour-ferry-pier/hong-kong-harbour-ferry-pier.zip) | 2027-01-02 |
+| [Palace of Justice, Rome](https://polyfork.dev/asset/palace-of-justice-rome-cb1f19) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/palace-of-justice-rome/palace-of-justice-rome.zip) | 2027-01-02 |
+| [Pyramid of Cestius and Porta San Paolo, Rome](https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pyramid-of-cestius-and-porta-san-paolo-rome/pyramid-of-cestius-and-porta-san-paolo-rome.zip) | 2027-01-02 |
+| [Trajan's Column, Rome](https://polyfork.dev/asset/trajan-s-column-rome-e811f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trajan-s-column-rome/trajan-s-column-rome.zip) | 2027-01-02 |
 | [Venetian Brick Tower, Montjuic, Barcelona](https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip) | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip) | 2027-01-01 |
 | [63 Building, Seoul](https://polyfork.dev/asset/63-building-seoul-4497cd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/63-building-seoul/63-building-seoul.zip) | 2027-01-01 |
@@ -414,6 +417,3 @@
 | [Compact Tractor](https://polyfork.dev/asset/compact-tractor-35b84b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/compact-tractor/compact-tractor.zip) | 2026-12-28 |
 | [Compacted Hardcore Tile](https://polyfork.dev/asset/compacted-hardcore-tile-a7a8ee) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/compacted-hardcore-tile/compacted-hardcore-tile.zip) | 2026-12-28 |
 | [Compactor Plate](https://polyfork.dev/asset/compactor-plate-e76b28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/compactor-plate/compactor-plate.zip) | 2026-12-28 |
-| [Companion bot](https://polyfork.dev/asset/companion-bot-170074) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/companion-bot/companion-bot.zip) | 2026-12-28 |
-| [Companion Drone](https://polyfork.dev/asset/companion-drone-1d073f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/companion-drone/companion-drone.zip) | 2026-12-28 |
-| [Compass](https://polyfork.dev/asset/compass-343981) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/compass/compass.zip) | 2026-12-28 |

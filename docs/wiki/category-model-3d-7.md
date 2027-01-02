@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d7cee941e57763c92a7d9c93869c34bc84fb98b`
+> generated from `catalog.csv@ef9ea3e8a477f4aa0f0d8cc148b7e65923798343`
 
 # 3D 모델 모음 (7쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5146개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5149개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · **7쪽** · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5146개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5149개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Wood Furnitures 2](https://opengameart.org/content/wood-furnitures-2) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-wood-furnitures-2-v1/oga-wood-furnitures-2.zip) | 2026-12-17 |
+| [Woodkitchen](https://opengameart.org/content/woodkitchen) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-woodkitchen/oga-woodkitchen.zip) | 2026-12-17 |
+| [구름 어딘가 항구 철물 장식 5종](https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/docs/ASSET_PIPELINE.md#licensing) | `model-3d` | georgevibing and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/clouds-dock-ironwork/clouds-dock-ironwork.zip) | 2026-12-17 |
 | [로우 선 클래식 쿠페 (GLB)](https://github.com/lovisdotio/low-sun/blob/c990a08d44588e50762b73651fd08497a9c27fd8/car/coupe.glb) | `model-3d` | Lovis Odin | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/low-sun-coupe/low-sun-coupe.zip) | 2026-12-17 |
 | [수목원 로우폴리 다람쥐 (GLB)](https://poly.pizza/m/dQdmcEiCXU3) | `model-3d` | Simon Graff | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/simon-graff-lowpoly-squirrel/simon-graff-lowpoly-squirrel.zip) | 2026-12-17 |
 | [픽소르 애니메이션 야생동물 3종 (나비·까마귀·독수리)](https://github.com/sigco3111/arboretum/tree/45da89697e051802e06cd74d505bc7f583d8fc5e/public/models) | `model-3d` | Pixor Library | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/pixor-animated-wildlife/pixor-animated-wildlife.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Christmas Photo Studio 05 (HDRI)](https://polyhaven.com/a/christmas_photo_studio_05) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-christmas_photo_studio_05-v1/polyhaven-christmas_photo_studio_05.zip) | 2026-12-16 |
 | [Poly Haven Christmas Photo Studio 06 (HDRI)](https://polyhaven.com/a/christmas_photo_studio_06) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-christmas_photo_studio_06-v1/polyhaven-christmas_photo_studio_06.zip) | 2026-12-16 |
 | [Poly Haven Christmas Photo Studio 07 (HDRI)](https://polyhaven.com/a/christmas_photo_studio_07) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-christmas_photo_studio_07-v1/polyhaven-christmas_photo_studio_07.zip) | 2026-12-16 |
-| [Poly Haven Church Bricks 02 (Texture)](https://polyhaven.com/a/church_bricks_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-church_bricks_02-v1/polyhaven-church_bricks_02.zip) | 2026-12-16 |
-| [Poly Haven Church Bricks 03 (Texture)](https://polyhaven.com/a/church_bricks_03) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-church_bricks_03-v1/polyhaven-church_bricks_03.zip) | 2026-12-16 |
-| [Poly Haven Church Meeting Room (HDRI)](https://polyhaven.com/a/church_meeting_room) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-church_meeting_room-v1/polyhaven-church_meeting_room.zip) | 2026-12-16 |

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20270102-14 자동 수집 등록 (3팩, 2027-01-02 14:58 KST)
+
+- 팩: Palace of Justice, Rome (slug palace-of-justice-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/palace-of-justice-rome-cb1f19
+- 저장: assets-3d-polyfork palace-of-justice-rome/palace-of-justice-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6905→6908, 기존 행 불변 확인
+- 팩: Pyramid of Cestius and Porta San Paolo, Rome (slug pyramid-of-cestius-and-porta-san-paolo-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33
+- 저장: assets-3d-polyfork pyramid-of-cestius-and-porta-san-paolo-rome/pyramid-of-cestius-and-porta-san-paolo-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6905→6908, 기존 행 불변 확인
+- 팩: Trajan's Column, Rome (slug trajan-s-column-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/trajan-s-column-rome-e811f2
+- 저장: assets-3d-polyfork trajan-s-column-rome/trajan-s-column-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6905→6908, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270102-09 자동 수집 등록 (3팩, 2027-01-02 09:08 KST)
 
 - 팩: Aqueduct Ruin Section, Roman Campagna (slug aqueduct-ruin-section-roman-campagna), 라이선스: CC-BY 4.0, 제작자: Polyfork

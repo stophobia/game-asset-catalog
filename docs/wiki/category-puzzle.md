@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d7cee941e57763c92a7d9c93869c34bc84fb98b`
+> generated from `catalog.csv@ef9ea3e8a477f4aa0f0d8cc148b7e65923798343`
 
 # 퍼즐 모음
 
