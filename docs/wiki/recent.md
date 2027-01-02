@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0481f89552a8eb5cbf36aad2aa69ef0a9ab2634d`
+> generated from `catalog.csv@6d7cee941e57763c92a7d9c93869c34bc84fb98b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Aqueduct Ruin Section, Roman Campagna](https://polyfork.dev/asset/aqueduct-ruin-section-roman-30ac87) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aqueduct-ruin-section-roman-campagna/aqueduct-ruin-section-roman-campagna.zip) | 2027-01-02 |
+| [Baths of Caracalla, Rome](https://polyfork.dev/asset/baths-of-caracalla-rome-bdfd68) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/baths-of-caracalla-rome/baths-of-caracalla-rome.zip) | 2027-01-02 |
+| [Cathedral of Barcelona](https://polyfork.dev/asset/cathedral-of-barcelona-9bb1ff) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cathedral-of-barcelona/cathedral-of-barcelona.zip) | 2027-01-02 |
 | [Columbus Monument, Barcelona](https://polyfork.dev/asset/columbus-monument-barcelona-f59245) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/columbus-monument-barcelona/columbus-monument-barcelona.zip) | 2027-01-02 |
 | [Combat infantry soldier](https://polyfork.dev/asset/combat-infantry-soldier-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/combat-infantry-soldier/combat-infantry-soldier.zip) | 2027-01-02 |
 | [Contemporary Barcelona Terrain](https://polyfork.dev/asset/contemporary-barcelona-terrain-6dfd4e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-barcelona-terrain/contemporary-barcelona-terrain.zip) | 2027-01-02 |
@@ -110,6 +113,3 @@
 | [CT Scanner Gantry](https://polyfork.dev/asset/ct-scanner-gantry-2032b8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ct-scanner-gantry/ct-scanner-gantry.zip) | 2027-01-01 |
 | [Cube](https://polyfork.dev/asset/cube-1565ea) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cube/cube.zip) | 2027-01-01 |
 | [Cube House Module](https://polyfork.dev/asset/cube-house-module-a9b8e8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cube-house-module/cube-house-module.zip) | 2027-01-01 |
-| [Cueca Handkerchief](https://polyfork.dev/asset/cueca-handkerchief-8a9e28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cueca-handkerchief/cueca-handkerchief.zip) | 2027-01-01 |
-| [Cueca Musician](https://polyfork.dev/asset/cueca-musician-d71a2e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cueca-musician/cueca-musician.zip) | 2027-01-01 |
-| [Cult Statue of the Goddess of Wisdom](https://polyfork.dev/asset/cult-statue-of-the-e6dab1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cult-statue-of-the-goddess-of-wisdom/cult-statue-of-the-goddess-of-wisdom.zip) | 2027-01-01 |

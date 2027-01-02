@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0481f89552a8eb5cbf36aad2aa69ef0a9ab2634d`
+> generated from `catalog.csv@6d7cee941e57763c92a7d9c93869c34bc84fb98b`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5143개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5146개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5143개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5146개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Vintage Measuring Lab (HDRI)](https://polyhaven.com/a/vintage_measuring_lab) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-vintage_measuring_lab-v1/polyhaven-vintage_measuring_lab.zip) | 2026-12-18 |
+| [Poly Haven Voortrekker Interior (HDRI)](https://polyhaven.com/a/voortrekker_interior) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-voortrekker_interior-v1/polyhaven-voortrekker_interior.zip) | 2026-12-18 |
+| [Poly Haven Vulture Hide (HDRI)](https://polyhaven.com/a/vulture_hide) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-vulture_hide-v1/polyhaven-vulture_hide.zip) | 2026-12-18 |
 | [Poly Haven Warm Bar (HDRI)](https://polyhaven.com/a/warm_bar) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-warm_bar-v1/polyhaven-warm_bar.zip) | 2026-12-18 |
 | [Poly Haven Warm Reception Dinner (HDRI)](https://polyhaven.com/a/warm_reception_dinner) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-warm_reception_dinner-v1/polyhaven-warm_reception_dinner.zip) | 2026-12-18 |
 | [Poly Haven Warm Restaurant (HDRI)](https://polyhaven.com/a/warm_restaurant) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-warm_restaurant-v1/polyhaven-warm_restaurant.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Poly Haven Kloppenheim 05 (HDRI)](https://polyhaven.com/a/kloppenheim_05) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kloppenheim_05-v1/polyhaven-kloppenheim_05.zip) | 2026-12-17 |
 | [Poly Haven Kloppenheim 05 (Pure Sky) (HDRI)](https://polyhaven.com/a/kloppenheim_05_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kloppenheim_05_puresky-v1/polyhaven-kloppenheim_05_puresky.zip) | 2026-12-17 |
 | [Poly Haven Kloppenheim 06 (HDRI)](https://polyhaven.com/a/kloppenheim_06) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kloppenheim_06-v1/polyhaven-kloppenheim_06.zip) | 2026-12-17 |
-| [Poly Haven Kloppenheim 06 (Pure Sky) (HDRI)](https://polyhaven.com/a/kloppenheim_06_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kloppenheim_06_puresky-v1/polyhaven-kloppenheim_06_puresky.zip) | 2026-12-17 |
-| [Poly Haven Kloppenheim 07 (HDRI)](https://polyhaven.com/a/kloppenheim_07) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kloppenheim_07-v1/polyhaven-kloppenheim_07.zip) | 2026-12-17 |
-| [Poly Haven Kloppenheim 07 (Pure Sky) (HDRI)](https://polyhaven.com/a/kloppenheim_07_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kloppenheim_07_puresky-v1/polyhaven-kloppenheim_07_puresky.zip) | 2026-12-17 |
