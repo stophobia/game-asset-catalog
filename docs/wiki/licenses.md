@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ef9ea3e8a477f4aa0f0d8cc148b7e65923798343`
+> generated from `catalog.csv@e9b4c042fc66e87f7ab5491874485ba8af0052a8`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6908개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6943개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 1983 | 1983 | 예 |
+| cc-by | CC-BY | 2018 | 2018 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 1836 |
+| CC-BY 4.0 | cc-by | O | 1871 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,13 +59,21 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 2126개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 2161개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Aqueduct Ruin Section, Roman Campagna](https://polyfork.dev/asset/aqueduct-ruin-section-roman-30ac87) | Polyfork | CC-BY 4.0 | Aqueduct Ruin Section, Roman Campagna by Polyfork (https://polyfork.dev/asset/aqueduct-ruin-section-roman-30ac87), CC BY 4.0 | 2027-01-02 |
+| [Basilica of Maxentius, Imperial Rome](https://polyfork.dev/asset/basilica-of-maxentius-imperial-c9b5e3) | Polyfork | CC-BY 4.0 | Basilica of Maxentius, Imperial Rome by Polyfork (https://polyfork.dev/asset/basilica-of-maxentius-imperial-c9b5e3), CC BY 4.0 | 2027-01-02 |
 | [Baths of Caracalla, Rome](https://polyfork.dev/asset/baths-of-caracalla-rome-bdfd68) | Polyfork | CC-BY 4.0 | Baths of Caracalla, Rome by Polyfork (https://polyfork.dev/asset/baths-of-caracalla-rome-bdfd68), CC BY 4.0 | 2027-01-02 |
+| [Castel Sant'Angelo, Rome](https://polyfork.dev/asset/castel-sant-angelo-rome-790ed8) | Polyfork | CC-BY 4.0 | Castel Sant'Angelo, Rome by Polyfork (https://polyfork.dev/asset/castel-sant-angelo-rome-790ed8), CC BY 4.0 | 2027-01-02 |
 | [Cathedral of Barcelona](https://polyfork.dev/asset/cathedral-of-barcelona-9bb1ff) | Polyfork | CC-BY 4.0 | Cathedral of Barcelona by Polyfork (https://polyfork.dev/asset/cathedral-of-barcelona-9bb1ff), CC BY 4.0 | 2027-01-02 |
+| [Chicago 'L' Train Car](https://polyfork.dev/asset/chicago-l-train-car-c27b31) | Polyfork | CC-BY 4.0 | Chicago 'L' Train Car by Polyfork (https://polyfork.dev/asset/chicago-l-train-car-c27b31), CC BY 4.0 | 2027-01-02 |
+| [Chicago State Street Twin-Lantern Lamp](https://polyfork.dev/asset/chicago-state-street-twin-a454a1) | Polyfork | CC-BY 4.0 | Chicago State Street Twin-Lantern Lamp by Polyfork (https://polyfork.dev/asset/chicago-state-street-twin-a454a1), CC BY 4.0 | 2027-01-02 |
+| [Chicago Storefront with Flats Above](https://polyfork.dev/asset/chicago-storefront-with-flats-ab5dfb) | Polyfork | CC-BY 4.0 | Chicago Storefront with Flats Above by Polyfork (https://polyfork.dev/asset/chicago-storefront-with-flats-ab5dfb), CC BY 4.0 | 2027-01-02 |
+| [Chicago Street Name Sign](https://polyfork.dev/asset/chicago-street-name-sign-2f568b) | Polyfork | CC-BY 4.0 | Chicago Street Name Sign by Polyfork (https://polyfork.dev/asset/chicago-street-name-sign-2f568b), CC BY 4.0 | 2027-01-02 |
+| [Chicago woman in a winter parka](https://polyfork.dev/asset/chicago-woman-in-a-winter-parka-base) | Polyfork | CC-BY 4.0 | Chicago woman in a winter parka by Polyfork (https://polyfork.dev/asset/chicago-woman-in-a-winter-parka-base), CC BY 4.0 | 2027-01-02 |
+| [Chicago Worker's Cottage](https://polyfork.dev/asset/chicago-worker-s-cottage-4c2333) | Polyfork | CC-BY 4.0 | Chicago Worker's Cottage by Polyfork (https://polyfork.dev/asset/chicago-worker-s-cottage-4c2333), CC BY 4.0 | 2027-01-02 |
 | [Columbus Monument, Barcelona](https://polyfork.dev/asset/columbus-monument-barcelona-f59245) | Polyfork | CC-BY 4.0 | Columbus Monument, Barcelona by Polyfork (https://polyfork.dev/asset/columbus-monument-barcelona-f59245), CC BY 4.0 | 2027-01-02 |
 | [Combat infantry soldier](https://polyfork.dev/asset/combat-infantry-soldier-base) | Polyfork | CC-BY 4.0 | Combat infantry soldier by Polyfork (https://polyfork.dev/asset/combat-infantry-soldier-base), CC BY 4.0 | 2027-01-02 |
 | [Contemporary Barcelona Terrain](https://polyfork.dev/asset/contemporary-barcelona-terrain-6dfd4e) | Polyfork | CC-BY 4.0 | Contemporary Barcelona Terrain by Polyfork (https://polyfork.dev/asset/contemporary-barcelona-terrain-6dfd4e), CC BY 4.0 | 2027-01-02 |
@@ -102,6 +110,33 @@
 | [Data Tablet](https://polyfork.dev/asset/data-tablet-cbbc3e) | Polyfork | CC-BY 4.0 | Data Tablet by Polyfork (https://polyfork.dev/asset/data-tablet-cbbc3e), CC BY 4.0 | 2027-01-02 |
 | [Data Tablet (de5ac6)](https://polyfork.dev/asset/data-tablet-de5ac6) | Polyfork | CC-BY 4.0 | Data Tablet by Polyfork (https://polyfork.dev/asset/data-tablet-de5ac6), CC BY 4.0 | 2027-01-02 |
 | [Dawn Redwood](https://polyfork.dev/asset/dawn-redwood-001c29) | Polyfork | CC-BY 4.0 | Dawn Redwood by Polyfork (https://polyfork.dev/asset/dawn-redwood-001c29), CC BY 4.0 | 2027-01-02 |
+| [De Gooyer Windmill, Amsterdam](https://polyfork.dev/asset/de-gooyer-windmill-amsterdam-0fe6db) | Polyfork | CC-BY 4.0 | De Gooyer Windmill, Amsterdam by Polyfork (https://polyfork.dev/asset/de-gooyer-windmill-amsterdam-0fe6db), CC BY 4.0 | 2027-01-02 |
+| [De Pijp Corner Flats over Shops](https://polyfork.dev/asset/de-pijp-corner-flats-4cf759) | Polyfork | CC-BY 4.0 | De Pijp Corner Flats over Shops by Polyfork (https://polyfork.dev/asset/de-pijp-corner-flats-4cf759), CC BY 4.0 | 2027-01-02 |
+| [De Pijp Tenement House](https://polyfork.dev/asset/de-pijp-tenement-house-f52238) | Polyfork | CC-BY 4.0 | De Pijp Tenement House by Polyfork (https://polyfork.dev/asset/de-pijp-tenement-house-f52238), CC BY 4.0 | 2027-01-02 |
+| [De Waag, Amsterdam Weigh House](https://polyfork.dev/asset/de-waag-amsterdam-weigh-ff22cd) | Polyfork | CC-BY 4.0 | De Waag, Amsterdam Weigh House by Polyfork (https://polyfork.dev/asset/de-waag-amsterdam-weigh-ff22cd), CC BY 4.0 | 2027-01-02 |
+| [De-Icing Truck](https://polyfork.dev/asset/de-icing-truck-36f09e) | Polyfork | CC-BY 4.0 | De-Icing Truck by Polyfork (https://polyfork.dev/asset/de-icing-truck-36f09e), CC BY 4.0 | 2027-01-02 |
+| [Dead Cottonwood](https://polyfork.dev/asset/dead-cottonwood-edbde8) | Polyfork | CC-BY 4.0 | Dead Cottonwood by Polyfork (https://polyfork.dev/asset/dead-cottonwood-edbde8), CC BY 4.0 | 2027-01-02 |
+| [Dead Snag](https://polyfork.dev/asset/dead-snag-0b1891) | Polyfork | CC-BY 4.0 | Dead Snag by Polyfork (https://polyfork.dev/asset/dead-snag-0b1891), CC BY 4.0 | 2027-01-02 |
+| [Dead Tree](https://polyfork.dev/asset/dead-tree-6795fa) | Polyfork | CC-BY 4.0 | Dead Tree by Polyfork (https://polyfork.dev/asset/dead-tree-6795fa), CC BY 4.0 | 2027-01-02 |
+| [Deck Cannon](https://polyfork.dev/asset/deck-cannon-17849e) | Polyfork | CC-BY 4.0 | Deck Cannon by Polyfork (https://polyfork.dev/asset/deck-cannon-17849e), CC BY 4.0 | 2027-01-02 |
+| [Deck Lift Tower](https://polyfork.dev/asset/deck-lift-tower-c84a7c) | Polyfork | CC-BY 4.0 | Deck Lift Tower by Polyfork (https://polyfork.dev/asset/deck-lift-tower-c84a7c), CC BY 4.0 | 2027-01-02 |
+| [Deck Stair Flight](https://polyfork.dev/asset/deck-stair-flight-e815d0) | Polyfork | CC-BY 4.0 | Deck Stair Flight by Polyfork (https://polyfork.dev/asset/deck-stair-flight-e815d0), CC BY 4.0 | 2027-01-02 |
+| [Deck-Safe Clay Cooking Hearth](https://polyfork.dev/asset/deck-safe-clay-cooking-c8345b) | Polyfork | CC-BY 4.0 | Deck-Safe Clay Cooking Hearth by Polyfork (https://polyfork.dev/asset/deck-safe-clay-cooking-c8345b), CC BY 4.0 | 2027-01-02 |
+| [Decorative Bracelet Clasp](https://polyfork.dev/asset/decorative-bracelet-clasp-e4cc0a) | Polyfork | CC-BY 4.0 | Decorative Bracelet Clasp by Polyfork (https://polyfork.dev/asset/decorative-bracelet-clasp-e4cc0a), CC BY 4.0 | 2027-01-02 |
+| [Decorative Wire Coil](https://polyfork.dev/asset/decorative-wire-coil-50561a) | Polyfork | CC-BY 4.0 | Decorative Wire Coil by Polyfork (https://polyfork.dev/asset/decorative-wire-coil-50561a), CC BY 4.0 | 2027-01-02 |
+| [Deep Powder Tile](https://polyfork.dev/asset/deep-powder-tile-1fcec9) | Polyfork | CC-BY 4.0 | Deep Powder Tile by Polyfork (https://polyfork.dev/asset/deep-powder-tile-1fcec9), CC BY 4.0 | 2027-01-02 |
+| [Deer](https://polyfork.dev/asset/deer-base) | Polyfork | CC-BY 4.0 | Deer by Polyfork (https://polyfork.dev/asset/deer-base), CC BY 4.0 | 2027-01-02 |
+| [Defense Turret](https://polyfork.dev/asset/defense-turret-12ba8d) | Polyfork | CC-BY 4.0 | Defense Turret by Polyfork (https://polyfork.dev/asset/defense-turret-12ba8d), CC BY 4.0 | 2027-01-02 |
+| [Delivery Courier](https://polyfork.dev/asset/delivery-courier-327e30) | Polyfork | CC-BY 4.0 | Delivery Courier by Polyfork (https://polyfork.dev/asset/delivery-courier-327e30), CC BY 4.0 | 2027-01-02 |
+| [Delivery Hand Cart](https://polyfork.dev/asset/delivery-hand-cart-4eae15) | Polyfork | CC-BY 4.0 | Delivery Hand Cart by Polyfork (https://polyfork.dev/asset/delivery-hand-cart-4eae15), CC BY 4.0 | 2027-01-02 |
+| [Delivery Moped](https://polyfork.dev/asset/delivery-moped-1aa2ce) | Polyfork | CC-BY 4.0 | Delivery Moped by Polyfork (https://polyfork.dev/asset/delivery-moped-1aa2ce), CC BY 4.0 | 2027-01-02 |
+| [Delivery Truck](https://polyfork.dev/asset/delivery-truck-a9537e) | Polyfork | CC-BY 4.0 | Delivery Truck by Polyfork (https://polyfork.dev/asset/delivery-truck-a9537e), CC BY 4.0 | 2027-01-02 |
+| [Demountable Partition Run](https://polyfork.dev/asset/demountable-partition-run-cc608c) | Polyfork | CC-BY 4.0 | Demountable Partition Run by Polyfork (https://polyfork.dev/asset/demountable-partition-run-cc608c), CC BY 4.0 | 2027-01-02 |
+| [Department Store](https://polyfork.dev/asset/department-store-c5bdd3) | Polyfork | CC-BY 4.0 | Department Store by Polyfork (https://polyfork.dev/asset/department-store-c5bdd3), CC BY 4.0 | 2027-01-02 |
+| [Department Store (ffbd58)](https://polyfork.dev/asset/department-store-ffbd58) | Polyfork | CC-BY 4.0 | Department Store by Polyfork (https://polyfork.dev/asset/department-store-ffbd58), CC BY 4.0 | 2027-01-02 |
+| [Departures Board](https://polyfork.dev/asset/departures-board-7b85c8) | Polyfork | CC-BY 4.0 | Departures Board by Polyfork (https://polyfork.dev/asset/departures-board-7b85c8), CC BY 4.0 | 2027-01-02 |
+| [Deployable Turret](https://polyfork.dev/asset/deployable-turret-5b8110) | Polyfork | CC-BY 4.0 | Deployable Turret by Polyfork (https://polyfork.dev/asset/deployable-turret-5b8110), CC BY 4.0 | 2027-01-02 |
+| [Depot Fuel Tank](https://polyfork.dev/asset/depot-fuel-tank-55a00e) | Polyfork | CC-BY 4.0 | Depot Fuel Tank by Polyfork (https://polyfork.dev/asset/depot-fuel-tank-55a00e), CC BY 4.0 | 2027-01-02 |
 | [Hong Kong Harbour Ferry Pier](https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2) | Polyfork | CC-BY 4.0 | Hong Kong Harbour Ferry Pier by Polyfork (https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2), CC BY 4.0 | 2027-01-02 |
 | [Palace of Justice, Rome](https://polyfork.dev/asset/palace-of-justice-rome-cb1f19) | Polyfork | CC-BY 4.0 | Palace of Justice, Rome by Polyfork (https://polyfork.dev/asset/palace-of-justice-rome-cb1f19), CC BY 4.0 | 2027-01-02 |
 | [Pyramid of Cestius and Porta San Paolo, Rome](https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33) | Polyfork | CC-BY 4.0 | Pyramid of Cestius and Porta San Paolo, Rome by Polyfork (https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33), CC BY 4.0 | 2027-01-02 |
