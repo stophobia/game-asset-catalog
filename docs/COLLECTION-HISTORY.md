@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20270102-22 자동 수집 등록 (3팩, 2027-01-02 22:32 KST)
+
+- 팩: Lily Pad Cluster (slug lily-pad-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/lily-pad-cluster-bcdd75
+- 저장: assets-3d-polyfork lily-pad-cluster/lily-pad-cluster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6943→6946, 기존 행 불변 확인
+- 팩: Saint John Lateran, Rome (slug saint-john-lateran-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/saint-john-lateran-rome-a8185a
+- 저장: assets-3d-polyfork saint-john-lateran-rome/saint-john-lateran-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6943→6946, 기존 행 불변 확인
+- 팩: Triumphal Arch with Three Openings, Imperial Rome (slug triumphal-arch-with-three-openings-imperial-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/triumphal-arch-with-three-2a5b1a
+- 저장: assets-3d-polyfork triumphal-arch-with-three-openings-imperial-rome/triumphal-arch-with-three-openings-imperial-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6943→6946, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270102-18 자동 수집 등록 (35팩, 2027-01-02 18:22 KST)
 
 - 팩: Basilica of Maxentius, Imperial Rome (slug basilica-of-maxentius-imperial-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork

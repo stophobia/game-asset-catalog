@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e9b4c042fc66e87f7ab5491874485ba8af0052a8`
+> generated from `catalog.csv@4f8bdb697e73aae52157307fb343fb7695db0800`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6943개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6946개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 2018 | 2018 | 예 |
+| cc-by | CC-BY | 2021 | 2021 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 1871 |
+| CC-BY 4.0 | cc-by | O | 1874 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 2161개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 2164개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -138,9 +138,12 @@
 | [Deployable Turret](https://polyfork.dev/asset/deployable-turret-5b8110) | Polyfork | CC-BY 4.0 | Deployable Turret by Polyfork (https://polyfork.dev/asset/deployable-turret-5b8110), CC BY 4.0 | 2027-01-02 |
 | [Depot Fuel Tank](https://polyfork.dev/asset/depot-fuel-tank-55a00e) | Polyfork | CC-BY 4.0 | Depot Fuel Tank by Polyfork (https://polyfork.dev/asset/depot-fuel-tank-55a00e), CC BY 4.0 | 2027-01-02 |
 | [Hong Kong Harbour Ferry Pier](https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2) | Polyfork | CC-BY 4.0 | Hong Kong Harbour Ferry Pier by Polyfork (https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2), CC BY 4.0 | 2027-01-02 |
+| [Lily Pad Cluster](https://polyfork.dev/asset/lily-pad-cluster-bcdd75) | Polyfork | CC-BY 4.0 | Lily Pad Cluster by Polyfork (https://polyfork.dev/asset/lily-pad-cluster-bcdd75), CC BY 4.0 | 2027-01-02 |
 | [Palace of Justice, Rome](https://polyfork.dev/asset/palace-of-justice-rome-cb1f19) | Polyfork | CC-BY 4.0 | Palace of Justice, Rome by Polyfork (https://polyfork.dev/asset/palace-of-justice-rome-cb1f19), CC BY 4.0 | 2027-01-02 |
 | [Pyramid of Cestius and Porta San Paolo, Rome](https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33) | Polyfork | CC-BY 4.0 | Pyramid of Cestius and Porta San Paolo, Rome by Polyfork (https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33), CC BY 4.0 | 2027-01-02 |
+| [Saint John Lateran, Rome](https://polyfork.dev/asset/saint-john-lateran-rome-a8185a) | Polyfork | CC-BY 4.0 | Saint John Lateran, Rome by Polyfork (https://polyfork.dev/asset/saint-john-lateran-rome-a8185a), CC BY 4.0 | 2027-01-02 |
 | [Trajan's Column, Rome](https://polyfork.dev/asset/trajan-s-column-rome-e811f2) | Polyfork | CC-BY 4.0 | Trajan's Column, Rome by Polyfork (https://polyfork.dev/asset/trajan-s-column-rome-e811f2), CC BY 4.0 | 2027-01-02 |
+| [Triumphal Arch with Three Openings, Imperial Rome](https://polyfork.dev/asset/triumphal-arch-with-three-2a5b1a) | Polyfork | CC-BY 4.0 | Triumphal Arch with Three Openings, Imperial Rome by Polyfork (https://polyfork.dev/asset/triumphal-arch-with-three-2a5b1a), CC BY 4.0 | 2027-01-02 |
 | [Venetian Brick Tower, Montjuic, Barcelona](https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81) | Polyfork | CC-BY 4.0 | Venetian Brick Tower, Montjuic, Barcelona by Polyfork (https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81), CC BY 4.0 | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | Polyfork | CC-BY 4.0 | 1 Queen's Road Central, Hong Kong by Polyfork (https://polyfork.dev/asset/1-queen-s-road-aab609), CC BY 4.0 | 2027-01-01 |
 | [63 Building, Seoul](https://polyfork.dev/asset/63-building-seoul-4497cd) | Polyfork | CC-BY 4.0 | 63 Building, Seoul by Polyfork (https://polyfork.dev/asset/63-building-seoul-4497cd), CC BY 4.0 | 2027-01-01 |

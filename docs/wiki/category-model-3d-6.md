@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e9b4c042fc66e87f7ab5491874485ba8af0052a8`
+> generated from `catalog.csv@4f8bdb697e73aae52157307fb343fb7695db0800`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5184개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5187개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5184개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5187개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven J&E Gray 02 (HDRI)](https://polyhaven.com/a/je_gray_02) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-je_gray_02-v1/polyhaven-je_gray_02.zip) | 2026-12-17 |
+| [Poly Haven J&E Gray Park (HDRI)](https://polyhaven.com/a/je_gray_park) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-je_gray_park-v1/polyhaven-je_gray_park.zip) | 2026-12-17 |
+| [Poly Haven Kart Club (HDRI)](https://polyhaven.com/a/kart_club) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kart_club-v1/polyhaven-kart_club.zip) | 2026-12-17 |
 | [Poly Haven Kiara 1 Dawn (HDRI)](https://polyhaven.com/a/kiara_1_dawn) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kiara_1_dawn-v1/polyhaven-kiara_1_dawn.zip) | 2026-12-17 |
 | [Poly Haven Kiara 2 Sunrise (HDRI)](https://polyhaven.com/a/kiara_2_sunrise) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kiara_2_sunrise-v1/polyhaven-kiara_2_sunrise.zip) | 2026-12-17 |
 | [Poly Haven Kiara 3 Morning (HDRI)](https://polyhaven.com/a/kiara_3_morning) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-kiara_3_morning-v1/polyhaven-kiara_3_morning.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Spruit Dawn (HDRI)](https://polyhaven.com/a/spruit_dawn) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-spruit_dawn-v1/polyhaven-spruit_dawn.zip) | 2026-12-17 |
 | [Poly Haven Squash Court (HDRI)](https://polyhaven.com/a/squash_court) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-squash_court-v1/polyhaven-squash_court.zip) | 2026-12-17 |
 | [Poly Haven St. Fagans Interior (HDRI)](https://polyhaven.com/a/st_fagans_interior) | `model-3d` | Morgan Evans | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-st_fagans_interior-v1/polyhaven-st_fagans_interior.zip) | 2026-12-17 |
-| [Poly Haven St. Peters Square Night (HDRI)](https://polyhaven.com/a/st_peters_square_night) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-st_peters_square_night-v1/polyhaven-st_peters_square_night.zip) | 2026-12-17 |
-| [Poly Haven Stadium 01 (HDRI)](https://polyhaven.com/a/stadium_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-stadium_01-v1/polyhaven-stadium_01.zip) | 2026-12-17 |
-| [Poly Haven Stadium Exterior (HDRI)](https://polyhaven.com/a/stadium_exterior) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-stadium_exterior-v1/polyhaven-stadium_exterior.zip) | 2026-12-17 |

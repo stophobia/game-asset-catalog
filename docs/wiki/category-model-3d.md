@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e9b4c042fc66e87f7ab5491874485ba8af0052a8`
+> generated from `catalog.csv@4f8bdb697e73aae52157307fb343fb7695db0800`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5184개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5187개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5184개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5187개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -92,9 +92,12 @@
 | [Deployable Turret](https://polyfork.dev/asset/deployable-turret-5b8110) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/deployable-turret/deployable-turret.zip) | 2027-01-02 |
 | [Depot Fuel Tank](https://polyfork.dev/asset/depot-fuel-tank-55a00e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/depot-fuel-tank/depot-fuel-tank.zip) | 2027-01-02 |
 | [Hong Kong Harbour Ferry Pier](https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-harbour-ferry-pier/hong-kong-harbour-ferry-pier.zip) | 2027-01-02 |
+| [Lily Pad Cluster](https://polyfork.dev/asset/lily-pad-cluster-bcdd75) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lily-pad-cluster/lily-pad-cluster.zip) | 2027-01-02 |
 | [Palace of Justice, Rome](https://polyfork.dev/asset/palace-of-justice-rome-cb1f19) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/palace-of-justice-rome/palace-of-justice-rome.zip) | 2027-01-02 |
 | [Pyramid of Cestius and Porta San Paolo, Rome](https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pyramid-of-cestius-and-porta-san-paolo-rome/pyramid-of-cestius-and-porta-san-paolo-rome.zip) | 2027-01-02 |
+| [Saint John Lateran, Rome](https://polyfork.dev/asset/saint-john-lateran-rome-a8185a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/saint-john-lateran-rome/saint-john-lateran-rome.zip) | 2027-01-02 |
 | [Trajan's Column, Rome](https://polyfork.dev/asset/trajan-s-column-rome-e811f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trajan-s-column-rome/trajan-s-column-rome.zip) | 2027-01-02 |
+| [Triumphal Arch with Three Openings, Imperial Rome](https://polyfork.dev/asset/triumphal-arch-with-three-2a5b1a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/triumphal-arch-with-three-openings-imperial-rome/triumphal-arch-with-three-openings-imperial-rome.zip) | 2027-01-02 |
 | [Venetian Brick Tower, Montjuic, Barcelona](https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip) | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip) | 2027-01-01 |
 | [63 Building, Seoul](https://polyfork.dev/asset/63-building-seoul-4497cd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/63-building-seoul/63-building-seoul.zip) | 2027-01-01 |
@@ -414,6 +417,3 @@
 | [Corrugated awning](https://polyfork.dev/asset/corrugated-awning-e758eb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corrugated-awning/corrugated-awning.zip) | 2026-12-29 |
 | [Corrugated Grain Bin](https://polyfork.dev/asset/corrugated-grain-bin-5a86d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corrugated-grain-bin/corrugated-grain-bin.zip) | 2026-12-29 |
 | [Costanera Center Retail Mall Podium](https://polyfork.dev/asset/costanera-center-retail-mall-26a1bb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/costanera-center-retail-mall-podium/costanera-center-retail-mall-podium.zip) | 2026-12-29 |
-| [Costume Rack](https://polyfork.dev/asset/costume-rack-fb89ad) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/costume-rack/costume-rack.zip) | 2026-12-29 |
-| [Osaka street food stroller](https://polyfork.dev/asset/osaka-street-food-stroller-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-street-food-stroller/osaka-street-food-stroller.zip) | 2026-12-29 |
-| [Oude Kerk, Amsterdam](https://polyfork.dev/asset/oude-kerk-amsterdam-fc0772) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/oude-kerk-amsterdam/oude-kerk-amsterdam.zip) | 2026-12-29 |

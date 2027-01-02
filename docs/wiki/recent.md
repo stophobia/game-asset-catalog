@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e9b4c042fc66e87f7ab5491874485ba8af0052a8`
+> generated from `catalog.csv@4f8bdb697e73aae52157307fb343fb7695db0800`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -88,9 +88,12 @@
 | [Deployable Turret](https://polyfork.dev/asset/deployable-turret-5b8110) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/deployable-turret/deployable-turret.zip) | 2027-01-02 |
 | [Depot Fuel Tank](https://polyfork.dev/asset/depot-fuel-tank-55a00e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/depot-fuel-tank/depot-fuel-tank.zip) | 2027-01-02 |
 | [Hong Kong Harbour Ferry Pier](https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-harbour-ferry-pier/hong-kong-harbour-ferry-pier.zip) | 2027-01-02 |
+| [Lily Pad Cluster](https://polyfork.dev/asset/lily-pad-cluster-bcdd75) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lily-pad-cluster/lily-pad-cluster.zip) | 2027-01-02 |
 | [Palace of Justice, Rome](https://polyfork.dev/asset/palace-of-justice-rome-cb1f19) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/palace-of-justice-rome/palace-of-justice-rome.zip) | 2027-01-02 |
 | [Pyramid of Cestius and Porta San Paolo, Rome](https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pyramid-of-cestius-and-porta-san-paolo-rome/pyramid-of-cestius-and-porta-san-paolo-rome.zip) | 2027-01-02 |
+| [Saint John Lateran, Rome](https://polyfork.dev/asset/saint-john-lateran-rome-a8185a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/saint-john-lateran-rome/saint-john-lateran-rome.zip) | 2027-01-02 |
 | [Trajan's Column, Rome](https://polyfork.dev/asset/trajan-s-column-rome-e811f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trajan-s-column-rome/trajan-s-column-rome.zip) | 2027-01-02 |
+| [Triumphal Arch with Three Openings, Imperial Rome](https://polyfork.dev/asset/triumphal-arch-with-three-2a5b1a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/triumphal-arch-with-three-openings-imperial-rome/triumphal-arch-with-three-openings-imperial-rome.zip) | 2027-01-02 |
 | [Venetian Brick Tower, Montjuic, Barcelona](https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip) | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip) | 2027-01-01 |
 | [63 Building, Seoul](https://polyfork.dev/asset/63-building-seoul-4497cd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/63-building-seoul/63-building-seoul.zip) | 2027-01-01 |
@@ -110,6 +113,3 @@
 | [Barcelona Metro Entrance](https://polyfork.dev/asset/barcelona-metro-entrance-eb30f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-metro-entrance/barcelona-metro-entrance.zip) | 2027-01-01 |
 | [Barcelona Old Town Narrow House with Shop](https://polyfork.dev/asset/barcelona-old-town-narrow-176f84) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-old-town-narrow-house-with-shop/barcelona-old-town-narrow-house-with-shop.zip) | 2027-01-01 |
 | [Barcelona Poblenou Innovation District Office](https://polyfork.dev/asset/barcelona-poblenou-innovation-district-aadbe8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-poblenou-innovation-district-office/barcelona-poblenou-innovation-district-office.zip) | 2027-01-01 |
-| [Barcelona Romantic Slatted Bench](https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-romantic-slatted-bench/barcelona-romantic-slatted-bench.zip) | 2027-01-01 |
-| [Barcelona Street Recycling Container](https://polyfork.dev/asset/barcelona-street-recycling-container-07bcbc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-street-recycling-container/barcelona-street-recycling-container.zip) | 2027-01-01 |
-| [Bomb disposal technician](https://polyfork.dev/asset/bomb-disposal-technician-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bomb-disposal-technician/bomb-disposal-technician.zip) | 2027-01-01 |
